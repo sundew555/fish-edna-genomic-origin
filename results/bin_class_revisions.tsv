@@ -1,0 +1,12 @@
+sample	bin	old_func	new_func	new_label	new_evidence
+MP	1_bin44976	none	rDNA45	45S rDNA: spacer	full 45S unit (blastn, IGS), annot_v2 stage 2
+MP	1_bin44992	satellite	rDNA45	45S rDNA: spacer	full 45S unit (blastn, IGS; 165-bp IGS subrepeat), annot_v2 stage 2
+MP	1_bin44997	none	rDNA45	45S rDNA: spacer	full 45S unit (blastn, IGS), annot_v2 stage 2
+MP	1_bin45015	satellite	rDNA45	45S rDNA: spacer	full 45S unit (blastn, IGS; 352-bp IGS subrepeat), annot_v2 stage 2
+JY	46_bin1	TE	satellite	satellite DNA (852-bp unit)	TRF period 852, 11.8 copies over 10 kb; TE fragments of ~100 bp within each unit; annot_v2 stage 2
+JY	46_bin2	TE	satellite	satellite DNA (852-bp unit)	TRF period 852, 11.8 copies over 10 kb; TE fragments of ~100 bp within each unit; annot_v2 stage 2
+JY	46_bin5	TE	satellite	satellite DNA (852-bp unit)	TRF period 852, 11.8 copies over 10 kb; TE fragments of ~100 bp within each unit; annot_v2 stage 2
+JY	46_bin6	TE	satellite	satellite DNA (852-bp unit)	TRF period 852, 11.8 copies over 10 kb; TE fragments of ~100 bp within each unit; annot_v2 stage 2
+JY	46_bin7	TE	satellite	satellite DNA (852-bp unit)	TRF period 852, 11.8 copies over 10 kb; TE fragments of ~100 bp within each unit; annot_v2 stage 2
+JY	46_bin9	TE	satellite	satellite DNA (852-bp unit)	TRF period 852, 11.8 copies over 10 kb; TE fragments of ~100 bp within each unit; annot_v2 stage 2
+JY	46_bin10	TE	satellite	satellite DNA (852-bp unit)	TRF period 852, 11.8 copies over 10 kb; TE fragments of ~100 bp within each unit; annot_v2 stage 2

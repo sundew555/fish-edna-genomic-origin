@@ -1,0 +1,36 @@
+sample	class	manuscript	stage2	diff	flag
+CC	rDNA45	46.8	48.7	1.9	
+CC	rDNA5S	11.5	10.9	-0.6	
+CC	satellite	5.6	9.4	3.8	
+CC	smallRNA	22.4	17.9	-4.5	
+CC	TE	11.9	10.6	-1.3	
+CC	repeat_unclassified	0.0	0.2	0.2	
+CC	none	1.7	2.4	0.7	
+CI	rDNA45	0.0	0.0	0.0	
+CI	rDNA5S	100.0	100.0	0.0	
+CI	satellite	0.0	0.0	0.0	
+CI	smallRNA	0.0	0.0	0.0	
+CI	TE	0.0	0.0	0.0	
+CI	repeat_unclassified	0.0	0.0	0.0	
+CI	none	0.0	0.0	0.0	
+MP	rDNA45	0.0	14.4	14.4	>5
+MP	rDNA5S	86.7	82.0	-4.7	
+MP	satellite	5.1	3.6	-1.5	
+MP	smallRNA	0.0	0.0	0.0	
+MP	TE	0.0	0.0	0.0	
+MP	repeat_unclassified	0.0	0.0	0.0	
+MP	none	8.2	0.0	-8.2	>5
+JY	rDNA45	9.9	10.7	0.8	
+JY	rDNA5S	27.6	26.5	-1.1	
+JY	satellite	45.3	51.7	6.4	>5
+JY	smallRNA	6.4	3.2	-3.3	
+JY	TE	8.3	3.6	-4.8	
+JY	repeat_unclassified	0.0	0.0	0.0	
+JY	none	1.5	4.3	2.8	
+PP	rDNA45	93.7	91.5	-2.2	
+PP	rDNA5S	2.0	2.7	0.7	
+PP	satellite	0.0	1.6	1.6	
+PP	smallRNA	4.4	4.2	-0.2	
+PP	TE	0.0	0.0	0.0	
+PP	repeat_unclassified	0.0	0.0	0.0	
+PP	none	0.0	0.0	0.0	

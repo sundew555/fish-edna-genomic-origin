@@ -1,0 +1,16 @@
+species	group	system	n	n_above_1	median	min	max	ITS_reads	mito_reads	pooled_ratio
+Atlantic salmon	Hatchery tanks, Scotland	closed	26	26	30.00	5.69	136.60	56947	28826	33.73
+Atlantic salmon	Other farm samples, Norway	other	6	6	79.51	18.75	128.06	2573	487	90.21
+Atlantic salmon	Sea-site seawater, Norway (NO3)	open	4	0	0.05	0.02	0.27	16	3733	0.07
+Gilthead sea bream	Farm tanks and seawater, Italy	closed	11	7	1.90	0.00	20.25	2857	5971	6.87
+Gilthead sea bream	Farm tanks, Greece	closed	3	3	12.19	3.35	21.25	89	108	11.83
+Rainbow trout	Flow-through farm, outlet	open	8	2	0.00	0.00	2.29	15	291	0.88
+Rainbow trout	Flow-through farm, inlet	open	1	0	0.82	0.82	0.82	1	21	0.82
+Whale shark	Aquarium tank	closed	2	1	2.20	0.00	4.39	119	289	4.00
+Channel catfish	Rearing tanks	closed	8	8	5.23	2.87	8.08	342	1414	5.43
+Nile tilapia	Ponds	closed	4	4	61.26	21.20	82.33	756	173	77.21
+Striped catfish	Ponds	closed	3	3	107.04	41.42	269.60	394	91	88.10
+Sturgeon	Recirculating system	closed	2	2	16.64	14.79	18.48	201	164	17.65
+European eel	Recirculating system	closed	2	2	6.55	4.81	8.30	19	70	5.40
+Largemouth bass	Pond	closed	1	1	2.84	2.84	2.84	30	139	2.84
+Crucian carp	Experimental rearing system	closed	1	1	13.83	13.83	13.83	31	50	13.83

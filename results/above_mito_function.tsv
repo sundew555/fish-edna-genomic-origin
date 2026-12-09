@@ -1,0 +1,518 @@
+sample	rank	bin	id	start	end	chrom	type	reads	blast_class	func	label	evidence
+CC	1	B13_bin15	NC_056609.1	14000	15000	B13	chromosome	13724	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes; tandem repeat period 294
+CC	2	B13_bin75	NC_056609.1	74000	75000	B13	chromosome	12368	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes
+CC	3	B13_bin74	NC_056609.1	73000	74000	B13	chromosome	9638	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes
+CC	4	B13_bin54	NC_056609.1	53000	54000	B13	chromosome	9537	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes
+CC	5	B13_bin56	NC_056609.1	55000	56000	B13	chromosome	8691	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes
+CC	6	B13_bin12	NC_056609.1	11000	12000	B13	chromosome	8359	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes; tandem repeat period 108
+CC	7	B13_bin77	NC_056609.1	76000	77000	B13	chromosome	8075	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes; tandem repeat period 146
+CC	8	A3_bin36636	NC_056574.1	36635000	36636000	A3	chromosome	6295	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 407 bp; Dfam TE: LINE/L1-Tx1 992bp; tandem repeat period 407
+CC	9	A17_bin19379	NC_056588.1	19378000	19379000	A17	chromosome	6062	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 203 bp; tandem repeat period 203
+CC	10	B4_bin28843	NC_056600.1	28842000	28843000	B4	chromosome	5700	NA	smallRNA	tRNA gene (Asn)	small RNA genes: trnan-guu, , tRNA-Asn-AAC, tRNA
+CC	11	B13_bin46	NC_056609.1	45000	46000	B13	chromosome	5692	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes
+CC	12	B13_bin55	NC_056609.1	54000	55000	B13	chromosome	5600	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes
+CC	13	B13_bin2	NC_056609.1	1000	2000	B13	chromosome	5530	NA	rDNA45	45S rDNA: 28S	rRNA genes: 28S; Swiss-Prot: Protein TAR1 (Saccharomyces cerevisiae (strain ATCC 204508 / S288c), E=4e-13)
+CC	14	B13_bin1	NC_056609.1	0	1000	B13	chromosome	5345	NA	rDNA45	45S rDNA: 28S	rRNA genes: 28S
+CC	15	B13_bin53	NC_056609.1	52000	53000	B13	chromosome	5244	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes; Dfam TE: LINE/L1-Tx1 65bp
+CC	16	A17_bin19378	NC_056588.1	19377000	19378000	A17	chromosome	5017	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 205 bp; Dfam TE: LINE/L1-Tx1 1000bp; tandem repeat period 205
+CC	17	B4_bin16535	NC_056600.1	16534000	16535000	B4	chromosome	4731	NA	rDNA45	45S rDNA spacer-like; DNA transposon TcMar	blastn to rDNA spacer bin CC|B13_bin11: 84% over 411 bp; Dfam TE: DNA/TcMar-Tc1 330bp, DNA/PIF-Harbinger 312bp; Swiss-Prot: Transposable element Tcb2 transposase (Caenorhabditis briggsae, E=4e-11)
+CC	18	B13_bin48	NC_056609.1	47000	48000	B13	chromosome	4721	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes; tandem repeat period 109
+CC	19	B13_bin62	NC_056609.1	61000	62000	B13	chromosome	4590	NA	rDNA45	45S rDNA: 28S	rRNA genes: 28S
+CC	20	B13_bin7	NC_056609.1	6000	7000	B13	chromosome	4549	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes; tandem repeat period 109
+CC	21	A3_bin36637	NC_056574.1	36636000	36637000	A3	chromosome	4268	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 204 bp; Dfam TE: LINE/L1-Tx1 757bp; tandem repeat period 204
+CC	22	B13_bin59	NC_056609.1	58000	59000	B13	chromosome	4040	NA	rDNA45	45S rDNA: 28S	rRNA genes: 28S
+CC	23	B13_bin47	NC_056609.1	46000	47000	B13	chromosome	4033	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes; tandem repeat period 109
+CC	24	A15_bin1386	NC_056586.1	1385000	1386000	A15	chromosome	3974	NA	smallRNA	U6 snRNA gene; LINE Rex	small RNA genes: LOC122147892, , U6; Dfam TE: LINE/Rex-Babar 477bp
+CC	25	B13_bin6	NC_056609.1	5000	6000	B13	chromosome	3954	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes
+CC	26	B15_bin12229	NC_056611.1	12228000	12229000	B15	chromosome	3936	NA	smallRNA	tRNA genes (Arg, Thr)	small RNA genes: trnat-ugu, , tRNA-Thr-ACY, tRNA-Arg-CGG, tRNA; Dfam TE: SINE/tRNA-Core 260bp, DNA/PIF-Harbinger 155bp, DNA/IS3EU 139bp, SINE/tRNA 113bp, SINE/ID 16bp
+CC	27	B13_bin10	NC_056609.1	9000	10000	B13	chromosome	3880	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes; tandem repeat period 109
+CC	28	B15_bin12230	NC_056611.1	12229000	12230000	B15	chromosome	3748	NA	smallRNA	tRNA genes (Arg, Thr); SINE ID	small RNA genes: trnat-agu, , tRNA-Thr-ACY, tRNA-Arg-AGA, tRNA; Dfam TE: SINE/ID 768bp
+CC	29	B13_bin60	NC_056609.1	59000	60000	B13	chromosome	3683	NA	rDNA45	45S rDNA: 28S	rRNA genes: 28S; Swiss-Prot: Putative uncharacterized protein ART2 (Saccharomyces cerevisiae (strain ATCC 204508 / S288c), E=8e-12)
+CC	30	B13_bin3	NC_056609.1	2000	3000	B13	chromosome	3664	NA	rDNA45	45S rDNA: 18S, 5.8S	rRNA genes: 18S,5.8S
+CC	31	B13_bin4	NC_056609.1	3000	4000	B13	chromosome	3583	NA	rDNA45	45S rDNA: 18S	rRNA genes: 18S
+CC	32	B13_bin66	NC_056609.1	65000	66000	B13	chromosome	3568	NA	rDNA45	45S rDNA: 18S	rRNA genes: 18S
+CC	33	A17_bin19324	NC_056588.1	19323000	19324000	A17	chromosome	3563	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 203 bp; Dfam TE: LINE/L1-Tx1 170bp; tandem repeat period 203
+CC	34	B13_bin67	NC_056609.1	66000	67000	B13	chromosome	3533	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes
+CC	35	B13_bin61	NC_056609.1	60000	61000	B13	chromosome	3467	NA	rDNA45	45S rDNA: 28S	rRNA genes: 28S
+CC	36	B13_bin30	NC_056609.1	29000	30000	B13	chromosome	3307	NA	satellite	satellite DNA (109-bp unit)	TRF period 109, 7.1 copies
+CC	37	A3_bin35793	NC_056574.1	35792000	35793000	A3	chromosome	3216	NA	smallRNA	tRNA gene (Gly); DNA transposon TcMar	small RNA genes: trnag-ccc, trnag-gcc, , tRNA-Gly-GGG, tRNA-Gly-GGY, tRNA; Dfam TE: DNA/TcMar-Tc1 725bp
+CC	38	B13_bin14	NC_056609.1	13000	14000	B13	chromosome	3087	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes
+CC	39	B13_bin17	NC_056609.1	16000	17000	B13	chromosome	3074	NA	rDNA45	45S rDNA: 28S	rRNA genes: 28S
+CC	40	B23_bin913	NC_056619.1	912000	913000	B23	chromosome	3017	NA	smallRNA	U2 snRNA gene; DNA transposon hAT	small RNA genes: LOC122142071, , U2; Dfam TE: DNA/hAT-Charlie 880bp, LINE/L1-Tx1 488bp
+CC	41	B13_bin8	NC_056609.1	7000	8000	B13	chromosome	2919	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes; tandem repeat period 109
+CC	42	B13_bin31	NC_056609.1	30000	31000	B13	chromosome	2907	NA	satellite	satellite DNA (109-bp unit)	TRF period 109, 7.4 copies
+CC	43	B13_bin72	NC_056609.1	71000	72000	B13	chromosome	2892	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes; tandem repeat period 108
+CC	44	B13_bin68	NC_056609.1	67000	68000	B13	chromosome	2867	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes; tandem repeat period 113
+CC	45	A18_bin7919	NC_056589.1	7918000	7919000	A18	chromosome	2804	NA	rDNA45	45S rDNA spacer-like; LINE L1	blastn to rDNA spacer bin CC|B13_bin75: 78% over 535 bp; Dfam TE: LINE/L1-Tx1 778bp
+CC	46	B13_bin26	NC_056609.1	25000	26000	B13	chromosome	2729	NA	rDNA45	45S rDNA: 18S	rRNA genes: 18S
+CC	47	A3_bin35792	NC_056574.1	35791000	35792000	A3	chromosome	2695	NA	smallRNA	tRNA gene (Gly); Helitron	small RNA genes: trnag-gcc, , tRNA-Gly-GGY, tRNA; Dfam TE: RC/Helitron 500bp, LINE/L2 13bp
+CC	48	B13_bin24	NC_056609.1	23000	24000	B13	chromosome	2659	NA	rDNA45	45S rDNA: 18S, 5.8S	rRNA genes: 18S,5.8S
+CC	49	B13_bin25	NC_056609.1	24000	25000	B13	chromosome	2658	NA	rDNA45	45S rDNA: 18S	rRNA genes: 18S
+CC	50	B13_bin44	NC_056609.1	43000	44000	B13	chromosome	2632	NA	rDNA45	45S rDNA: 18S	rRNA genes: 18S
+CC	51	B4_bin28844	NC_056600.1	28843000	28844000	B4	chromosome	2598	NA	smallRNA	tRNA gene (Lys); DNA transposon hAT	small RNA genes: trnak-cuu, , tRNA-Lys-AAG, tRNA; Dfam TE: DNA/hAT-Charlie 512bp
+CC	52	B13_bin43	NC_056609.1	42000	43000	B13	chromosome	2506	NA	rDNA45	45S rDNA: 18S, 5.8S	rRNA genes: 18S,5.8S
+CC	53	B13_bin76	NC_056609.1	75000	76000	B13	chromosome	2499	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes
+CC	54	B13_bin41	NC_056609.1	40000	41000	B13	chromosome	2474	NA	rDNA45	45S rDNA: 28S	rRNA genes: 28S
+CC	55	B4_bin28586	NC_056600.1	28585000	28586000	B4	chromosome	2443	NA	satellite	satellite DNA (306-bp unit)	TRF period 306, 2.6 copies
+CC	56	B13_bin21	NC_056609.1	20000	21000	B13	chromosome	2436	NA	rDNA45	45S rDNA: 5.8S, 28S	rRNA genes: 5.8S,28S
+CC	57	B23_bin896	NC_056619.1	895000	896000	B23	chromosome	2434	NA	smallRNA	U1 snRNA gene; LINE L1	small RNA genes: LOC122142132, , U1; Dfam TE: LINE/L1-Tx1 1000bp
+CC	58	B4_bin16534	NC_056600.1	16533000	16534000	B4	chromosome	2383	NA	rDNA45	45S rDNA spacer-like	blastn to rDNA spacer bin CC|B13_bin11: 84% over 411 bp; Dfam TE: DNA/TcMar-Tc1 214bp
+CC	59	B13_bin49	NC_056609.1	48000	49000	B13	chromosome	2364	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes; tandem repeat period 217
+CC	60	A17_bin19345	NC_056588.1	19344000	19345000	A17	chromosome	2361	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 203 bp; Dfam TE: LINE/L1-Tx1 85bp; tandem repeat period 203
+CC	61	A18_bin29765	NC_056589.1	29764000	29765000	A18	chromosome	2341	NA	TE	DNA transposon hAT	Dfam: DNA/hAT-Ac 474 bp
+CC	62	B20_bin4623	NC_056616.1	4622000	4623000	B20	chromosome	2325	NA	smallRNA	tRNA genes (Asp, Gly); U5 snRNA gene; Helitron	small RNA genes: LOC122141165, trnag-ucc, , U5, tRNA-Gly-GGA, tRNA-Asp-GAY, tRNA; Dfam TE: RC/Helitron 1004bp
+CC	63	B19_bin23788	NC_056615.1	23787000	23788000	B19	chromosome	2259	NA	none	no annotation	Dfam TE: LINE/L1-Tx1 123bp
+CC	64	B12_bin7521	NC_056608.1	7520000	7521000	B12	chromosome	2241	NA	smallRNA	tRNA gene (Leu); SINE	small RNA genes: trnal-aag, trnal-uag, , tRNA-Leu-CTY, tRNA; Dfam TE: SINE 1000bp
+CC	65	B19_bin23787	NC_056615.1	23786000	23787000	B19	chromosome	2214	NA	TE	DNA transposon Crypton	Dfam: DNA/Crypton-H 750 bp
+CC	66	A11_bin20805	NC_056582.1	20804000	20805000	A11	chromosome	2186	NA	TE	LTR retrotransposon Pao	Dfam: LTR/Pao 968 bp
+CC	67	B15_bin12227	NC_056611.1	12226000	12227000	B15	chromosome	2164	NA	smallRNA	tRNA genes (Arg, Thr); SINE ID	small RNA genes: trnar-ucu, , tRNA-Thr-ACY, tRNA-Arg-AGA, tRNA; Dfam TE: SINE/ID 820bp
+CC	68	A7_bin17140	NC_056578.1	17139000	17140000	A7	chromosome	2158	NA	TE	Helitron	Dfam: RC/Helitron 963 bp
+CC	69	B13_bin33	NC_056609.1	32000	33000	B13	chromosome	2120	NA	satellite	satellite DNA (109-bp unit)	TRF period 109, 7.7 copies
+CC	70	B13_bin45	NC_056609.1	44000	45000	B13	chromosome	2102	NA	rDNA45	45S rDNA: 18S	rRNA genes: 18S
+CC	71	B20_bin4630	NC_056616.1	4629000	4630000	B20	chromosome	2080	NA	smallRNA	tRNA gene (Asp); U5 snRNA gene; Helitron	small RNA genes: LOC122141172, , tRNA-Asp-GAY, U5, tRNA; Dfam TE: RC/Helitron 926bp, LTR/ERV1 90bp, LINE/Rex-Babar 89bp
+CC	72	B23_bin943	NC_056619.1	942000	943000	B23	chromosome	2066	NA	smallRNA	U1 snRNA gene; LINE L1	small RNA genes: LOC122142126, , U1; Dfam TE: LINE/L1-Tx1 971bp
+CC	73	B13_bin29	NC_056609.1	28000	29000	B13	chromosome	2046	NA	satellite	satellite DNA (109-bp unit)	TRF period 109, 9.0 copies
+CC	74	B13_bin9	NC_056609.1	8000	9000	B13	chromosome	2035	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes; Dfam TE: DNA/IS3EU 346bp; tandem repeat period 109
+CC	75	A21_bin24887	NC_056592.1	24886000	24887000	A21	chromosome	2028	NA	satellite	satellite DNA (297-bp unit)	TRF period 297, 1.9 copies; Dfam TE: RC/Helitron 1000bp
+CC	76	A17_bin19343	NC_056588.1	19342000	19343000	A17	chromosome	1999	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 408 bp; tandem repeat period 408
+CC	77	B13_bin78	NC_056609.1	77000	78000	B13	chromosome	1990	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes
+CC	78	B13_bin69	NC_056609.1	68000	69000	B13	chromosome	1989	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes; tandem repeat period 109
+CC	79	B20_bin4646	NC_056616.1	4645000	4646000	B20	chromosome	1971	NA	smallRNA	tRNA genes (Asp, Gly); U5 snRNA gene; Helitron	small RNA genes: LOC122141162, trnag-ucc, LOC122141163, , tRNA-Gly-GGA, tRNA-Asp-GAY, U5, tRNA; Dfam TE: RC/Helitron 972bp
+CC	80	A17_bin19325	NC_056588.1	19324000	19325000	A17	chromosome	1959	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 204 bp; Dfam TE: LINE/L1-Tx1 1000bp; tandem repeat period 204
+CC	81	B13_bin80	NC_056609.1	79000	80000	B13	chromosome	1935	NA	rDNA45	45S rDNA: 28S	rRNA genes: 28S; Swiss-Prot: Putative uncharacterized protein ART2 (Saccharomyces cerevisiae (strain ATCC 204508 / S288c), E=8e-12)
+CC	82	B13_bin19	NC_056609.1	18000	19000	B13	chromosome	1932	NA	rDNA45	45S rDNA: 28S	rRNA genes: 28S
+CC	83	B12_bin7520	NC_056608.1	7519000	7520000	B12	chromosome	1900	NA	smallRNA	tRNA gene (Leu); SINE	small RNA genes: trnal-uag, , tRNA-Leu-CTY, tRNA; Dfam TE: SINE 817bp
+CC	84	A1_bin29474	NC_056572.1	29473000	29474000	A1	chromosome	1869	NA	satellite	satellite DNA (297-bp unit)	TRF period 297, 1.9 copies; Dfam TE: RC/Helitron 999bp
+CC	85	A18_bin23027	NC_056589.1	23026000	23027000	A18	chromosome	1867	NA	TE	Helitron	Dfam: RC/Helitron 1000 bp
+CC	86	B13_bin18	NC_056609.1	17000	18000	B13	chromosome	1847	NA	rDNA45	45S rDNA: 28S	rRNA genes: 28S
+CC	87	A11_bin5766	NC_056582.1	5765000	5766000	A11	chromosome	1840	NA	smallRNA	tRNA genes (Ala, Gln); LINE L2	small RNA genes: trnaq-cug, trnaa-agc, , tRNA-Gln-CAA, tRNA-Ala-GCY, tRNA; Dfam TE: LINE/L2 807bp
+CC	88	A3_bin36711	NC_056574.1	36710000	36711000	A3	chromosome	1832	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 202 bp; tandem repeat period 202
+CC	89	A17_bin19342	NC_056588.1	19341000	19342000	A17	chromosome	1824	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 203 bp; tandem repeat period 203
+CC	90	B20_bin4647	NC_056616.1	4646000	4647000	B20	chromosome	1806	NA	smallRNA	tRNA genes (Asp, Gly); Helitron	small RNA genes: LOC122141163, trnag-ucc, trnad-guc, , tRNA-Gly-GGA, tRNA-Asp-GAY, tRNA; Dfam TE: RC/Helitron 641bp, LTR/Gypsy 350bp
+CC	91	B13_bin5	NC_056609.1	4000	5000	B13	chromosome	1800	NA	rDNA45	45S rDNA: 18S	rRNA genes: 18S
+CC	92	A17_bin19367	NC_056588.1	19366000	19367000	A17	chromosome	1771	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 408 bp; Dfam TE: LINE/L1-Tx1 1000bp; tandem repeat period 408
+CC	93	B5_bin12953	NC_056601.1	12952000	12953000	B5	chromosome	1694	NA	satellite	satellite DNA (201-bp unit)	TRF period 201, 5.0 copies; Dfam TE: RC/Helitron 1000bp
+CC	94	A17_bin19366	NC_056588.1	19365000	19366000	A17	chromosome	1611	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 203 bp; tandem repeat period 203
+CC	95	B7_bin1286	NC_056603.1	1285000	1286000	B7	chromosome	1604	NA	none	no annotation	
+CC	96	A3_bin36702	NC_056574.1	36701000	36702000	A3	chromosome	1579	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 205 bp; Dfam TE: LINE/L1-Tx1 998bp; tandem repeat period 205
+CC	97	A17_bin19344	NC_056588.1	19343000	19344000	A17	chromosome	1546	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 204 bp; tandem repeat period 204
+CC	98	B20_bin4631	NC_056616.1	4630000	4631000	B20	chromosome	1538	NA	smallRNA	tRNA genes (Asp, Gly); U5 snRNA gene; Helitron	small RNA genes: trnad-guc, LOC122141173, , tRNA-Gly-GGA, tRNA-Asp-GAY, U5, tRNA; Dfam TE: RC/Helitron 912bp, LTR/ERV1 92bp, LINE/Rex-Babar 91bp
+CC	99	A11_bin5769	NC_056582.1	5768000	5769000	A11	chromosome	1535	NA	smallRNA	tRNA genes (Ile, Pro)	small RNA genes: trnap-ugg, trnai-aau, , tRNA-Pro-CCA, tRNA-Ile-ATT, tRNA; Dfam TE: LTR/Gypsy 295bp, DNA 106bp, LINE/L2 75bp
+CC	100	B13_bin64	NC_056609.1	63000	64000	B13	chromosome	1521	NA	rDNA45	45S rDNA: 5.8S, 28S	rRNA genes: 5.8S,28S
+CC	101	A18_bin7918	NC_056589.1	7917000	7918000	A18	chromosome	1514	NA	TE	LTR retrotransposon Ngaro	Dfam: LTR/Ngaro 815 bp
+CC	102	B13_bin50	NC_056609.1	49000	50000	B13	chromosome	1461	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes; tandem repeat period 109
+CC	103	A3_bin36623	NC_056574.1	36622000	36623000	A3	chromosome	1407	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 409 bp; Dfam TE: LINE/L1-Tx1 97bp; tandem repeat period 409
+CC	104	B13_bin16	NC_056609.1	15000	16000	B13	chromosome	1400	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes
+CC	105	B22_bin13308	NC_056618.1	13307000	13308000	B22	chromosome	1377	NA	satellite	satellite DNA (139-bp unit)	TRF period 139, 4.0 copies; Dfam TE: RC/Helitron 1000bp
+CC	106	A9_bin30424	NC_056580.1	30423000	30424000	A9	chromosome	1367	NA	TE	Penelope	Dfam: PLE 654 bp
+CC	107	B13_bin51	NC_056609.1	50000	51000	B13	chromosome	1361	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes; tandem repeat period 109
+CC	108	B13_bin65	NC_056609.1	64000	65000	B13	chromosome	1360	NA	rDNA45	45S rDNA: 18S	rRNA genes: 18S
+CC	109	A17_bin19377	NC_056588.1	19376000	19377000	A17	chromosome	1335	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 207 bp; Dfam TE: LINE/L1-Tx1 773bp; tandem repeat period 207
+CC	110	A17_bin19332	NC_056588.1	19331000	19332000	A17	chromosome	1328	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 203 bp; tandem repeat period 203
+CC	111	B18_bin8677	NC_056614.1	8676000	8677000	B18	chromosome	1323	NA	TE	Helitron	Dfam: RC/Helitron 941 bp
+CC	112	A15_bin2737	NC_056586.1	2736000	2737000	A15	chromosome	1310	NA	smallRNA	U6 snRNA gene; LINE Rex	small RNA genes: LOC122147904, LOC122147881, , U6; Dfam TE: LINE/Rex-Babar 480bp
+CC	113	A3_bin35858	NC_056574.1	35857000	35858000	A3	chromosome	1293	NA	smallRNA	tRNA gene (Gly); DNA transposon TcMar	small RNA genes: tRNA-Gly-GGY; Dfam TE: DNA/TcMar-Tc1 379bp, RC/Helitron 73bp
+CC	114	A4_bin24015	NC_056575.1	24014000	24015000	A4	chromosome	1286	NA	smallRNA	tRNA genes (Leu, Met); LINE L2	small RNA genes: trnal-cag, trnam-cau, , tRNA-Leu-CTG, tRNA-Met_v, tRNA; Dfam TE: LINE/L2 1034bp
+CC	115	A11_bin5770	NC_056582.1	5769000	5770000	A11	chromosome	1275	NA	smallRNA	tRNA genes (Ala, Gln, Ile, Phe)	small RNA genes: trnai-aau, trnaq-uug, trnaq-cug, , tRNA-Ile-ATT, tRNA-Phe-TTY, tRNA-Gln-CAG, tRNA-Gln-CAA, tRNA-Ala-GCY, tRNA; Dfam TE: DNA/Dada 87bp
+CC	116	A6_bin20471	NC_056577.1	20470000	20471000	A6	chromosome	1274	NA	TE	Helitron	Dfam: RC/Helitron 625 bp
+CC	117	A11_bin1616	NC_056582.1	1615000	1616000	A11	chromosome	1271	NA	smallRNA	tRNA genes (Glu, Tyr); tRNA-derived SINE	small RNA genes: trnae-cuc, trnae-uuc, , tRNA-Glu-GAG_v, tRNA-Tyr-TAC, tRNA-Glu-GAA, tRNA; Dfam TE: SINE/tRNA 999bp
+CC	118	B22_bin16812	NC_056618.1	16811000	16812000	B22	chromosome	1271	NA	TE	Penelope	Dfam: PLE 605 bp
+CC	119	A20_bin1605	NC_056591.1	1604000	1605000	A20	chromosome	1258	NA	smallRNA	tRNA genes (His, Ser); DNA transposon Dada	small RNA genes: trnas-aga, trnah-gug, trnas-uga, , tRNA-Ser-TCY, tRNA-His-CAY_, tRNA-Ser-TCA_, tRNA; Dfam TE: DNA/Dada 995bp
+CC	120	B13_bin23	NC_056609.1	22000	23000	B13	chromosome	1252	NA	rDNA45	45S rDNA: 5.8S, 28S	rRNA genes: 5.8S,28S; Swiss-Prot: Protein TAR1 (Saccharomyces cerevisiae (strain ATCC 204508 / S288c), E=4e-13)
+CC	121	B13_bin71	NC_056609.1	70000	71000	B13	chromosome	1252	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes; tandem repeat period 110
+CC	122	A3_bin35857	NC_056574.1	35856000	35857000	A3	chromosome	1249	NA	smallRNA	tRNA gene (Gly); Helitron	small RNA genes: tRNA-Gly-GGY, tRNA-Gly-GGG, tRNA; Dfam TE: RC/Helitron 342bp
+CC	123	B4_bin28842	NC_056600.1	28841000	28842000	B4	chromosome	1246	NA	smallRNA	tRNA gene (Lys); DNA transposon Dada	small RNA genes: trnak-cuu, , tRNA-Lys-AAG, tRNA; Dfam TE: DNA/Dada 587bp, DNA/hAT-Charlie 391bp, DNA/hAT-Ac 232bp
+CC	124	B22_bin32524	NC_056618.1	32523000	32524000	B22	chromosome	1244	NA	satellite	satellite DNA (200-bp unit)	TRF period 200, 3.6 copies; Dfam TE: RC/Helitron 1000bp
+CC	125	A20_bin155	NC_056591.1	154000	155000	A20	chromosome	1233	NA	smallRNA	tRNA genes (His, Lys, Ser); DNA transposon Dada	small RNA genes: trnas-aga, trnah-gug, trnas-cga, trnak-uuu, , tRNA-His-CAY_, tRNA-Ser-TCA_, tRNA-Lys-AAA, tRNA; Dfam TE: DNA/Dada 811bp, DNA/hAT-Charlie 199bp, DNA 29bp
+CC	126	B23_bin1631	NC_056619.1	1630000	1631000	B23	chromosome	1228	NA	TE	Helitron	Dfam: RC/Helitron 1000 bp
+CC	127	A11_bin6898	NC_056582.1	6897000	6898000	A11	chromosome	1218	NA	smallRNA	tRNA gene (Ser); U4 snRNA gene	small RNA genes: LOC122146734, trnas-gcu, , U4, tRNA-Ser-AGY, tRNA
+CC	128	A15_bin1385	NC_056586.1	1384000	1385000	A15	chromosome	1185	NA	smallRNA	U6 snRNA gene; LINE Rex	small RNA genes: LOC122147891, , U6; Dfam TE: LINE/Rex-Babar 338bp
+CC	129	B23_bin937	NC_056619.1	936000	937000	B23	chromosome	1185	NA	smallRNA	U2 snRNA gene; DNA transposon hAT	small RNA genes: LOC122142077, , U2; Dfam TE: DNA/hAT-Charlie 998bp
+CC	130	B23_bin909	NC_056619.1	908000	909000	B23	chromosome	1181	NA	smallRNA	U1/U2 snRNA genes; LINE L1	small RNA genes: LOC122142124, LOC122142068, , U1, U2; Dfam TE: LINE/L1-Tx1 816bp, DNA/hAT-Charlie 551bp
+CC	131	A15_bin27958	NC_056586.1	27957000	27958000	A15	chromosome	1175	NA	smallRNA	tRNA genes (Gln, Ile, Phe, Pro)	small RNA genes: trnaq-uug, trnai-aau, , tRNA-Gln-CAG, tRNA-Phe-TTY, tRNA-Ile-ATT, tRNA-Pro-CCA, tRNA; Dfam TE: DNA 109bp, LTR/Gypsy 101bp
+CC	132	B7_bin1288	NC_056603.1	1287000	1288000	B7	chromosome	1146	NA	none	no annotation	
+CC	133	A11_bin6894	NC_056582.1	6893000	6894000	A11	chromosome	1134	NA	smallRNA	tRNA gene (Ser); U4 snRNA gene; DNA transposon hAT	small RNA genes: trnas-gcu, LOC122146733, , tRNA-Ser-AGY, U4, tRNA; Dfam TE: DNA/hAT-Blackjack 326bp
+CC	134	B15_bin12228	NC_056611.1	12227000	12228000	B15	chromosome	1126	NA	smallRNA	tRNA gene (Thr); DNA transposon PIF	small RNA genes: trnat-ugu, , tRNA-Thr-ACY, tRNA; Dfam TE: DNA/PIF-Harbinger 738bp, DNA/hAT-Ac 166bp
+CC	135	B21_bin18280	NC_056617.1	18279000	18280000	B21	chromosome	1124	NA	TE	Helitron	Dfam: RC/Helitron 868 bp
+CC	136	A17_bin19380	NC_056588.1	19379000	19380000	A17	chromosome	1121	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 203 bp; tandem repeat period 203
+CC	137	B1_bin32688	NC_056597.1	32687000	32688000	B1	chromosome	1105	NA	TE	LTR retrotransposon ERV1	Dfam: LTR/ERV1 1000 bp
+CC	138	B22_bin16814	NC_056618.1	16813000	16814000	B22	chromosome	1093	NA	TE	Penelope	Dfam: PLE 496 bp
+CC	139	A3_bin36712	NC_056574.1	36711000	36712000	A3	chromosome	1088	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 205 bp; tandem repeat period 205
+CC	140	B12_bin7523	NC_056608.1	7522000	7523000	B12	chromosome	1084	NA	smallRNA	tRNA gene (Leu); SINE	small RNA genes: trnal-aag, trnal-uag, , tRNA-Leu-CTY, tRNA; Dfam TE: SINE 956bp
+CC	141	B20_bin286	NC_056616.1	285000	286000	B20	chromosome	1071	NA	smallRNA	tRNA genes (Asp, Gly); U5 snRNA gene; Helitron	small RNA genes: LOC122141154, trnad-guc, trnag-ucc, , U5, tRNA-Asp-GAY, tRNA-Gly-GGA, tRNA; Dfam TE: RC/Helitron 1000bp
+CC	142	B19_bin18095	NC_056615.1	18094000	18095000	B19	chromosome	1063	NA	TE	Helitron	Dfam: RC/Helitron 618 bp
+CC	143	B12_bin7522	NC_056608.1	7521000	7522000	B12	chromosome	1059	NA	smallRNA	tRNA gene (Leu); SINE	small RNA genes: trnal-aag, , tRNA-Leu-CTY, tRNA; Dfam TE: SINE 742bp
+CC	144	A15_bin27956	NC_056586.1	27955000	27956000	A15	chromosome	1055	NA	smallRNA	tRNA genes (Gln, Ile, Pro); LINE L2	small RNA genes: trnai-aau, trnaq-uug, , tRNA-Ile-ATT, tRNA-Pro-CCA, tRNA; Dfam TE: LINE/L2 367bp, DNA 106bp, LTR/Gypsy 96bp
+CC	145	B20_bin4645	NC_056616.1	4644000	4645000	B20	chromosome	1052	NA	smallRNA	tRNA genes (Asp, Gly); U5 snRNA gene; Helitron	small RNA genes: trnad-guc, LOC122141162, , tRNA-Gly-GGA, tRNA-Asp-GAY, U5, tRNA; Dfam TE: RC/Helitron 1000bp
+CC	146	A17_bin19365	NC_056588.1	19364000	19365000	A17	chromosome	1038	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 204 bp; tandem repeat period 204
+CC	147	A15_bin2740	NC_056586.1	2739000	2740000	A15	chromosome	1037	NA	smallRNA	U6 snRNA gene; LINE Rex	small RNA genes: LOC122147902, , U6; Dfam TE: LINE/Rex-Babar 480bp
+CC	148	A11_bin20808	NC_056582.1	20807000	20808000	A11	chromosome	1030	NA	TE	LTR retrotransposon Pao	Dfam: LTR/Pao 954 bp
+CC	149	B13_bin22	NC_056609.1	21000	22000	B13	chromosome	1024	NA	rDNA45	45S rDNA: 28S	rRNA genes: 28S
+CC	150	B23_bin932	NC_056619.1	931000	932000	B23	chromosome	1014	NA	smallRNA	U1 snRNA gene; LINE L1	small RNA genes: LOC122142135, , U1; Dfam TE: LINE/L1-Tx1 1000bp
+CC	151	B23_bin933	NC_056619.1	932000	933000	B23	chromosome	1012	NA	smallRNA	U1/U2 snRNA genes; LINE L1	small RNA genes: LOC122142135, LOC122142076, , U1, U2; Dfam TE: LINE/L1-Tx1 727bp, DNA/hAT-Charlie 640bp
+CC	152	B7_bin29918	NC_056603.1	29917000	29918000	B7	chromosome	1007	NA	TE	Helitron	Dfam: RC/Helitron 839 bp
+CC	153	A3_bin18562	NC_056574.1	18561000	18562000	A3	chromosome	1005	NA	TE	Helitron	Dfam: RC/Helitron 943 bp
+CC	154	A15_bin1401	NC_056586.1	1400000	1401000	A15	chromosome	1003	NA	smallRNA	U6 snRNA gene; LINE Rex	small RNA genes: LOC122147900, , U6; Dfam TE: LINE/Rex-Babar 352bp
+CC	155	B10_bin1799	NC_056606.1	1798000	1799000	B10	chromosome	1001	NA	TE	Helitron	Dfam: RC/Helitron 996 bp
+CC	156	A20_bin1783	NC_056591.1	1782000	1783000	A20	chromosome	995	NA	smallRNA	tRNA genes (Lys, Ser)	small RNA genes: trnas-aga, trnak-uuu, , tRNA-Ser-TCY, tRNA-Lys-AAA, tRNA
+CC	157	A3_bin36635	NC_056574.1	36634000	36635000	A3	chromosome	990	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 202 bp; Dfam TE: LINE/L1-Tx1 998bp; tandem repeat period 202
+CC	158	A4_bin23997	NC_056575.1	23996000	23997000	A4	chromosome	985	NA	smallRNA	tRNA genes (Leu, Met); LINE L2	small RNA genes: trnal-cag, trnam-cau, , tRNA-Leu-CTG, tRNA-Met_v, tRNA; Dfam TE: LINE/L2 1002bp
+CC	159	A3_bin36507	NC_056574.1	36506000	36507000	A3	chromosome	972	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 206 bp; tandem repeat period 206
+CC	160	B23_bin897	NC_056619.1	896000	897000	B23	chromosome	962	NA	smallRNA	U2 snRNA gene; DNA transposon hAT	small RNA genes: LOC122142067, , U2; Dfam TE: DNA/hAT-Charlie 963bp
+CC	161	B13_bin27	NC_056609.1	26000	27000	B13	chromosome	959	NA	none	no annotation	
+CC	162	B22_bin13307	NC_056618.1	13306000	13307000	B22	chromosome	959	NA	TE	Helitron	Dfam: RC/Helitron 1000 bp
+CC	163	A2_bin18767	NC_056573.1	18766000	18767000	A2	chromosome	957	NA	TE	Helitron	Dfam: RC/Helitron 693 bp
+CC	164	A17_bin19333	NC_056588.1	19332000	19333000	A17	chromosome	957	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 203 bp; Dfam TE: LINE/L1-Tx1 991bp; tandem repeat period 203
+CC	165	B4_bin28589	NC_056600.1	28588000	28589000	B4	chromosome	956	NA	satellite	satellite DNA (166-bp unit)	TRF period 166, 6.0 copies
+CC	166	A15_bin1415	NC_056586.1	1414000	1415000	A15	chromosome	954	NA	smallRNA	U6 snRNA gene; LINE Rex	small RNA genes: LOC122147909, , U6; Dfam TE: LINE/Rex-Babar 481bp
+CC	167	A15_bin27957	NC_056586.1	27956000	27957000	A15	chromosome	953	NA	smallRNA	tRNA genes (Ala, Gln); LINE L2	small RNA genes: trnaa-agc, trnaq-cug, , tRNA-Ala-GCY, tRNA-Gln-CAA, tRNA; Dfam TE: LINE/L2 910bp
+CC	168	B13_bin36	NC_056609.1	35000	36000	B13	chromosome	950	NA	TE	DNA transposon Crypton	Dfam: DNA/Crypton-H 615 bp
+CC	169	B13_bin35	NC_056609.1	34000	35000	B13	chromosome	947	NA	TE	DNA transposon Crypton	Dfam: DNA/Crypton-H 528 bp
+CC	170	B20_bin4644	NC_056616.1	4643000	4644000	B20	chromosome	944	NA	smallRNA	tRNA genes (Asp, Gly); U5 snRNA gene; Helitron	small RNA genes: trnag-ucc, trnad-guc, LOC122141159, , tRNA-Gly-GGA, tRNA-Asp-GAY, U5, tRNA; Dfam TE: RC/Helitron 968bp
+CC	171	B15_bin20666	NC_056611.1	20665000	20666000	B15	chromosome	943	NA	TE	Helitron	Dfam: RC/Helitron 998 bp
+CC	172	A15_bin29044	NC_056586.1	29043000	29044000	A15	chromosome	925	NA	smallRNA	tRNA gene (Val)	small RNA genes: trnav-cac, , tRNA-Val-GTG, tRNA
+CC	173	B23_bin905	NC_056619.1	904000	905000	B23	chromosome	911	NA	smallRNA	U1 snRNA gene; LINE L1	small RNA genes: LOC122142133, , U1; Dfam TE: LINE/L1-Tx1 1000bp
+CC	174	A4_bin33722	NC_056575.1	33721000	33722000	A4	chromosome	908	NA	TE	Helitron	Dfam: RC/Helitron 565 bp
+CC	175	B13_bin79	NC_056609.1	78000	79000	B13	chromosome	903	NA	rDNA45	45S rDNA: 28S	rRNA genes: 28S
+CC	176	A17_bin19303	NC_056588.1	19302000	19303000	A17	chromosome	902	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 203 bp; Dfam TE: LINE/L1-Tx1 638bp; tandem repeat period 203
+CC	177	A20_bin1607	NC_056591.1	1606000	1607000	A20	chromosome	894	NA	smallRNA	tRNA genes (Lys, Ser)	small RNA genes: trnas-uga, trnak-uuu, trnas-aga, , tRNA-Ser-TCA_, tRNA-Lys-AAA, tRNA-Ser-TCY, tRNA
+CC	178	A17_bin26400	NC_056588.1	26399000	26400000	A17	chromosome	881	NA	TE	LTR retrotransposon Pao	Dfam: LTR/Pao 524 bp
+CC	179	A6_bin33152	NC_056577.1	33151000	33152000	A6	chromosome	873	NA	satellite	satellite DNA (403-bp unit)	TRF period 403, 2.1 copies; Dfam TE: RC/Helitron 1000bp
+CC	180	A20_bin149	NC_056591.1	148000	149000	A20	chromosome	872	NA	smallRNA	tRNA genes (His, Lys, Ser); DNA transposon Dada	small RNA genes: trnas-cga, trnak-uuu, , tRNA-His-CAY_, tRNA-Ser-TCA_, tRNA-Lys-AAA, tRNA; Dfam TE: DNA/Dada 994bp
+CC	181	B13_bin73	NC_056609.1	72000	73000	B13	chromosome	860	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes; tandem repeat period 219
+CC	182	A13_bin16619	NC_056584.1	16618000	16619000	A13	chromosome	855	NA	satellite	satellite DNA (201-bp unit)	TRF period 201, 5.1 copies; Dfam TE: RC/Helitron 999bp
+CC	183	B19_bin31266	NC_056615.1	31265000	31266000	B19	chromosome	851	NA	TE	Helitron	Dfam: RC/Helitron 1000 bp
+CC	184	A13_bin29271	NC_056584.1	29270000	29271000	A13	chromosome	819	NA	TE	Helitron	Dfam: RC/Helitron 1000 bp
+CC	185	A18_bin4183	NC_056589.1	4182000	4183000	A18	chromosome	814	NA	none	no annotation	Dfam TE: PLE 244bp
+CC	186	B11_bin4918	NC_056607.1	4917000	4918000	B11	chromosome	810	NA	TE	Helitron	Dfam: RC/Helitron 1000 bp
+CC	187	A18_bin4182	NC_056589.1	4181000	4182000	A18	chromosome	808	NA	TE	Penelope	Dfam: PLE 529 bp
+CC	188	A20_bin1771	NC_056591.1	1770000	1771000	A20	chromosome	807	NA	smallRNA	tRNA genes (Lys, Ser)	small RNA genes: trnas-aga, trnas-uga, , tRNA-Ser-TCY, tRNA-Lys-AAA, tRNA-Ser-TCA_, tRNA; Dfam TE: DNA/Dada 140bp
+CC	189	B7_bin1285	NC_056603.1	1284000	1285000	B7	chromosome	804	NA	none	no annotation	
+CC	190	A15_bin1394	NC_056586.1	1393000	1394000	A15	chromosome	803	NA	smallRNA	U6 snRNA gene; LINE Rex	small RNA genes: LOC122147910, , U6; Dfam TE: LINE/Rex-Babar 350bp
+CC	191	A18_bin23026	NC_056589.1	23025000	23026000	A18	chromosome	797	NA	TE	DNA transposon	Dfam: DNA 337 bp
+CC	192	B20_bin4642	NC_056616.1	4641000	4642000	B20	chromosome	796	NA	smallRNA	tRNA genes (Asp, Gly); U5 snRNA gene; Helitron	small RNA genes: trnag-ucc, trnad-guc, LOC122141157, , tRNA-Gly-GGA, tRNA-Asp-GAY, U5, tRNA; Dfam TE: RC/Helitron 972bp
+CC	193	A20_bin1769	NC_056591.1	1768000	1769000	A20	chromosome	795	NA	smallRNA	tRNA genes (His, Lys, Ser); DNA transposon Dada	small RNA genes: trnak-uuu, trnas-uga, trnah-gug, trnas-aga, , tRNA-Lys-AAA, tRNA-Ser-TCA_, tRNA-His-CAY_, tRNA-Ser-TCY, tRNA; Dfam TE: DNA/Dada 998bp
+CC	194	A11_bin1619	NC_056582.1	1618000	1619000	A11	chromosome	791	NA	smallRNA	tRNA genes (Glu, Lys, Tyr); tRNA-derived SINE	small RNA genes: trnae-cuc, trnak-uuu, , tRNA-Glu-GAG_v, tRNA-Tyr-TAC, tRNA-Glu-GAA, tRNA; Dfam TE: SINE/tRNA 590bp
+CC	195	A3_bin35795	NC_056574.1	35794000	35795000	A3	chromosome	785	NA	smallRNA	tRNA gene (Gly); DNA transposon TcMar	small RNA genes: tRNA-Gly-GGY, tRNA; Dfam TE: DNA/TcMar-Tc1 765bp
+CC	196	B4_bin30592	NC_056600.1	30591000	30592000	B4	chromosome	783	NA	TE	Helitron	Dfam: RC/Helitron 1000 bp
+CC	197	A7_bin26670	NC_056578.1	26669000	26670000	A7	chromosome	782	NA	TE	Helitron	Dfam: RC/Helitron 1000 bp
+CC	198	B7_bin1289	NC_056603.1	1288000	1289000	B7	chromosome	780	NA	none	no annotation	
+CC	199	B16_bin18093	NC_056612.1	18092000	18093000	B16	chromosome	775	NA	TE	LTR retrotransposon DIRS	Dfam: LTR/DIRS 1370 bp
+CC	200	B23_bin915	NC_056619.1	914000	915000	B23	chromosome	773	NA	smallRNA	U2 snRNA gene; DNA transposon hAT	small RNA genes: LOC122142069, , U2; Dfam TE: DNA/hAT-Charlie 986bp, RC/Helitron 57bp
+CC	201	A15_bin1377	NC_056586.1	1376000	1377000	A15	chromosome	767	NA	smallRNA	U6 snRNA gene; LINE Rex	small RNA genes: LOC122147883, , U6; Dfam TE: LINE/Rex-Babar 376bp
+CC	202	A5_bin34740	NC_056576.1	34739000	34740000	A5	chromosome	764	NA	TE	Helitron	Dfam: RC/Helitron 1226 bp
+CC	203	A2_bin358	NC_056573.1	357000	358000	A2	chromosome	763	NA	TE	Helitron	Dfam: RC/Helitron 999 bp
+CC	204	B22_bin32521	NC_056618.1	32520000	32521000	B22	chromosome	760	NA	satellite	satellite DNA (200-bp unit)	TRF period 200, 4.9 copies; Dfam TE: RC/Helitron 999bp
+CC	205	A15_bin29043	NC_056586.1	29042000	29043000	A15	chromosome	759	NA	smallRNA	tRNA gene (Val); DNA transposon Crypton	small RNA genes: tRNA-Val-GTG, tRNA-Val-GTY; Dfam TE: DNA/Crypton-H 357bp
+CC	206	B23_bin942	NC_056619.1	941000	942000	B23	chromosome	750	NA	smallRNA	U1/U2 snRNA genes; LINE L1	small RNA genes: LOC122142136, LOC122142087, , U1, U2; Dfam TE: LINE/L1-Tx1 755bp, DNA/hAT-Charlie 613bp
+CC	207	B23_bin5459	NC_056619.1	5458000	5459000	B23	chromosome	750	NA	TE	Helitron	Dfam: RC/Helitron 1520 bp
+CC	208	A18_bin7921	NC_056589.1	7920000	7921000	A18	chromosome	746	NA	rDNA45	45S rDNA spacer-like; DNA transposon Crypton	blastn to rDNA spacer bin CC|B13_bin54: 79% over 378 bp; Dfam TE: DNA/Crypton-H 490bp, DNA/TcMar-Pogo 393bp
+CC	209	A9_bin27901	NC_056580.1	27900000	27901000	A9	chromosome	745	NA	TE	Helitron	Dfam: RC/Helitron 1000 bp
+CC	210	B15_bin28578	NC_056611.1	28577000	28578000	B15	chromosome	741	NA	rDNA45	45S rDNA spacer-like; LTR retrotransposon DIRS	blastn to rDNA spacer bin CC|B13_bin5804: 99% over 843 bp; Dfam TE: LTR/DIRS 1000bp
+CC	211	A12_bin15960	NC_056583.1	15959000	15960000	A12	chromosome	740	NA	TE	Helitron	Dfam: RC/Helitron 996 bp
+CC	212	B12_bin7519	NC_056608.1	7518000	7519000	B12	chromosome	738	NA	smallRNA	tRNA gene (Leu); SINE	small RNA genes: trnal-aag, trnal-uag, , tRNA-Leu-CTA_, tRNA-Leu-CTY, tRNA; Dfam TE: SINE 752bp
+CC	213	B16_bin27596	NC_056612.1	27595000	27596000	B16	chromosome	738	NA	TE	Helitron	Dfam: RC/Helitron 1000 bp
+CC	214	B1_bin53	NC_056597.1	52000	53000	B1	chromosome	728	NA	TE	Helitron	Dfam: RC/Helitron 1000 bp
+CC	215	A3_bin36710	NC_056574.1	36709000	36710000	A3	chromosome	727	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; Dfam TE: DNA/TcMar 641bp, SINE/5S-Deu-L2 92bp
+CC	216	A20_bin1606	NC_056591.1	1605000	1606000	A20	chromosome	723	NA	smallRNA	tRNA genes (His, Lys, Ser); DNA transposon Dada	small RNA genes: trnak-uuu, trnas-aga, trnah-gug, , tRNA-Lys-AAA, tRNA-Ser-TCY, tRNA-His-CAY_, tRNA; Dfam TE: DNA/Dada 854bp
+CC	217	B20_bin4633	NC_056616.1	4632000	4633000	B20	chromosome	723	NA	smallRNA	tRNA genes (Asp, Gly); U5 snRNA gene; Helitron	small RNA genes: LOC122141156, trnad-guc, LOC122141170, , U5, tRNA-Gly-GGA, tRNA-Asp-GAY, tRNA; Dfam TE: RC/Helitron 1025bp
+CC	218	B17_bin22381	NC_056613.1	22380000	22381000	B17	chromosome	722	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415
+CC	219	A17_bin19326	NC_056588.1	19325000	19326000	A17	chromosome	713	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 203 bp; Dfam TE: LINE/L1-Tx1 197bp, SINE/5S-Deu-L2 99bp; tandem repeat period 203
+CC	220	B9_bin2340	NC_056605.1	2339000	2340000	B9	chromosome	713	NA	TE	LTR retrotransposon DIRS	Dfam: LTR/DIRS 1000 bp; Swiss-Prot: Transposon Ty3-I Gag-Pol polyprotein (Saccharomyces cerevisiae (strain ATCC 204508 / S288c), E=4e-11)
+CC	221	A25_bin513	NC_056596.1	512000	513000	A25	chromosome	706	NA	TE	Penelope	Dfam: PLE 523 bp
+CC	222	B19_bin21319	NC_056615.1	21318000	21319000	B19	chromosome	698	NA	TE	Helitron	Dfam: RC/Helitron 897 bp
+CC	223	A7_bin26665	NC_056578.1	26664000	26665000	A7	chromosome	694	NA	TE	Helitron	Dfam: RC/Helitron 1000 bp
+CC	224	A20_bin142	NC_056591.1	141000	142000	A20	chromosome	693	NA	smallRNA	tRNA genes (His, Lys, Ser); DNA transposon Dada	small RNA genes: trnah-gug, trnas-cga, trnak-uuu, , tRNA-His-CAY_, tRNA-Ser-TCA_, tRNA-Lys-AAA, tRNA; Dfam TE: DNA/Dada 995bp
+CC	225	B5_bin12950	NC_056601.1	12949000	12950000	B5	chromosome	690	NA	satellite	satellite DNA (201-bp unit)	TRF period 201, 5.0 copies; Dfam TE: RC/Helitron 1000bp
+CC	226	B15_bin2601	NC_056611.1	2600000	2601000	B15	chromosome	689	NA	TE	Helitron	Dfam: RC/Helitron 1000 bp
+CC	227	A18_bin23151	NC_056589.1	23150000	23151000	A18	chromosome	688	NA	satellite	satellite DNA (401-bp unit)	TRF period 401, 2.4 copies; Dfam TE: RC/Helitron 1000bp
+CC	228	B13_bin5804	NC_056609.1	5803000	5804000	B13	chromosome	686	NA	TE	LTR retrotransposon DIRS	Dfam: LTR/DIRS 1000 bp
+CC	229	B23_bin944	NC_056619.1	943000	944000	B23	chromosome	682	NA	smallRNA	U1 snRNA gene; LINE L1	small RNA genes: U1; Dfam TE: LINE/L1-Tx1 978bp
+CC	230	A3_bin36713	NC_056574.1	36712000	36713000	A3	chromosome	675	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 203 bp; tandem repeat period 203
+CC	231	A11_bin1618	NC_056582.1	1617000	1618000	A11	chromosome	667	NA	smallRNA	tRNA gene (Arg); tRNA-derived SINE	small RNA genes: trnar-acg, , tRNA-Arg-CGY, tRNA; Dfam TE: SINE/tRNA 995bp
+CC	232	A9_bin4187	NC_056580.1	4186000	4187000	A9	chromosome	666	NA	satellite	satellite DNA (331-bp unit)	TRF period 331, 2.4 copies; Dfam TE: SINE 997bp
+CC	233	B13_bin32	NC_056609.1	31000	32000	B13	chromosome	665	NA	satellite	satellite DNA (226-bp unit)	TRF period 226, 2.3 copies
+CC	234	A5_bin1548	NC_056576.1	1547000	1548000	A5	chromosome	662	NA	TE	LTR retrotransposon DIRS	Dfam: LTR/DIRS 999 bp; Swiss-Prot: Transposon Ty3-I Gag-Pol polyprotein (Saccharomyces cerevisiae (strain ATCC 204508 / S288c), E=6e-13)
+CC	235	A3_bin35797	NC_056574.1	35796000	35797000	A3	chromosome	661	NA	smallRNA	tRNA gene (Gly); DNA transposon TcMar	small RNA genes: trnag-gcc, , tRNA-Gly-GGY, tRNA; Dfam TE: DNA/TcMar-Tc1 800bp, RC/Helitron 375bp
+CC	236	A11_bin1614	NC_056582.1	1613000	1614000	A11	chromosome	656	NA	smallRNA	tRNA genes (Arg, Glu, Tyr); tRNA-derived SINE	small RNA genes: trnar-acg, trnae-cuc, trnae-uuc, , tRNA-Arg-CGY, tRNA-Glu-GAG_v, tRNA-Tyr-TAC, tRNA-Glu-GAA, tRNA; Dfam TE: SINE/tRNA 1000bp
+CC	237	A15_bin1403	NC_056586.1	1402000	1403000	A15	chromosome	653	NA	smallRNA	U6 snRNA gene; LINE Rex	small RNA genes: LOC122147901, , U6; Dfam TE: LINE/Rex-Babar 391bp
+CC	238	B16_bin271	NC_056612.1	270000	271000	B16	chromosome	653	NA	TE	LINE I	Dfam: LINE/I 741 bp
+CC	239	B13_bin11	NC_056609.1	10000	11000	B13	chromosome	652	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes; tandem repeat period 110
+CC	240	A1_bin19740	NC_056572.1	19739000	19740000	A1	chromosome	637	NA	TE	LTR retrotransposon	Dfam: LTR 565 bp
+CC	241	B3_bin35205	NC_056599.1	35204000	35205000	B3	chromosome	633	NA	TE	Helitron	Dfam: RC/Helitron 1000 bp
+CC	242	A17_bin19334	NC_056588.1	19333000	19334000	A17	chromosome	632	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 204 bp; tandem repeat period 204
+CC	243	B23_bin884	NC_056619.1	883000	884000	B23	chromosome	629	NA	smallRNA	U1/U2 snRNA genes; LINE L1	small RNA genes: LOC122142130, LOC122142074, , U1, U2; Dfam TE: LINE/L1-Tx1 943bp, DNA/hAT-Charlie 451bp
+CC	244	A12_bin15958	NC_056583.1	15957000	15958000	A12	chromosome	626	NA	TE	Helitron	Dfam: RC/Helitron 1000 bp
+CC	245	A20_bin154	NC_056591.1	153000	154000	A20	chromosome	624	NA	smallRNA	tRNA genes (His, Lys, Ser); DNA transposon Dada	small RNA genes: trnas-cga, trnak-uuu, trnas-aga, , tRNA-His-CAY_, tRNA-Ser-TCA_, tRNA-Lys-AAA, tRNA-Ser-TCY, tRNA; Dfam TE: DNA/Dada 1000bp
+CC	246	B13_bin20	NC_056609.1	19000	20000	B13	chromosome	624	NA	rDNA45	45S rDNA: 28S	rRNA genes: 28S
+CC	247	A25_bin16620	NC_056596.1	16619000	16620000	A25	chromosome	623	NA	TE	Helitron	Dfam: RC/Helitron 1000 bp
+CC	248	A7_bin26669	NC_056578.1	26668000	26669000	A7	chromosome	619	NA	TE	Helitron	Dfam: RC/Helitron 999 bp
+CC	249	A20_bin17666	NC_056591.1	17665000	17666000	A20	chromosome	618	NA	TE	Helitron	Dfam: RC/Helitron 1000 bp
+CC	250	B2_bin22718	NC_056598.1	22717000	22718000	B2	chromosome	612	NA	TE	Helitron	Dfam: RC/Helitron 1069 bp
+CC	251	B1_bin32658	NC_056597.1	32657000	32658000	B1	chromosome	607	NA	TE	LTR retrotransposon ERV1	Dfam: LTR/ERV1 831 bp
+CC	252	A4_bin23996	NC_056575.1	23995000	23996000	A4	chromosome	606	NA	smallRNA	tRNA genes (Leu, Met); LINE L2	small RNA genes: trnal-cag, trnam-cau, , tRNA-Leu-CTG, tRNA-Met_v, tRNA; Dfam TE: LINE/L2 1001bp
+CC	253	A7_bin23547	NC_056578.1	23546000	23547000	A7	chromosome	600	NA	TE	Helitron	Dfam: RC/Helitron 1000 bp
+CC	254	B13_bin63	NC_056609.1	62000	63000	B13	chromosome	595	NA	rDNA45	45S rDNA: 28S	rRNA genes: 28S; Swiss-Prot: Protein TAR1 (Saccharomyces cerevisiae (strain ATCC 204508 / S288c), E=4e-13)
+CC	255	A19_bin4889	NC_056590.1	4888000	4889000	A19	chromosome	594	NA	TE	Helitron	Dfam: RC/Helitron 1000 bp
+CC	256	A25_bin512	NC_056596.1	511000	512000	A25	chromosome	593	NA	TE	Penelope	Dfam: PLE 672 bp
+CC	257	B23_bin888	NC_056619.1	887000	888000	B23	chromosome	583	NA	smallRNA	U1 snRNA gene; LINE L1	small RNA genes: U1; Dfam TE: LINE/L1-Tx1 1000bp
+CC	258	A4_bin24002	NC_056575.1	24001000	24002000	A4	chromosome	580	NA	smallRNA	tRNA genes (Leu, Met); LINE L2	small RNA genes: trnal-cag, trnam-cau, , tRNA-Leu-CTG, tRNA-Met_v, tRNA; Dfam TE: LINE/L2 981bp
+CC	259	B19_bin23705	NC_056615.1	23704000	23705000	B19	chromosome	577	NA	TE	Helitron	Dfam: RC/Helitron 998 bp
+CC	260	A3_bin35794	NC_056574.1	35793000	35794000	A3	chromosome	576	NA	smallRNA	tRNA gene (Gly); Helitron	small RNA genes: trnag-gcc, , tRNA-Gly-GGY, tRNA-Gly-GGG, tRNA; Dfam TE: RC/Helitron 923bp, LINE/L2 13bp
+CC	261	B23_bin930	NC_056619.1	929000	930000	B23	chromosome	576	NA	smallRNA	U2 snRNA gene; LINE L1	small RNA genes: LOC122142072, , U2; Dfam TE: LINE/L1-Tx1 878bp, DNA/hAT-Charlie 122bp
+CI	1	3_bin48979	NC_067222.1	48978000	48979000	3	chromosome	817	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 180 bp; tandem repeat period 180
+MP	1	1_bin51137	CM113367.1	51136000	51137000	1	chromosome	136	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 180 bp; tandem repeat period 180
+MP	2	1_bin51144	CM113367.1	51143000	51144000	1	chromosome	128	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 180 bp; tandem repeat period 180
+MP	3	1_bin51143	CM113367.1	51142000	51143000	1	chromosome	120	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 180 bp; tandem repeat period 180
+MP	4	1_bin51114	CM113367.1	51113000	51114000	1	chromosome	117	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 180 bp; tandem repeat period 180
+MP	5	1_bin51133	CM113367.1	51132000	51133000	1	chromosome	109	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 180 bp; tandem repeat period 180
+MP	6	1_bin51124	CM113367.1	51123000	51124000	1	chromosome	104	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 180 bp; tandem repeat period 180
+MP	7	1_bin51151	CM113367.1	51150000	51151000	1	chromosome	104	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 180 bp; tandem repeat period 180
+MP	8	1_bin51106	CM113367.1	51105000	51106000	1	chromosome	97	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 180 bp; tandem repeat period 180
+MP	9	1_bin51131	CM113367.1	51130000	51131000	1	chromosome	97	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 180 bp; tandem repeat period 180
+MP	10	1_bin51109	CM113367.1	51108000	51109000	1	chromosome	94	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 180 bp; tandem repeat period 180
+MP	11	1_bin51128	CM113367.1	51127000	51128000	1	chromosome	92	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 180 bp; tandem repeat period 180
+MP	12	1_bin51146	CM113367.1	51145000	51146000	1	chromosome	90	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 180 bp; tandem repeat period 180
+MP	13	1_bin51147	CM113367.1	51146000	51147000	1	chromosome	85	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 180 bp; tandem repeat period 180
+MP	14	9_bin464	CM113375.1	463000	464000	9	chromosome	85	NA	none	no annotation	Dfam TE: PLE 233bp
+MP	15	1_bin51136	CM113367.1	51135000	51136000	1	chromosome	81	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 180 bp; tandem repeat period 180
+MP	16	1_bin51116	CM113367.1	51115000	51116000	1	chromosome	80	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 180 bp; Dfam TE: LINE/L1-Tx1 341bp; tandem repeat period 180
+MP	17	1_bin51123	CM113367.1	51122000	51123000	1	chromosome	80	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 180 bp; tandem repeat period 180
+MP	18	1_bin51138	CM113367.1	51137000	51138000	1	chromosome	79	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 180 bp; tandem repeat period 180
+MP	19	1_bin51132	CM113367.1	51131000	51132000	1	chromosome	77	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 180 bp; tandem repeat period 180
+MP	20	1_bin51108	CM113367.1	51107000	51108000	1	chromosome	74	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 180 bp; tandem repeat period 180
+MP	21	1_bin51111	CM113367.1	51110000	51111000	1	chromosome	74	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 180 bp; tandem repeat period 180
+MP	22	1_bin51107	CM113367.1	51106000	51107000	1	chromosome	72	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 180 bp; tandem repeat period 180
+MP	23	1_bin51105	CM113367.1	51104000	51105000	1	chromosome	70	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 180 bp; Dfam TE: LINE/L1-Tx1 53bp; tandem repeat period 180
+MP	24	1_bin51115	CM113367.1	51114000	51115000	1	chromosome	70	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 180 bp; tandem repeat period 180
+MP	25	1_bin45015	CM113367.1	45014000	45015000	1	chromosome	69	NA	rDNA45	45S rDNA: spacer	full 45S unit (blastn, IGS; 352-bp IGS subrepeat), annot_v2 stage 2
+MP	26	1_bin44976	CM113367.1	44975000	44976000	1	chromosome	67	NA	rDNA45	45S rDNA: spacer	full 45S unit (blastn, IGS), annot_v2 stage 2
+MP	27	1_bin51104	CM113367.1	51103000	51104000	1	chromosome	67	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 180 bp; tandem repeat period 180
+MP	28	1_bin44992	CM113367.1	44991000	44992000	1	chromosome	65	NA	rDNA45	45S rDNA: spacer	full 45S unit (blastn, IGS; 165-bp IGS subrepeat), annot_v2 stage 2
+MP	29	1_bin51125	CM113367.1	51124000	51125000	1	chromosome	64	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 180 bp; tandem repeat period 180
+MP	30	1_bin44997	CM113367.1	44996000	44997000	1	chromosome	62	NA	rDNA45	45S rDNA: spacer	full 45S unit (blastn, IGS), annot_v2 stage 2
+JY	1	47_bin15255	NC_039289.1	15254000	15255000	47	chromosome	489958	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 288 bp; Dfam TE: LINE/L1-Tx1 1000bp; tandem repeat period 288
+JY	2	10_bin919	NC_039252.1	918000	919000	10	chromosome	424936	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 277 bp; tandem repeat period 141
+JY	3	47_bin15252	NC_039289.1	15251000	15252000	47	chromosome	306803	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 496 bp; tandem repeat period 496
+JY	4	42_bin221	NC_039284.1	220000	221000	42	chromosome	278061	NA	rDNA45	45S rDNA spacer-like	blastn to rDNA spacer bin CC|B13_bin73: 79% over 988 bp; tandem repeat period 108
+JY	5	36_bin3282	NC_039278.1	3281000	3282000	36	chromosome	264803	NA	satellite	satellite DNA (263-bp unit)	TRF period 263, 3.8 copies; Dfam TE: LTR/DIRS 1000bp
+JY	6	47_bin15258	NC_039289.1	15257000	15258000	47	chromosome	259507	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 290 bp; tandem repeat period 290
+JY	7	36_bin3284	NC_039278.1	3283000	3284000	36	chromosome	242113	NA	satellite	satellite DNA (263-bp unit)	TRF period 263, 3.8 copies
+JY	8	47_bin15253	NC_039289.1	15252000	15253000	47	chromosome	212527	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415
+JY	9	36_bin3283	NC_039278.1	3282000	3283000	36	chromosome	206880	NA	satellite	satellite DNA (263-bp unit)	TRF period 263, 3.8 copies; Dfam TE: LTR/DIRS 1000bp
+JY	10	47_bin15259	NC_039289.1	15258000	15259000	47	chromosome	197919	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 500 bp; tandem repeat period 500
+JY	11	16_bin11787	NC_039258.1	11786000	11787000	16	chromosome	196952	NA	satellite	satellite DNA (263-bp unit)	TRF period 263, 3.8 copies
+JY	12	47_bin15256	NC_039289.1	15255000	15256000	47	chromosome	191566	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 500 bp; tandem repeat period 500
+JY	13	50_bin15933	NC_039292.1	15932000	15933000	50	chromosome	184390	NA	satellite	satellite DNA (263-bp unit)	TRF period 263, 3.8 copies; Dfam TE: LTR/DIRS 1000bp
+JY	14	47_bin15699	NC_039289.1	15698000	15699000	47	chromosome	184277	NA	satellite	satellite DNA (263-bp unit)	TRF period 263, 3.8 copies; Dfam TE: LTR/DIRS 1000bp
+JY	15	16_bin11788	NC_039258.1	11787000	11788000	16	chromosome	182218	NA	satellite	satellite DNA (263-bp unit)	TRF period 263, 3.8 copies; Dfam TE: LTR/DIRS 1000bp
+JY	16	36_bin3280	NC_039278.1	3279000	3280000	36	chromosome	180837	NA	satellite	satellite DNA (263-bp unit)	TRF period 263, 3.8 copies; Dfam TE: LTR/DIRS 1000bp
+JY	17	47_bin15260	NC_039289.1	15259000	15260000	47	chromosome	170933	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 491 bp; tandem repeat period 491
+JY	18	1_bin21919	NC_039243.1	21918000	21919000	1	chromosome	158067	NA	TE	DNA transposon	Dfam: DNA 444 bp
+JY	19	19_bin2167	NC_039261.1	2166000	2167000	19	chromosome	155456	NA	smallRNA	tRNA genes (Asp, Gly); tRNA-derived SINE	small RNA genes: trnag-ucc, trnad-guc, transfer RNA glycine (anticodon UCC), transfer RNA aspartic acid (anticodon GUC), tRNA-Gly-GGA, tRNA-Asp-GAY, tRNA; Dfam TE: SINE/tRNA 627bp, LINE/L2 347bp
+JY	20	36_bin3281	NC_039278.1	3280000	3281000	36	chromosome	147596	NA	satellite	satellite DNA (263-bp unit)	TRF period 263, 3.8 copies; Dfam TE: LTR/DIRS 1000bp
+JY	21	9_bin684	NC_039251.1	683000	684000	9	chromosome	147011	NA	satellite	satellite DNA (263-bp unit)	TRF period 263, 3.8 copies; Dfam TE: LTR/DIRS 1000bp
+JY	22	42_bin2563	NC_039284.1	2562000	2563000	42	chromosome	144947	NA	rDNA45	45S rDNA spacer-like	blastn to rDNA spacer bin CC|B13_bin53: 79% over 789 bp
+JY	23	36_bin3278	NC_039278.1	3277000	3278000	36	chromosome	144876	NA	satellite	satellite DNA (263-bp unit)	TRF period 263, 3.8 copies; Dfam TE: LTR/DIRS 1000bp
+JY	24	3_bin22456	NC_039245.1	22455000	22456000	3	chromosome	130967	NA	satellite	satellite DNA (263-bp unit)	TRF period 263, 3.8 copies
+JY	25	42_bin1685	NC_039284.1	1684000	1685000	42	chromosome	129637	NA	rDNA45	45S rDNA spacer-like; LTR retrotransposon DIRS	blastn to rDNA spacer bin CC|B13_bin67: 81% over 329 bp; Dfam TE: LTR/DIRS 376bp, LINE/L2 31bp
+JY	26	47_bin15261	NC_039289.1	15260000	15261000	47	chromosome	121656	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 288 bp; tandem repeat period 288
+JY	27	19_bin2168	NC_039261.1	2167000	2168000	19	chromosome	114695	NA	smallRNA	tRNA gene (Gly)	small RNA genes: tRNA-Gly-GGA
+JY	28	47_bin15257	NC_039289.1	15256000	15257000	47	chromosome	108469	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 290 bp; tandem repeat period 290
+JY	29	18_bin20854	NC_039260.1	20853000	20854000	18	chromosome	104229	NA	rDNA45	45S rDNA: 18S	rRNA genes: 18S; Dfam TE: DNA/TcMar-Tc1 59bp
+JY	30	50_bin16740	NC_039292.1	16739000	16740000	50	chromosome	93181	NA	satellite	satellite DNA (263-bp unit)	TRF period 263, 3.8 copies; Dfam TE: LTR/DIRS 1000bp
+JY	31	12_bin21068	NC_039254.1	21067000	21068000	12	chromosome	90424	NA	satellite	satellite DNA (263-bp unit)	TRF period 263, 3.8 copies; Dfam TE: LTR/DIRS 1000bp
+JY	32	47_bin15698	NC_039289.1	15697000	15698000	47	chromosome	90122	NA	satellite	satellite DNA (263-bp unit)	TRF period 263, 3.8 copies; Dfam TE: LTR/DIRS 1000bp
+JY	33	12_bin21069	NC_039254.1	21068000	21069000	12	chromosome	89878	NA	satellite	satellite DNA (263-bp unit)	TRF period 263, 3.8 copies; Dfam TE: LTR/DIRS 1000bp
+JY	34	50_bin16736	NC_039292.1	16735000	16736000	50	chromosome	87285	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; Dfam TE: LINE/L1-Tx1 999bp
+JY	35	47_bin15692	NC_039289.1	15691000	15692000	47	chromosome	86754	NA	satellite	satellite DNA (263-bp unit)	TRF period 263, 2.9 copies; Dfam TE: LTR/DIRS 773bp
+JY	36	10_bin5	NC_039252.1	4000	5000	10	chromosome	86550	NA	smallRNA	tRNA genes (Gln, Ile, Phe, Pro); DNA transposon Dada	small RNA genes: trnaq-uug, trnai-gau, trnai-aau, trnap-ugg, transfer RNA glutamine (anticodon UUG), transfer RNA isoleucine (anticodon GAU), transfer RNA isoleucine (anticodon AAU), transfer RNA proline (anticodon UGG), tRNA-Gln-CAG, tRNA-Phe-TTY, tRNA-Ile-ATT, tRNA-Pro-CCA, tRNA; Dfam TE: DNA/Dada 1000bp
+JY	37	36_bin3279	NC_039278.1	3278000	3279000	36	chromosome	86488	NA	satellite	satellite DNA (263-bp unit)	TRF period 263, 3.8 copies; Dfam TE: LTR/DIRS 1000bp
+JY	38	47_bin15693	NC_039289.1	15692000	15693000	47	chromosome	85930	NA	satellite	satellite DNA (263-bp unit)	TRF period 263, 3.8 copies; Dfam TE: LTR/DIRS 999bp
+JY	39	50_bin15942	NC_039292.1	15941000	15942000	50	chromosome	84415	NA	satellite	satellite DNA (263-bp unit)	TRF period 263, 3.8 copies; Dfam TE: LTR/DIRS 999bp
+JY	40	47_bin15688	NC_039289.1	15687000	15688000	47	chromosome	82244	NA	satellite	satellite DNA (263-bp unit)	TRF period 263, 3.8 copies; Dfam TE: LTR/DIRS 999bp
+JY	41	36_bin3277	NC_039278.1	3276000	3277000	36	chromosome	80600	NA	satellite	satellite DNA (263-bp unit)	TRF period 263, 3.5 copies; Dfam TE: LTR/DIRS 931bp
+JY	42	47_bin15696	NC_039289.1	15695000	15696000	47	chromosome	79547	NA	satellite	satellite DNA (263-bp unit)	TRF period 263, 3.8 copies; Dfam TE: LTR/DIRS 1000bp
+JY	43	4_bin16185	NC_039246.1	16184000	16185000	4	chromosome	79341	NA	rDNA45	45S rDNA: 28S	rRNA genes: 28S; Swiss-Prot: Nuclear respiratory factor 1 (Danio rerio, E=5e-06)
+JY	44	45_bin15578	NC_039287.1	15577000	15578000	45	chromosome	77717	NA	rDNA45	45S rDNA: 28S	rRNA genes: 28S
+JY	45	47_bin15254	NC_039289.1	15253000	15254000	47	chromosome	76413	NA	satellite	satellite DNA (359-bp unit)	TRF period 359, 1.9 copies; Dfam TE: LINE/L2 169bp
+JY	46	50_bin16737	NC_039292.1	16736000	16737000	50	chromosome	72987	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 263 bp; Dfam TE: LTR/DIRS 559bp; tandem repeat period 263
+JY	47	50_bin15940	NC_039292.1	15939000	15940000	50	chromosome	72088	NA	satellite	satellite DNA (263-bp unit)	TRF period 263, 3.8 copies; Dfam TE: LTR/DIRS 1000bp
+JY	48	19_bin2166	NC_039261.1	2165000	2166000	19	chromosome	70902	NA	TE	LINE L2	Dfam: LINE/L2 587 bp
+JY	49	47_bin15691	NC_039289.1	15690000	15691000	47	chromosome	70297	NA	satellite	satellite DNA (263-bp unit)	TRF period 263, 3.8 copies; Dfam TE: LTR/DIRS 1000bp
+JY	50	50_bin15274	NC_039292.1	15273000	15274000	50	chromosome	69462	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; Dfam TE: LINE/L1-Tx1 761bp
+JY	51	46_bin6	NC_039288.1	5000	6000	46	chromosome	68797	NA	satellite	satellite DNA (852-bp unit)	TRF period 852, 11.8 copies over 10 kb; TE fragments of ~100 bp within each unit; annot_v2 stage 2
+JY	52	14_bin1382	NC_039256.1	1381000	1382000	14	chromosome	68678	NA	smallRNA	tRNA gene (Ser)	small RNA genes: tRNA-Ser-AGY; Dfam TE: DNA/Dada 255bp
+JY	53	50_bin15932	NC_039292.1	15931000	15932000	50	chromosome	68304	NA	satellite	satellite DNA (263-bp unit)	TRF period 263, 2.1 copies; Dfam TE: LTR/DIRS 1067bp
+JY	54	31_bin401	NC_039273.1	400000	401000	31	chromosome	67901	NA	none	no annotation	
+JY	55	33_bin968	NC_039275.1	967000	968000	33	chromosome	67353	NA	TE	DNA transposon hAT	Dfam: DNA/hAT-Tip100 500 bp
+JY	56	50_bin15934	NC_039292.1	15933000	15934000	50	chromosome	67116	NA	satellite	satellite DNA (263-bp unit)	TRF period 263, 3.8 copies; Dfam TE: LTR/DIRS 1000bp
+JY	57	46_bin2	NC_039288.1	1000	2000	46	chromosome	65749	NA	satellite	satellite DNA (852-bp unit)	TRF period 852, 11.8 copies over 10 kb; TE fragments of ~100 bp within each unit; annot_v2 stage 2
+JY	58	50_bin16739	NC_039292.1	16738000	16739000	50	chromosome	65633	NA	satellite	satellite DNA (263-bp unit)	TRF period 263, 3.8 copies; Dfam TE: LTR/DIRS 1000bp
+JY	59	50_bin15946	NC_039292.1	15945000	15946000	50	chromosome	65085	NA	satellite	satellite DNA (263-bp unit)	TRF period 263, 3.8 copies; Dfam TE: LTR/DIRS 1000bp
+JY	60	10_bin6	NC_039252.1	5000	6000	10	chromosome	64251	NA	smallRNA	tRNA gene (Ala)	small RNA genes: trnaa-agc, transfer RNA alanine (anticodon AGC), tRNA-Ala-GCY, tRNA
+JY	61	4_bin16184	NC_039246.1	16183000	16184000	4	chromosome	60150	NA	rDNA45	45S rDNA: 28S	rRNA genes: 28S
+JY	62	45_bin15579	NC_039287.1	15578000	15579000	45	chromosome	58831	NA	rDNA45	45S rDNA: 28S	rRNA genes: 28S
+JY	63	18_bin20855	NC_039260.1	20854000	20855000	18	chromosome	57085	NA	rDNA45	45S rDNA: 18S	rRNA genes: 18S; Dfam TE: DNA/Zisupton 181bp, RC/Helitron 22bp
+JY	64	46_bin5	NC_039288.1	4000	5000	46	chromosome	56812	NA	satellite	satellite DNA (852-bp unit)	TRF period 852, 11.8 copies over 10 kb; TE fragments of ~100 bp within each unit; annot_v2 stage 2
+JY	65	47_bin15687	NC_039289.1	15686000	15687000	47	chromosome	56597	NA	satellite	satellite DNA (263-bp unit)	TRF period 263, 3.8 copies; Dfam TE: LTR/DIRS 1000bp
+JY	66	50_bin15936	NC_039292.1	15935000	15936000	50	chromosome	55631	NA	satellite	satellite DNA (263-bp unit)	TRF period 263, 3.8 copies; Dfam TE: LTR/DIRS 1000bp
+JY	67	46_bin7	NC_039288.1	6000	7000	46	chromosome	55233	NA	satellite	satellite DNA (852-bp unit)	TRF period 852, 11.8 copies over 10 kb; TE fragments of ~100 bp within each unit; annot_v2 stage 2
+JY	68	36_bin3285	NC_039278.1	3284000	3285000	36	chromosome	54254	NA	satellite	satellite DNA (263-bp unit)	TRF period 263, 3.8 copies; Dfam TE: LTR/DIRS 1000bp
+JY	69	4_bin16183	NC_039246.1	16182000	16183000	4	chromosome	54150	NA	rDNA45	45S rDNA: 28S	rRNA genes: 28S; Dfam TE: DNA/TcMar-Tc1 77bp
+JY	70	9_bin685	NC_039251.1	684000	685000	9	chromosome	54140	NA	satellite	satellite DNA (263-bp unit)	TRF period 263, 2.5 copies; Dfam TE: LTR/DIRS 995bp
+JY	71	50_bin15941	NC_039292.1	15940000	15941000	50	chromosome	53991	NA	satellite	satellite DNA (263-bp unit)	TRF period 263, 3.8 copies; Dfam TE: LTR/DIRS 1000bp
+JY	72	50_bin15947	NC_039292.1	15946000	15947000	50	chromosome	53948	NA	satellite	satellite DNA (263-bp unit)	TRF period 263, 3.8 copies; Dfam TE: LTR/DIRS 995bp
+JY	73	46_bin1	NC_039288.1	0	1000	46	chromosome	53661	NA	satellite	satellite DNA (852-bp unit)	TRF period 852, 11.8 copies over 10 kb; TE fragments of ~100 bp within each unit; annot_v2 stage 2
+JY	74	50_bin15939	NC_039292.1	15938000	15939000	50	chromosome	53558	NA	satellite	satellite DNA (263-bp unit)	TRF period 263, 2.8 copies; Dfam TE: LTR/DIRS 1000bp
+JY	75	47_bin15689	NC_039289.1	15688000	15689000	47	chromosome	53455	NA	satellite	satellite DNA (263-bp unit)	TRF period 263, 3.8 copies; Dfam TE: LTR/DIRS 1000bp
+JY	76	47_bin15694	NC_039289.1	15693000	15694000	47	chromosome	53286	NA	satellite	satellite DNA (263-bp unit)	TRF period 263, 3.8 copies; Dfam TE: LTR/DIRS 1000bp
+JY	77	47_bin15251	NC_039289.1	15250000	15251000	47	chromosome	53158	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 290 bp; tandem repeat period 290
+JY	78	21_bin20610	NC_039263.1	20609000	20610000	21	chromosome	52612	NA	satellite	satellite DNA (224-bp unit)	TRF period 224, 2.7 copies; Dfam TE: LTR/DIRS 1000bp
+JY	79	31_bin25872	NC_039273.1	25871000	25872000	31	chromosome	52510	NA	TE	Helitron	Dfam: RC/Helitron 912 bp
+JY	80	9_bin35442	NC_039251.1	35441000	35442000	9	chromosome	51908	NA	satellite	satellite DNA (224-bp unit)	TRF period 224, 2.7 copies; Dfam TE: LTR/DIRS 998bp
+JY	81	46_bin9	NC_039288.1	8000	9000	46	chromosome	51517	NA	satellite	satellite DNA (852-bp unit)	TRF period 852, 11.8 copies over 10 kb; TE fragments of ~100 bp within each unit; annot_v2 stage 2
+JY	82	2_bin8932	NC_039244.1	8931000	8932000	2	chromosome	50358	NA	satellite	satellite DNA (121-bp unit)	TRF period 121, 8.3 copies; Dfam TE: DNA 997bp
+JY	83	50_bin15938	NC_039292.1	15937000	15938000	50	chromosome	50255	NA	satellite	satellite DNA (263-bp unit)	TRF period 263, 3.8 copies; Dfam TE: LTR/DIRS 1000bp
+JY	84	34_bin2480	NC_039276.1	2479000	2480000	34	chromosome	49578	NA	TE	Helitron	Dfam: RC/Helitron 1122 bp
+JY	85	12_bin21070	NC_039254.1	21069000	21070000	12	chromosome	47654	NA	satellite	satellite DNA (263-bp unit)	TRF period 263, 3.3 copies; Dfam TE: LTR/DIRS 870bp, LINE/RTE-BovB 132bp
+JY	86	10_bin7	NC_039252.1	6000	7000	10	chromosome	47136	NA	smallRNA	tRNA genes (Gln, Ile, Phe)	small RNA genes: trnaq-uug, trnaf-gaa, transfer RNA glutamine (anticodon UUG), transfer RNA phenylalanine (anticodon GAA), tRNA-Gln-CAA, tRNA-Gln-CAG, tRNA-Phe-TTY, tRNA-Ile-ATT, tRNA
+JY	87	50_bin16728	NC_039292.1	16727000	16728000	50	chromosome	46712	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; Dfam TE: LINE/L1-Tx1 1000bp
+JY	88	35_bin567	NC_039277.1	566000	567000	35	chromosome	46571	NA	TE	LTR retrotransposon ERV1	Dfam: LTR/ERV1 435 bp
+JY	89	25_bin23422	NC_039267.1	23421000	23422000	25	chromosome	46013	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 273 bp; tandem repeat period 137
+JY	90	15_bin23483	NC_039257.1	23482000	23483000	15	chromosome	45774	NA	none	no annotation	Dfam TE: PLE 210bp, LINE/R2-Hero 98bp, LINE/L2 25bp
+JY	91	31_bin402	NC_039273.1	401000	402000	31	chromosome	45742	NA	none	no annotation	
+JY	92	14_bin1381	NC_039256.1	1380000	1381000	14	chromosome	45311	NA	smallRNA	tRNA gene (Ser); U4 snRNA gene	small RNA genes: LOC113114538, U4 spliceosomal RNA, tRNA-Ser-AGY, U4, tRNA; Dfam TE: LINE/Rex-Babar 263bp, DNA/Dada 177bp
+JY	93	18_bin15533	NC_039260.1	15532000	15533000	18	chromosome	43972	NA	smallRNA	U5 snRNA gene; DNA transposon TcMar	small RNA genes: LOC113118839, U5 spliceosomal RNA, U5; Dfam TE: DNA/TcMar-Tc1 457bp
+JY	94	35_bin3942	NC_039277.1	3941000	3942000	35	chromosome	43523	NA	protein	Exonuclease mut-7 homolog	Swiss-Prot sp|Q8N9H8|MUT7_HUMAN (Homo sapiens), E=2e-09
+JY	95	9_bin676	NC_039251.1	675000	676000	9	chromosome	43327	NA	satellite	satellite DNA (263-bp unit)	TRF period 263, 3.1 copies; Dfam TE: LTR/DIRS 1074bp
+JY	96	35_bin3941	NC_039277.1	3940000	3941000	35	chromosome	42623	NA	protein	Exonuclease mut-7 homolog	Swiss-Prot sp|Q8N9H8|MUT7_HUMAN (Homo sapiens), E=9e-07
+JY	97	2_bin11908	NC_039244.1	11907000	11908000	2	chromosome	42411	NA	satellite	satellite DNA (262-bp unit)	TRF period 262, 3.8 copies; Dfam TE: LTR/DIRS 1000bp
+JY	98	34_bin23377	NC_039276.1	23376000	23377000	34	chromosome	42401	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 488 bp; tandem repeat period 488
+JY	99	36_bin1644	NC_039278.1	1643000	1644000	36	chromosome	42155	NA	smallRNA	tRNA gene (Glu); tRNA-derived SINE	small RNA genes: tRNA-Glu-GAA; Dfam TE: SINE/tRNA 1012bp
+JY	100	50_bin15935	NC_039292.1	15934000	15935000	50	chromosome	41848	NA	satellite	satellite DNA (263-bp unit)	TRF period 263, 3.8 copies; Dfam TE: LTR/DIRS 1000bp
+JY	101	50_bin15945	NC_039292.1	15944000	15945000	50	chromosome	41743	NA	satellite	satellite DNA (263-bp unit)	TRF period 263, 3.8 copies; Dfam TE: LTR/DIRS 998bp
+JY	102	14_bin7787	NC_039256.1	7786000	7787000	14	chromosome	41643	NA	satellite	satellite DNA (263-bp unit)	TRF period 263, 3.8 copies; Dfam TE: LTR/DIRS 996bp
+JY	103	17_bin4156	NC_039259.1	4155000	4156000	17	chromosome	40566	NA	satellite	satellite DNA (263-bp unit)	TRF period 263, 3.3 copies; Dfam TE: LTR/DIRS 873bp, RC/Helitron 138bp
+JY	104	50_bin15961	NC_039292.1	15960000	15961000	50	chromosome	40434	NA	satellite	satellite DNA (263-bp unit)	TRF period 263, 3.8 copies; Dfam TE: LTR/DIRS 1000bp
+JY	105	46_bin10	NC_039288.1	9000	10000	46	chromosome	40050	NA	satellite	satellite DNA (852-bp unit)	TRF period 852, 11.8 copies over 10 kb; TE fragments of ~100 bp within each unit; annot_v2 stage 2
+JY	106	15_bin23484	NC_039257.1	23483000	23484000	15	chromosome	39576	NA	TE	Penelope	Dfam: PLE 334 bp
+JY	107	50_bin15949	NC_039292.1	15948000	15949000	50	chromosome	39499	NA	satellite	satellite DNA (263-bp unit)	TRF period 263, 3.7 copies; Dfam TE: LTR/DIRS 1026bp
+JY	108	47_bin15695	NC_039289.1	15694000	15695000	47	chromosome	39478	NA	satellite	satellite DNA (263-bp unit)	TRF period 263, 3.8 copies; Dfam TE: LTR/DIRS 1000bp
+PP	1	10_bin32	chr10	31000	32000	10	chromosome	81167	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes
+PP	2	10_bin21	chr10	20000	21000	10	chromosome	80449	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes; tandem repeat period 446
+PP	3	10_bin11	chr10	10000	11000	10	chromosome	76198	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes
+PP	4	10_bin42	chr10	41000	42000	10	chromosome	76138	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes; tandem repeat period 223
+PP	5	10_bin33	chr10	32000	33000	10	chromosome	69040	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes
+PP	6	10_bin13	chr10	12000	13000	10	chromosome	60328	NA	rDNA45	45S rDNA: 28S	rRNA genes: 28S
+PP	7	10_bin1	chr10	0	1000	10	chromosome	59313	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes; tandem repeat period 223
+PP	8	12_bin12854	chr12	12853000	12854000	12	chromosome	56661	NA	rDNA45	45S rDNA: 28S	rRNA genes: 28S
+PP	9	10_bin22	chr10	21000	22000	10	chromosome	54690	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes; tandem repeat period 321
+PP	10	10_bin12	chr10	11000	12000	10	chromosome	48420	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes
+PP	11	1_bin35036	chr1	35035000	35036000	1	chromosome	48259	NA	rDNA45	45S rDNA: 5.8S, 28S	rRNA genes: 5.8S,28S; Swiss-Prot: Protein TAR1 (Saccharomyces cerevisiae (strain ATCC 204508 / S288c), E=2e-09)
+PP	12	18_bin5887	chr18	5886000	5887000	18	chromosome	47532	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 177 bp; tandem repeat period 177
+PP	13	10_bin17	chr10	16000	17000	10	chromosome	46934	NA	rDNA45	45S rDNA: 28S	rRNA genes: 28S; Swiss-Prot: Protein TAR1 (Saccharomyces cerevisiae (strain ATCC 204508 / S288c), E=9e-14)
+PP	14	10_bin38	chr10	37000	38000	10	chromosome	44669	NA	rDNA45	45S rDNA: 5.8S, 28S	rRNA genes: 5.8S,28S
+PP	15	10_bin31	chr10	30000	31000	10	chromosome	42418	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes
+PP	16	11_bin72	chr11	71000	72000	11	chromosome	41924	NA	rDNA45	45S rDNA: 28S	rRNA genes: 28S
+PP	17	10_bin35	chr10	34000	35000	10	chromosome	39724	NA	rDNA45	45S rDNA: 28S	rRNA genes: 28S
+PP	18	13_bin107	chr13	106000	107000	13	chromosome	37049	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes
+PP	19	24_bin239	chr24	238000	239000	24	chromosome	35872	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes; tandem repeat period 321
+PP	20	10_bin34	chr10	33000	34000	10	chromosome	35339	NA	rDNA45	45S rDNA: 28S	rRNA genes: 28S; Swiss-Prot: Putative uncharacterized protein ART2 (Saccharomyces cerevisiae (strain ATCC 204508 / S288c), E=8e-12)
+PP	21	10_bin41	chr10	40000	41000	10	chromosome	35114	NA	rDNA45	45S rDNA: 18S	rRNA genes: 18S
+PP	22	10_bin14	chr10	13000	14000	10	chromosome	33956	NA	rDNA45	45S rDNA: 28S	rRNA genes: 28S; Swiss-Prot: Putative uncharacterized protein ART2 (Saccharomyces cerevisiae (strain ATCC 204508 / S288c), E=1e-11)
+PP	23	11_bin71	chr11	70000	71000	11	chromosome	32233	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes
+PP	24	10_bin43	chr10	42000	43000	10	chromosome	30662	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes; tandem repeat period 321
+PP	25	11_bin2941	chr11	2940000	2941000	11	chromosome	29915	NA	smallRNA	tRNA gene (Asp); DNA transposon hAT	small RNA genes: tRNA-Asp-GAY, tRNA; Dfam TE: DNA/hAT-Ac 358bp, DNA/PIF-Harbinger 106bp, LINE/L2 90bp
+PP	26	11_bin2425	chr11	2424000	2425000	11	chromosome	29321	NA	smallRNA	tRNA genes (Arg, Thr)	small RNA genes: tRNA-Thr-ACY, tRNA-Arg-AGA, tRNA; Dfam TE: LTR/ERV1 197bp
+PP	27	5_bin23953	chr5	23952000	23953000	5	chromosome	29161	NA	rDNA45	45S rDNA spacer-like	blastn to rDNA spacer bin PP|10_bin2: 97% over 835 bp; tandem repeat period 321
+PP	28	10_bin37	chr10	36000	37000	10	chromosome	28843	NA	rDNA45	45S rDNA: 28S	rRNA genes: 28S
+PP	29	20_bin118	chr20	117000	118000	20	chromosome	28349	NA	rDNA45	45S rDNA: 28S	rRNA genes: 28S
+PP	30	20_bin140	chr20	139000	140000	20	chromosome	28087	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes
+PP	31	24_bin185	chr24	184000	185000	24	chromosome	26793	NA	rDNA45	45S rDNA: 5.8S, 28S	rRNA genes: 5.8S,28S
+PP	32	24_bin199	chr24	198000	199000	24	chromosome	26786	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes; tandem repeat period 223
+PP	33	24_bin226	chr24	225000	226000	24	chromosome	26339	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes; tandem repeat period 223
+PP	34	24_bin77	chr24	76000	77000	24	chromosome	26300	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes
+PP	35	24_bin182	chr24	181000	182000	24	chromosome	26217	NA	rDNA45	45S rDNA: 18S	rRNA genes: 18S
+PP	36	24_bin92	chr24	91000	92000	24	chromosome	25927	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes; tandem repeat period 223
+PP	37	10_bin2	chr10	1000	2000	10	chromosome	25889	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes; tandem repeat period 321
+PP	38	24_bin255	chr24	254000	255000	24	chromosome	25884	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes
+PP	39	15_bin7657	chr15	7656000	7657000	15	chromosome	25798	NA	rDNA45	45S rDNA spacer-like	blastn to rDNA spacer bin PP|10_bin30: 97% over 824 bp
+PP	40	24_bin19	chr24	18000	19000	24	chromosome	25784	NA	rDNA45	45S rDNA spacer-like	blastn to rDNA spacer bin PP|10_bin41: 98% over 860 bp
+PP	41	24_bin240	chr24	239000	240000	24	chromosome	25772	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes; tandem repeat period 223
+PP	42	24_bin213	chr24	212000	213000	24	chromosome	25747	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes; tandem repeat period 223
+PP	43	24_bin138	chr24	137000	138000	24	chromosome	25721	NA	rDNA45	45S rDNA spacer-like	blastn to rDNA spacer bin PP|10_bin21: 99% over 753 bp; tandem repeat period 223
+PP	44	24_bin285	chr24	284000	285000	24	chromosome	25565	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes; tandem repeat period 223
+PP	45	24_bin49	chr24	48000	49000	24	chromosome	25537	NA	rDNA45	45S rDNA spacer-like	blastn to rDNA spacer bin PP|10_bin41: 99% over 773 bp
+PP	46	24_bin124	chr24	123000	124000	24	chromosome	25526	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes; tandem repeat period 223
+PP	47	24_bin268	chr24	267000	268000	24	chromosome	25389	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes
+PP	48	24_bin106	chr24	105000	106000	24	chromosome	25374	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes; tandem repeat period 223
+PP	49	24_bin166	chr24	165000	166000	24	chromosome	24981	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes
+PP	50	10_bin15	chr10	14000	15000	10	chromosome	24762	NA	rDNA45	45S rDNA: 28S	rRNA genes: 28S
+PP	51	10_bin18	chr10	17000	18000	10	chromosome	24610	NA	rDNA45	45S rDNA: 18S, 5.8S, 28S	rRNA genes: 18S,5.8S,28S
+PP	52	24_bin254	chr24	253000	254000	24	chromosome	24595	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes
+PP	53	24_bin76	chr24	75000	76000	24	chromosome	24444	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes
+PP	54	13_bin108	chr13	107000	108000	13	chromosome	24327	NA	rDNA45	45S rDNA: 28S	rRNA genes: 28S
+PP	55	24_bin181	chr24	180000	181000	24	chromosome	24317	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes; tandem repeat period 223
+PP	56	24_bin18	chr24	17000	18000	24	chromosome	24151	NA	rDNA45	45S rDNA spacer-like	blastn to rDNA spacer bin PP|10_bin1: 94% over 890 bp
+PP	57	24_bin93	chr24	92000	93000	24	chromosome	23830	NA	rDNA45	45S rDNA: 18S	rRNA genes: 18S
+PP	58	24_bin107	chr24	106000	107000	24	chromosome	23397	NA	rDNA45	45S rDNA: 18S	rRNA genes: 18S
+PP	59	24_bin165	chr24	164000	165000	24	chromosome	23371	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes; tandem repeat period 321
+PP	60	24_bin267	chr24	266000	267000	24	chromosome	23298	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes; tandem repeat period 321
+PP	61	12_bin248	chr12	247000	248000	12	chromosome	23289	NA	smallRNA	tRNA gene (Trp)	small RNA genes: tRNA-Trp-TGG, tRNA; Dfam TE: DNA/hAT-Charlie 194bp
+PP	62	24_bin214	chr24	213000	214000	24	chromosome	23147	NA	rDNA45	45S rDNA: 18S	rRNA genes: 18S
+PP	63	24_bin123	chr24	122000	123000	24	chromosome	22819	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes; tandem repeat period 321
+PP	64	11_bin2943	chr11	2942000	2943000	11	chromosome	22765	NA	smallRNA	tRNA gene (Asp); U5 snRNA gene	small RNA genes: tRNA-Asp-GAY, U5, tRNA; Dfam TE: LINE/L2 292bp, DNA/hAT-Ac 170bp
+PP	65	24_bin48	chr24	47000	48000	24	chromosome	22728	NA	rDNA45	45S rDNA spacer-like	blastn to rDNA spacer bin PP|10_bin1: 94% over 976 bp
+PP	66	24_bin241	chr24	240000	241000	24	chromosome	22691	NA	rDNA45	45S rDNA: 18S	rRNA genes: 18S
+PP	67	10_bin30	chr10	29000	30000	10	chromosome	22511	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes; tandem repeat period 321
+PP	68	24_bin137	chr24	136000	137000	24	chromosome	22364	NA	rDNA45	45S rDNA spacer-like	blastn to rDNA spacer bin PP|10_bin1: 94% over 888 bp; tandem repeat period 321
+PP	69	24_bin212	chr24	211000	212000	24	chromosome	21638	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes; tandem repeat period 321
+PP	70	24_bin198	chr24	197000	198000	24	chromosome	21144	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes; tandem repeat period 321
+PP	71	24_bin224	chr24	223000	224000	24	chromosome	20350	NA	rDNA45	45S rDNA: spacer	within 20 kb of annotated 45S rRNA genes; tandem repeat period 378
+PP	72	24_bin286	chr24	285000	286000	24	chromosome	20276	NA	rDNA45	45S rDNA: 18S	rRNA genes: 18S
+GC	1	B25_bin23517	NC_068420.1	23516000	23517000	B25	chromosome	77066	NA	satellite	satellite DNA (137-bp unit)	TRF period 137, 7.3 copies
+GC	2	A11_bin26848	NC_068381.1	26847000	26848000	A11	chromosome	71819	NA	satellite	satellite DNA (137-bp unit)	TRF period 137, 7.3 copies
+GC	3	B25_bin23484	NC_068420.1	23483000	23484000	B25	chromosome	65926	NA	satellite	satellite DNA (137-bp unit)	TRF period 137, 7.3 copies
+GC	4	B25_bin23516	NC_068420.1	23515000	23516000	B25	chromosome	63201	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; tandem repeat period 137
+GC	5	A11_bin26847	NC_068381.1	26846000	26847000	A11	chromosome	51867	NA	satellite	satellite DNA (486-bp unit)	TRF period 486, 2.0 copies
+GC	6	B25_bin23485	NC_068420.1	23484000	23485000	B25	chromosome	49617	NA	satellite	satellite DNA (137-bp unit)	TRF period 137, 6.8 copies
+GC	7	A11_bin26849	NC_068381.1	26848000	26849000	A11	chromosome	49461	NA	satellite	satellite DNA (137-bp unit)	TRF period 137, 7.3 copies
+GC	8	B25_bin23486	NC_068420.1	23485000	23486000	B25	chromosome	49290	NA	satellite	satellite DNA (137-bp unit)	TRF period 137, 7.3 copies
+GC	9	B25_bin23487	NC_068420.1	23486000	23487000	B25	chromosome	47223	NA	satellite	satellite DNA (137-bp unit)	TRF period 137, 7.3 copies
+GC	10	B25_bin23519	NC_068420.1	23518000	23519000	B25	chromosome	43905	NA	satellite	satellite DNA (137-bp unit)	TRF period 137, 7.3 copies
+GC	11	B25_bin23489	NC_068420.1	23488000	23489000	B25	chromosome	43013	NA	satellite	satellite DNA (275-bp unit)	TRF period 275, 3.7 copies
+GC	12	B7_bin259	NC_068402.1	258000	259000	B7	chromosome	39615	NA	satellite	satellite DNA (137-bp unit)	TRF period 137, 7.3 copies
+GC	13	B25_bin23522	NC_068420.1	23521000	23522000	B25	chromosome	37962	NA	satellite	satellite DNA (137-bp unit)	TRF period 137, 5.1 copies
+GC	14	B25_bin23520	NC_068420.1	23519000	23520000	B25	chromosome	37341	NA	satellite	satellite DNA (137-bp unit)	TRF period 137, 7.3 copies
+GC	15	B7_bin258	NC_068402.1	257000	258000	B7	chromosome	36119	NA	satellite	satellite DNA (137-bp unit)	TRF period 137, 7.3 copies
+GC	16	B25_bin23521	NC_068420.1	23520000	23521000	B25	chromosome	33699	NA	satellite	satellite DNA (349-bp unit)	TRF period 349, 2.0 copies
+GC	17	B25_bin23508	NC_068420.1	23507000	23508000	B25	chromosome	30731	NA	satellite	satellite DNA (137-bp unit)	TRF period 137, 7.3 copies
+GC	18	B25_bin23480	NC_068420.1	23479000	23480000	B25	chromosome	27608	NA	satellite	satellite DNA (137-bp unit)	TRF period 137, 7.3 copies
+GC	19	B7_bin92	NC_068402.1	91000	92000	B7	chromosome	25079	NA	satellite	satellite DNA (137-bp unit)	TRF period 137, 7.3 copies
+GC	20	B25_bin23488	NC_068420.1	23487000	23488000	B25	chromosome	20857	NA	satellite	satellite DNA (137-bp unit)	TRF period 137, 7.3 copies
+GC	21	A22_bin22880	NC_068392.1	22879000	22880000	A22	chromosome	19717	NA	satellite	satellite DNA (137-bp unit)	TRF period 137, 7.3 copies
+GC	22	B25_bin23481	NC_068420.1	23480000	23481000	B25	chromosome	18221	NA	satellite	satellite DNA (137-bp unit)	TRF period 137, 7.3 copies
+GC	23	B7_bin261	NC_068402.1	260000	261000	B7	chromosome	17649	NA	satellite	satellite DNA (137-bp unit)	TRF period 137, 6.3 copies
+GC	24	A11_bin26790	NC_068381.1	26789000	26790000	A11	chromosome	17502	NA	satellite	satellite DNA (137-bp unit)	TRF period 137, 7.3 copies
+GC	25	A11_bin26846	NC_068381.1	26845000	26846000	A11	chromosome	16230	NA	satellite	satellite DNA (137-bp unit)	TRF period 137, 5.1 copies
+GC	26	B7_bin69	NC_068402.1	68000	69000	B7	chromosome	15732	NA	satellite	satellite DNA (137-bp unit)	TRF period 137, 4.9 copies; Dfam TE: LTR 304bp
+GC	27	A11_bin26793	NC_068381.1	26792000	26793000	A11	chromosome	14314	NA	satellite	satellite DNA (137-bp unit)	TRF period 137, 7.3 copies
+GC	28	B25_bin23479	NC_068420.1	23478000	23479000	B25	chromosome	13804	NA	satellite	satellite DNA (137-bp unit)	TRF period 137, 5.4 copies
+GC	29	B2_bin28156	NC_068397.1	28155000	28156000	B2	chromosome	13777	NA	satellite	satellite DNA (363-bp unit)	TRF period 363, 2.8 copies; Dfam TE: DNA 994bp
+GC	30	B25_bin23499	NC_068420.1	23498000	23499000	B25	chromosome	13745	NA	satellite	satellite DNA (137-bp unit)	TRF period 137, 7.3 copies
+GC	31	A11_bin26805	NC_068381.1	26804000	26805000	A11	chromosome	12702	NA	satellite	satellite DNA (137-bp unit)	TRF period 137, 3.7 copies; Dfam TE: RC/Helitron 177bp, LTR/Ngaro 74bp
+GC	32	B25_bin23510	NC_068420.1	23509000	23510000	B25	chromosome	12327	NA	satellite	satellite DNA (137-bp unit)	TRF period 137, 7.3 copies
+GC	33	A11_bin26798	NC_068381.1	26797000	26798000	A11	chromosome	11581	NA	satellite	satellite DNA (137-bp unit)	TRF period 137, 6.8 copies
+GC	34	B25_bin23515	NC_068420.1	23514000	23515000	B25	chromosome	11247	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; Dfam TE: LINE/L1-Tx1 236bp; tandem repeat period 143
+GC	35	A22_bin23320	NC_068392.1	23319000	23320000	A22	chromosome	11187	NA	satellite	satellite DNA (137-bp unit)	TRF period 137, 4.2 copies; Dfam TE: DNA/TcMar 95bp
+GC	36	A22_bin23319	NC_068392.1	23318000	23319000	A22	chromosome	11126	NA	TE	LTR retrotransposon Ngaro	Dfam: LTR/Ngaro 311 bp
+GC	37	B7_bin97	NC_068402.1	96000	97000	B7	chromosome	10336	NA	none	no annotation	Dfam TE: SINE/tRNA-Core 142bp, RC/Helitron 115bp
+GC	38	A11_bin26855	NC_068381.1	26854000	26855000	A11	chromosome	10228	NA	TE	Helitron	Dfam: RC/Helitron 402 bp
+GC	39	B7_bin244	NC_068402.1	243000	244000	B7	chromosome	10216	NA	satellite	satellite DNA (137-bp unit)	TRF period 137, 5.3 copies
+GC	40	B7_bin260	NC_068402.1	259000	260000	B7	chromosome	10152	NA	satellite	satellite DNA (137-bp unit)	TRF period 137, 7.3 copies
+GC	41	A11_bin26803	NC_068381.1	26802000	26803000	A11	chromosome	9962	NA	satellite	satellite DNA (137-bp unit)	TRF period 137, 6.0 copies
+GC	42	B7_bin245	NC_068402.1	244000	245000	B7	chromosome	9953	NA	satellite	satellite DNA (137-bp unit)	TRF period 137, 7.3 copies
+GC	43	A11_bin26794	NC_068381.1	26793000	26794000	A11	chromosome	9464	NA	none	no annotation	Dfam TE: DNA/IS3EU 81bp, DNA/PIF-Harbinger 71bp, DNA/Kolobok 13bp
+GC	44	B25_bin23498	NC_068420.1	23497000	23498000	B25	chromosome	9426	NA	satellite	satellite DNA (137-bp unit)	TRF period 137, 7.3 copies
+ZF	1	4_bin67277	NC_133179.1	67276000	67277000	4	chromosome	43998	NA	rDNA5S	5S rDNA array	5S rRNA genes / Dfam DR000126415; repeat unit 177 bp; Dfam TE: LINE/L1-Tx1 1000bp; tandem repeat period 177

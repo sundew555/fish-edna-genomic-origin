@@ -1,0 +1,38 @@
+# 45S rDNA 单元定量（不依赖组装）。x_mito = rDNA 单元中位深度 / 线粒体平均深度；x_nuclear = rDNA 深度 / 核平均深度（约等于每单倍体基因组的拷贝数）
+MP	mito_mean_depth	8.3	nuclear_mean_depth	0.0514	mito/nuclear	162
+sample	segment	start	end	median_depth	x_mito	x_nuclear(copies per haploid genome)
+MP	18S_rRNA	501	2388	24	2.88	467
+MP	ITS1	2389	3010	27	3.24	525
+MP	28S_rRNA	3011	7873	18	2.16	350
+MP	5_8S_rRNA	3017	3170	24	2.88	467
+CI	mito_mean_depth	73.9	nuclear_mean_depth	0.0746	mito/nuclear	991
+sample	segment	start	end	median_depth	x_mito	x_nuclear(copies per haploid genome)
+CI	18S_rRNA	501	2393	93	1.26	1247
+CI	ITS1	2394	3236	97	1.31	1301
+CI	28S_rRNA	3237	6131	79	1.07	1060
+CI	5_8S_rRNA	3243	3396	80	1.08	1073
+CA60	subsample_fraction	0.0427	mito_mean_depth	49.3	nuclear_mean_depth	0.165	mito/nuclear	298
+sample	segment	start	end	median_depth	x_mito	x_nuclear
+CA60	18S_rRNA	501	2361	101	2.05	611
+CA60	ITS1+5.8S+ITS2	2362	3245	87	1.76	526
+CA60	28S_rRNA	3246	7321	84	1.70	508
+JY	subsample_fraction	0.0508	mito_mean_depth	253.0	nuclear_mean_depth	1.707	mito/nuclear	148
+sample	segment	start	end	median_depth	x_mito	x_nuclear
+JY	18S_rRNA	501	2361	982	3.88	575
+JY	ITS1+5.8S+ITS2	2362	3245	896	3.54	525
+JY	28S_rRNA	3246	7321	960	3.79	563
+# 鲤：换用注释干净的单元 NC_056609.1:58493-66393（负链；18S、5.8S、28S 各一份）重算，取代原先含重复 5.8S/28S 的单元
+CC	mito_mean_depth	77.4	nuclear_mean_depth	0.4578	mito/nuclear	169
+sample	segment	start	end	median_depth	x_mito	x_nuclear(copies per haploid genome)
+CC	18S_rRNA	501	2367	1423	18.39	3108
+CC	ITS1	2368	2734	1458	18.84	3184
+CC	28S_rRNA	2735	7401	1191	15.39	2601
+CC	5_8S_rRNA	2740	2870	1397	18.05	3051
+# 鳑鲏：一个原始切段（2600 万条 reads，占全库 4.39%）比到"单元 chr10:12049-19962（负链）+ 线粒体 MW007386.1"
+PP	subsample_fraction	0.0439	mito_mean_depth	112.9	nuclear_mean_depth	3.210	mito/nuclear	35
+sample	segment	start	end	median_depth	x_mito	x_nuclear
+PP	18S_rRNA	501	2391	3253	28.80	1013
+PP	ITS1	2392	2735	2869	25.40	894
+PP	5_8S_rRNA	2736	2887	2804	24.82	873
+PP	ITS2+28S_rRNA	2888	7414	3072	27.20	957
+# 鲫参考基因组的 45S rDNA 只在未挂载 scaffold 上（18S 10 个、28S 8 个，全部 NW_），论文用的 50 条染色体参考里没有 45S rDNA，所以鲫的 rDNA reads 在原分析里没被比上。

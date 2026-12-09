@@ -1,0 +1,181 @@
+library	accession	title	length_bp	substitutions	indel_bp	differences	consensus_matched_%
+Crucian carp	OQ564392.1	Carassius auratus ssp. 'Pengze' mitochondrion, complete genome	16581	0	0	0	100.00
+Crucian carp	NC_014177.1	Carassius gibelio mitochondrion, complete genome	16581	0	0	0	100.00
+Crucian carp	KU896992.1	Carassius gibelio isolate 2 mitochondrion, complete genome	16581	0	0	0	100.00
+Crucian carp	GU170401.1	Carassius gibelio mitochondrion, complete genome	16581	0	0	0	100.00
+Crucian carp	KT756205.1	Carassius auratus 'high back crucian carp' mitochondrion, complete genome	16581	0	0	0	94.69
+Crucian carp	KU668569.1	Carassius gibelio isolate CQBA2 mitochondrion, complete genome	16580	0	3	3	99.99
+Crucian carp	KM659025.1	Carassius auratus mitochondrion, complete genome	16581	4	0	4	94.67
+Crucian carp	KX505166.1	Carassius gibelio mitochondrion, complete genome	16579	6	2	8	99.95
+Crucian carp	KX505165.1	Carassius auratus mitochondrion, complete genome	16581	8	0	8	99.95
+Crucian carp	GU138989.1	Carassius gibelio mitochondrion, complete genome	16582	8	5	13	99.94
+Crucian carp	JF496198.1	Carassius gibelio clone A mitochondrion, complete genome	16580	37	1	38	99.77
+Crucian carp	JF496197.1	Carassius gibelio clone D mitochondrion, complete genome	16580	39	1	40	99.76
+Crucian carp	EF483931.1	Carassius auratus mitochondrion, complete genome	16581	65	3	68	94.29
+Crucian carp	KU896991.1	Carassius gibelio isolate 1 mitochondrion, complete genome	16580	53	21	74	99.67
+Crucian carp	KX611160.1	Carassius gibelio clone E mitochondrion, complete genome	16580	54	21	75	99.66
+Crucian carp	PP928735.1	Carassius gibelio isolate ENV1603 mitochondrion, complete genome	16580	130	8	138	60.58
+Crucian carp	PQ516716.1	Carassius auratus mitochondrion, complete genome	16580	181	10	191	93.56
+Crucian carp	OK945938.1	Carassius auratus mitochondrion, complete genome	16580	181	10	191	93.56
+Crucian carp	OK945937.1	Carassius auratus mitochondrion, complete genome	16580	181	10	191	93.56
+Crucian carp	OP882628.1	Carassius auratus isolate CES-806 mitochondrion, complete genome	16580	182	10	192	93.56
+Crucian carp	OP882627.1	Carassius auratus isolate CES-025 mitochondrion, complete genome	16580	182	10	192	93.56
+Crucian carp	PV631140.1	Carassius auratus suogu var. mitochondrion, complete genome	16580	187	10	197	93.53
+Crucian carp	MN502672.1	UNVERIFIED: Carassius auratus red var. mitochondrion sequence	16576	185	12	197	93.53
+Crucian carp	OR950752.1	Carassius auratus isolate F-C-a-8 mitochondrion, complete genome	16580	202	13	215	98.72
+Crucian carp	AP011236.1	Carassius auratus auratus mitochondrial DNA, complete genome	16580	209	8	217	93.40
+Crucian carp	KU668578.1	Carassius gibelio isolate CQFJ3 mitochondrion, complete genome	16580	194	27	221	98.79
+Crucian carp	JN105355.1	Carassius auratus auratus mitochondrion, complete genome	16580	207	14	221	93.39
+Crucian carp	KU668579.1	Carassius gibelio isolate CQFJ4 mitochondrion, complete genome	16580	195	29	224	98.78
+Crucian carp	PV257634.1	Carassius auratus red var. mitochondrion, complete genome	16580	198	26	224	93.41
+Crucian carp	KU668580.1	Carassius gibelio isolate CQFJ5 mitochondrion, complete genome	16580	190	36	226	98.81
+Crucian carp	KU668577.1	Carassius gibelio isolate CQFJ2 mitochondrion, complete genome	16580	189	38	227	98.81
+Crucian carp	MF443771.1	Carassius auratus auratus isolate J14 mitochondrion, complete genome	16580	201	29	230	98.74
+Crucian carp	MF443768.1	Carassius auratus auratus isolate J11 mitochondrion, complete genome	16580	201	29	230	98.74
+Crucian carp	MF443765.1	Carassius auratus auratus isolate J8 mitochondrion, complete genome	16580	201	29	230	98.74
+Crucian carp	MF443762.1	Carassius auratus auratus isolate J5 mitochondrion, complete genome	16580	201	29	230	98.74
+Crucian carp	KU668568.1	Carassius gibelio isolate CQBA1 mitochondrion, complete genome	16580	191	40	231	98.80
+Crucian carp	NC_012980.1	Natural gynogenetic Carassius auratus red var. mitochondrion, complete genome	16580	202	29	231	98.74
+Crucian carp	CM010491.1	Carassius auratus strain Wakin mitochondrion, complete sequence, whole genome sequence	16579	201	30	231	98.74
+Crucian carp	MF443764.1	Carassius auratus auratus isolate J7 mitochondrion, complete genome	16580	202	29	231	98.74
+Crucian carp	MF443763.1	Carassius auratus auratus isolate J6 mitochondrion, complete genome	16580	202	29	231	98.74
+Crucian carp	MF443761.1	Carassius auratus auratus isolate J4 mitochondrion, complete genome	16580	202	29	231	98.74
+Crucian carp	MF443760.1	Carassius auratus auratus isolate J3 mitochondrion, complete genome	16580	202	29	231	98.74
+Crucian carp	MF443759.1	Carassius auratus auratus isolate J2 mitochondrion, complete genome	16580	202	29	231	98.74
+Crucian carp	GQ303444.1	Natural gynogenetic Carassius auratus red var. mitochondrion, complete genome	16580	202	29	231	98.74
+Crucian carp	KU668572.1	Carassius gibelio isolate CQBP1 mitochondrion, complete genome	16580	194	38	232	98.78
+Crucian carp	MF443770.1	Carassius auratus auratus isolate J13 mitochondrion, complete genome	16580	203	29	232	98.73
+Crucian carp	MF443769.1	Carassius auratus auratus isolate J12 mitochondrion, complete genome	16580	203	29	232	98.73
+Crucian carp	MF443767.1	Carassius auratus auratus isolate J10 mitochondrion, complete genome	16580	203	29	232	98.73
+Crucian carp	MF443758.1	Carassius auratus auratus isolate J1 mitochondrion, complete genome	16580	203	29	232	98.73
+Crucian carp	MF443766.1	Carassius auratus auratus isolate J9 mitochondrion, complete genome	16580	204	29	233	98.72
+Crucian carp	KU668576.1	Carassius gibelio isolate CQFJ1 mitochondrion, complete genome	16580	196	38	234	98.77
+Crucian carp	KU668574.1	Carassius gibelio isolate CQBP3 mitochondrion, complete genome	16580	206	35	241	98.69
+Crucian carp	KU146528.1	Carassius auratus mitochondrion, complete genome	16580	214	28	242	93.31
+Crucian carp	KU668575.1	Carassius gibelio isolate CQBP4 mitochondrion, complete genome	16580	210	35	245	98.67
+Crucian carp	KU668570.1	Carassius gibelio isolate CQBA3 mitochondrion, complete genome	16580	210	35	245	98.67
+Crucian carp	NC_006291.1	Carassius carassius mitochondrion, complete genome	16580	218	31	249	98.63
+Crucian carp	AY714387.1	Carassius carassius mitochondrion, complete genome	16580	218	31	249	98.63
+Crucian carp	OQ679763.1	Carassius auratus ssp. 'Pengze' mitochondrion, complete genome	16580	210	40	250	98.68
+Crucian carp	KX781320.1	Carassius carassius mitochondrion, complete genome	16580	221	29	250	98.62
+Crucian carp	GU086396.1	Carassius auratus auratus common triploid crucian carp mitochondrion, complete genome	16580	221	33	254	98.61
+Crucian carp	KU668573.1	Carassius gibelio isolate CQBP2 mitochondrion, complete genome	16580	214	42	256	98.65
+Crucian carp	KU668571.1	Carassius gibelio isolate CQBA4 mitochondrion, complete genome	16580	215	42	257	98.64
+Crucian carp	PQ278909.1	Carassius cuvieri x Carassius auratus red var. mitochondrion, complete genome	16580	216	45	261	98.60
+Crucian carp	NC_015142.1	Carassius auratus ssp. 'Pingxiang' mitochondrion, complete genome	16576	215	47	262	98.59
+Crucian carp	HQ875340.1	Carassius auratus ssp. 'Pingxiang' mitochondrion, complete genome	16576	215	47	262	98.59
+Crucian carp	GU086395.1	Carassius auratus auratus common diploid crucian carp mitochondrion, complete genome	16580	219	46	265	98.61
+Crucian carp	KJ476998.1	Carassius auratus mitochondrion, complete genome	16580	195	72	267	98.68
+Crucian carp	GU086397.1	Carassius auratus auratus common tetraploid crucian carp mitochondrion, complete genome	16581	225	43	268	98.58
+Crucian carp	PX108871.1	Carassius auratus mitochondrion, complete genome	16579	222	47	269	98.58
+Crucian carp	NC_006580.1	Carassius auratus auratus mitochondrion, complete genome	16580	237	39	276	98.49
+Crucian carp	AB111951.1	Carassius auratus auratus mitochondrial DNA, complete genome	16580	237	39	276	98.49
+Crucian carp	PV296320.1	UNVERIFIED: Carassius gibelio mitochondrion, complete genome	16578	233	48	281	98.51
+Crucian carp	NC_035976.1	Carassius auratus x Megalobrama amblycephala x Carassius cuvieri mitochondrion, complete genome	16596	223	68	291	98.57
+Crucian carp	MF198464.1	Carassius auratus x Megalobrama amblycephala x Carassius cuvieri mitochondrion, complete genome	16596	223	68	291	98.57
+Crucian carp	KJ874430.1	Carassius auratus mitochondrion, complete genome	16580	225	212	437	92.68
+Crucian carp	KJ874428.1	Carassius auratus mitochondrion, complete genome	16580	247	216	463	92.53
+Crucian carp	KF147851.1	Carassius auratus mitochondrion, complete genome	16594	424	83	507	97.26
+Crucian carp	KJ874429.1	Carassius auratus mitochondrion, complete genome	16580	141	391	532	92.64
+Crucian carp	AP011239.1	Carassius auratus grandoculis mitochondrial DNA, complete genome	16579	562	86	648	91.02
+Crucian carp	AB006953.1	Carassius langsdorfii mitochondrial DNA, complete sequence	16578	592	91	683	96.12
+Crucian carp	NC_002079.1	Carassius langsdorfii mitochondrion, complete genome	16578	592	91	683	96.12
+Crucian carp	AP011237.1	Carassius cuvieri mitochondrial DNA, complete genome	16580	638	181	819	90.26
+Crucian carp	KJ874431.1	Carassius auratus mitochondrion, complete genome	16576	446	377	823	90.82
+Crucian carp	NC_010768.1	Carassius cuvieri mitochondrion, complete genome	16581	681	217	898	95.25
+Crucian carp	AB045144.1	Carassius cuvieri mitochondrial DNA, complete sequence	16581	681	217	898	95.25
+Crucian carp	OY720518.1	Carassius carassius genome assembly, organelle: mitochondrion	16603	838	316	1154	88.63
+Crucian carp	JQ911695.1	Carassius carassius mitochondrion, complete genome	16597	786	385	1171	94.15
+Crucian carp	OR637258.1	UNVERIFIED: Carassius auratus voucher ROM:T13358-93983 mitochondrion sequence	16579	90	7756	7846	52.57
+Crucian carp	CM104659.1	Carassius carassius isolate S2019M4G1 ecotype Tjernsrud, Norway mitochondrion, complete sequence, whole genome sequence	16603	320	9783	10103	39.95
+Crucian carp	CM023252.1	Carassius auratus strain U3B.INRA mitochondrion, complete sequence, whole genome sequence	16580	21	30971	30992	3.46
+Gibel carp	OQ564392.1	Carassius auratus ssp. 'Pengze' mitochondrion, complete genome	16581	0	0	0	100.00
+Gibel carp	NC_014177.1	Carassius gibelio mitochondrion, complete genome	16581	0	0	0	100.00
+Gibel carp	KU896992.1	Carassius gibelio isolate 2 mitochondrion, complete genome	16581	0	0	0	100.00
+Gibel carp	GU170401.1	Carassius gibelio mitochondrion, complete genome	16581	0	0	0	100.00
+Gibel carp	KT756205.1	Carassius auratus 'high back crucian carp' mitochondrion, complete genome	16581	0	0	0	94.71
+Gibel carp	KU668569.1	Carassius gibelio isolate CQBA2 mitochondrion, complete genome	16580	0	3	3	99.99
+Gibel carp	KM659025.1	Carassius auratus mitochondrion, complete genome	16581	4	0	4	94.69
+Gibel carp	KX505166.1	Carassius gibelio mitochondrion, complete genome	16579	6	2	8	99.95
+Gibel carp	KX505165.1	Carassius auratus mitochondrion, complete genome	16581	8	0	8	99.95
+Gibel carp	GU138989.1	Carassius gibelio mitochondrion, complete genome	16582	8	5	13	99.94
+Gibel carp	JF496198.1	Carassius gibelio clone A mitochondrion, complete genome	16580	37	1	38	99.77
+Gibel carp	JF496197.1	Carassius gibelio clone D mitochondrion, complete genome	16580	39	1	40	99.76
+Gibel carp	EF483931.1	Carassius auratus mitochondrion, complete genome	16581	65	10	75	94.31
+Gibel carp	KU896991.1	Carassius gibelio isolate 1 mitochondrion, complete genome	16580	53	51	104	99.67
+Gibel carp	KX611160.1	Carassius gibelio clone E mitochondrion, complete genome	16580	54	51	105	99.66
+Gibel carp	PP928735.1	Carassius gibelio isolate ENV1603 mitochondrion, complete genome	16580	130	8	138	60.60
+Gibel carp	PQ516716.1	Carassius auratus mitochondrion, complete genome	16580	181	10	191	93.58
+Gibel carp	OK945938.1	Carassius auratus mitochondrion, complete genome	16580	181	10	191	93.58
+Gibel carp	OK945937.1	Carassius auratus mitochondrion, complete genome	16580	181	10	191	93.58
+Gibel carp	OP882628.1	Carassius auratus isolate CES-806 mitochondrion, complete genome	16580	182	10	192	93.57
+Gibel carp	OP882627.1	Carassius auratus isolate CES-025 mitochondrion, complete genome	16580	182	10	192	93.57
+Gibel carp	PV631140.1	Carassius auratus suogu var. mitochondrion, complete genome	16580	187	10	197	93.54
+Gibel carp	MN502672.1	UNVERIFIED: Carassius auratus red var. mitochondrion sequence	16576	185	12	197	93.54
+Gibel carp	OR950752.1	Carassius auratus isolate F-C-a-8 mitochondrion, complete genome	16580	202	11	213	98.73
+Gibel carp	AP011236.1	Carassius auratus auratus mitochondrial DNA, complete genome	16580	209	8	217	93.42
+Gibel carp	JN105355.1	Carassius auratus auratus mitochondrion, complete genome	16580	207	14	221	93.41
+Gibel carp	PV257634.1	Carassius auratus red var. mitochondrion, complete genome	16580	198	26	224	93.43
+Gibel carp	KU146528.1	Carassius auratus mitochondrion, complete genome	16580	214	28	242	93.33
+Gibel carp	KU668580.1	Carassius gibelio isolate CQFJ5 mitochondrion, complete genome	16580	190	57	247	98.81
+Gibel carp	KU668577.1	Carassius gibelio isolate CQFJ2 mitochondrion, complete genome	16580	189	59	248	98.81
+Gibel carp	KU668578.1	Carassius gibelio isolate CQFJ3 mitochondrion, complete genome	16580	194	57	251	98.79
+Gibel carp	KU668568.1	Carassius gibelio isolate CQBA1 mitochondrion, complete genome	16580	191	61	252	98.80
+Gibel carp	KU668572.1	Carassius gibelio isolate CQBP1 mitochondrion, complete genome	16580	194	59	253	98.78
+Gibel carp	KU668579.1	Carassius gibelio isolate CQFJ4 mitochondrion, complete genome	16580	195	59	254	98.78
+Gibel carp	KU668576.1	Carassius gibelio isolate CQFJ1 mitochondrion, complete genome	16580	196	59	255	98.77
+Gibel carp	MF443771.1	Carassius auratus auratus isolate J14 mitochondrion, complete genome	16580	201	59	260	98.74
+Gibel carp	MF443768.1	Carassius auratus auratus isolate J11 mitochondrion, complete genome	16580	201	59	260	98.74
+Gibel carp	MF443765.1	Carassius auratus auratus isolate J8 mitochondrion, complete genome	16580	201	59	260	98.74
+Gibel carp	MF443762.1	Carassius auratus auratus isolate J5 mitochondrion, complete genome	16580	201	59	260	98.74
+Gibel carp	NC_012980.1	Natural gynogenetic Carassius auratus red var. mitochondrion, complete genome	16580	202	59	261	98.74
+Gibel carp	CM010491.1	Carassius auratus strain Wakin mitochondrion, complete sequence, whole genome sequence	16579	201	60	261	98.74
+Gibel carp	MF443764.1	Carassius auratus auratus isolate J7 mitochondrion, complete genome	16580	202	59	261	98.74
+Gibel carp	MF443763.1	Carassius auratus auratus isolate J6 mitochondrion, complete genome	16580	202	59	261	98.74
+Gibel carp	MF443761.1	Carassius auratus auratus isolate J4 mitochondrion, complete genome	16580	202	59	261	98.74
+Gibel carp	MF443760.1	Carassius auratus auratus isolate J3 mitochondrion, complete genome	16580	202	59	261	98.74
+Gibel carp	MF443759.1	Carassius auratus auratus isolate J2 mitochondrion, complete genome	16580	202	59	261	98.74
+Gibel carp	GQ303444.1	Natural gynogenetic Carassius auratus red var. mitochondrion, complete genome	16580	202	59	261	98.74
+Gibel carp	MF443770.1	Carassius auratus auratus isolate J13 mitochondrion, complete genome	16580	203	59	262	98.73
+Gibel carp	MF443769.1	Carassius auratus auratus isolate J12 mitochondrion, complete genome	16580	203	59	262	98.73
+Gibel carp	MF443767.1	Carassius auratus auratus isolate J10 mitochondrion, complete genome	16580	203	59	262	98.73
+Gibel carp	MF443758.1	Carassius auratus auratus isolate J1 mitochondrion, complete genome	16580	203	59	262	98.73
+Gibel carp	MF443766.1	Carassius auratus auratus isolate J9 mitochondrion, complete genome	16580	204	59	263	98.72
+Gibel carp	KU668574.1	Carassius gibelio isolate CQBP3 mitochondrion, complete genome	16580	206	65	271	98.69
+Gibel carp	OQ679763.1	Carassius auratus ssp. 'Pengze' mitochondrion, complete genome	16580	210	61	271	98.68
+Gibel carp	KU668575.1	Carassius gibelio isolate CQBP4 mitochondrion, complete genome	16580	210	65	275	98.67
+Gibel carp	KU668570.1	Carassius gibelio isolate CQBA3 mitochondrion, complete genome	16580	210	65	275	98.67
+Gibel carp	KU668573.1	Carassius gibelio isolate CQBP2 mitochondrion, complete genome	16580	214	63	277	98.65
+Gibel carp	KU668571.1	Carassius gibelio isolate CQBA4 mitochondrion, complete genome	16580	215	63	278	98.64
+Gibel carp	NC_006291.1	Carassius carassius mitochondrion, complete genome	16580	218	61	279	98.63
+Gibel carp	AY714387.1	Carassius carassius mitochondrion, complete genome	16580	218	61	279	98.63
+Gibel carp	KX781320.1	Carassius carassius mitochondrion, complete genome	16580	221	59	280	98.62
+Gibel carp	GU086396.1	Carassius auratus auratus common triploid crucian carp mitochondrion, complete genome	16580	221	63	284	98.61
+Gibel carp	KJ476998.1	Carassius auratus mitochondrion, complete genome	16580	196	89	285	98.67
+Gibel carp	GU086395.1	Carassius auratus auratus common diploid crucian carp mitochondrion, complete genome	16580	219	67	286	98.61
+Gibel carp	GU086397.1	Carassius auratus auratus common tetraploid crucian carp mitochondrion, complete genome	16581	225	64	289	98.58
+Gibel carp	PX108871.1	Carassius auratus mitochondrion, complete genome	16579	222	68	290	98.58
+Gibel carp	PQ278909.1	Carassius cuvieri x Carassius auratus red var. mitochondrion, complete genome	16580	216	75	291	98.60
+Gibel carp	NC_015142.1	Carassius auratus ssp. 'Pingxiang' mitochondrion, complete genome	16576	215	77	292	98.59
+Gibel carp	HQ875340.1	Carassius auratus ssp. 'Pingxiang' mitochondrion, complete genome	16576	215	77	292	98.59
+Gibel carp	PV296320.1	UNVERIFIED: Carassius gibelio mitochondrion, complete genome	16578	233	69	302	98.51
+Gibel carp	NC_006580.1	Carassius auratus auratus mitochondrion, complete genome	16580	237	69	306	98.49
+Gibel carp	AB111951.1	Carassius auratus auratus mitochondrial DNA, complete genome	16580	237	69	306	98.49
+Gibel carp	NC_035976.1	Carassius auratus x Megalobrama amblycephala x Carassius cuvieri mitochondrion, complete genome	16596	223	89	312	98.57
+Gibel carp	MF198464.1	Carassius auratus x Megalobrama amblycephala x Carassius cuvieri mitochondrion, complete genome	16596	223	89	312	98.57
+Gibel carp	KJ874430.1	Carassius auratus mitochondrion, complete genome	16580	225	212	437	92.70
+Gibel carp	KJ874428.1	Carassius auratus mitochondrion, complete genome	16580	247	216	463	92.55
+Gibel carp	KJ874429.1	Carassius auratus mitochondrion, complete genome	16580	141	391	532	92.66
+Gibel carp	KF147851.1	Carassius auratus mitochondrion, complete genome	16594	424	113	537	97.26
+Gibel carp	AP011239.1	Carassius auratus grandoculis mitochondrial DNA, complete genome	16579	562	86	648	91.03
+Gibel carp	AB006953.1	Carassius langsdorfii mitochondrial DNA, complete sequence	16578	592	91	683	96.12
+Gibel carp	NC_002079.1	Carassius langsdorfii mitochondrion, complete genome	16578	592	91	683	96.12
+Gibel carp	AP011237.1	Carassius cuvieri mitochondrial DNA, complete genome	16580	638	181	819	90.28
+Gibel carp	KJ874431.1	Carassius auratus mitochondrion, complete genome	16576	446	377	823	90.84
+Gibel carp	NC_010768.1	Carassius cuvieri mitochondrion, complete genome	16581	681	248	929	95.25
+Gibel carp	AB045144.1	Carassius cuvieri mitochondrial DNA, complete sequence	16581	681	248	929	95.25
+Gibel carp	OY720518.1	Carassius carassius genome assembly, organelle: mitochondrion	16603	838	316	1154	88.64
+Gibel carp	JQ911695.1	Carassius carassius mitochondrion, complete genome	16597	786	416	1202	94.15
+Gibel carp	OR637258.1	UNVERIFIED: Carassius auratus voucher ROM:T13358-93983 mitochondrion sequence	16579	90	7841	7931	52.55
+Gibel carp	CM104659.1	Carassius carassius isolate S2019M4G1 ecotype Tjernsrud, Norway mitochondrion, complete sequence, whole genome sequence	16603	320	8778	9098	39.93
+Gibel carp	CM023252.1	Carassius auratus strain U3B.INRA mitochondrion, complete sequence, whole genome sequence	16580	21	30971	30992	3.44

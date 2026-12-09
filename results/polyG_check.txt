@@ -1,0 +1,6 @@
+CC bins_above_mito 256 with_GC_homopolymer>=20: 1 >=12: 7 NC_056609.1:42001-43000
+CI bins_above_mito 1 with_GC_homopolymer>=20: 0 >=12: 0 
+MP bins_above_mito 29 with_GC_homopolymer>=20: 0 >=12: 0 
+JY bins_above_mito 104 with_GC_homopolymer>=20: 0 >=12: 0 
+CA60 bins_above_mito 35 with_GC_homopolymer>=20: 0 >=12: 0 
+PP bins_above_mito 70 with_GC_homopolymer>=20: 0 >=12: 0 

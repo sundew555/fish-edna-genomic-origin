@@ -1,0 +1,17 @@
+== CC: length 16575, median coverage 77, median mismatches per aligned base 0.0106, window 301 bp
+  9378-9760 (383 bp; COX3,ATP6): minimum 0.52x median coverage, mismatches 1.7x, GC 0.44
+  14790-15118 (329 bp; ND6): minimum 0.36x median coverage, mismatches 0.9x, GC 0.44
+== CI: length 16609, median coverage 71, median mismatches per aligned base 0.0024, window 301 bp
+  13379-13689 (311 bp; ND5): minimum 0.50x median coverage, mismatches 3.4x, GC 0.39
+  13811-14352 (542 bp; ND6,tRNA-Glu): minimum 0.23x median coverage, mismatches 3.3x, GC 0.42
+  15723-15798 (76 bp; D-loop): minimum 0.58x median coverage, mismatches 1.5x, GC 0.30
+== MP: length 16609, median coverage 8, median mismatches per aligned base 0.0040, window 501 bp
+  4636-4982 (347 bp; ND2): minimum 0.46x median coverage, mismatches 2.3x, GC 0.44
+  13794-14026 (233 bp; ND5,ND6): minimum 0.56x median coverage, mismatches 0.9x, GC 0.45
+  15530-16021 (492 bp; CYTB,D-loop,tRNA-Thr,tRNA-Pro): minimum 0.26x median coverage, mismatches 2.5x, GC 0.31
+== JY: length 16578, median coverage 5329, median mismatches per aligned base 0.0412, window 101 bp
+  4353-4734 (382 bp; ND1): minimum 0.06x median coverage, mismatches 1.7x, GC 0.44
+  5333-5553 (221 bp; ND2): minimum 0.09x median coverage, mismatches 2.1x, GC 0.44
+  14629-15030 (402 bp; ND5,ND6): minimum 0.01x median coverage, mismatches 1.8x, GC 0.47
+  15637-15728 (92 bp; CYTB): minimum 0.52x median coverage, mismatches 1.9x, GC 0.41
+== PP: length 16675, median coverage 2693, median mismatches per aligned base 0.0057, window 101 bp

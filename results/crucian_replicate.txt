@@ -1,0 +1,62 @@
+bins 1240981 JY nuclear reads 330836959 mito 667451; CA60 nuclear 38085956 mito 143243
+
+== JY vs CA60[all]   mito/nuclear density: JY 147, CA60 275
+ 1 kb windows: spearman 0.698, pearson(log) 0.852
+ 10 kb windows: spearman 0.819, pearson(log) 0.952
+ 100 kb windows: spearman 0.882, pearson(log) 0.977
+ 1000 kb windows: spearman 0.949, pearson(log) 0.990
+ top30 overlap 29
+ top100 overlap 86
+ top1000 overlap 869
+ bins above mito: JY 108, CA60 36, shared 36
+ bins >=10x mean in either (2829): fold pearson(log) 0.942, spearman 0.867
+
+== JY vs CA60[q1]   mito/nuclear density: JY 147, CA60 283
+ 1 kb windows: spearman 0.686, pearson(log) 0.843
+ 10 kb windows: spearman 0.799, pearson(log) 0.942
+ 100 kb windows: spearman 0.858, pearson(log) 0.969
+ 1000 kb windows: spearman 0.929, pearson(log) 0.985
+ top30 overlap 27
+ top100 overlap 85
+ top1000 overlap 847
+ bins above mito: JY 108, CA60 34, shared 34
+ bins >=10x mean in either (2883): fold pearson(log) 0.916, spearman 0.822
+
+== JY vs CA60[q30]   mito/nuclear density: JY 147, CA60 256
+ 1 kb windows: spearman 0.362, pearson(log) 0.385
+ 10 kb windows: spearman 0.361, pearson(log) 0.505
+ 100 kb windows: spearman 0.334, pearson(log) 0.571
+ 1000 kb windows: spearman 0.422, pearson(log) 0.658
+ top30 overlap 3
+ top100 overlap 28
+ top1000 overlap 164
+ bins above mito: JY 108, CA60 2, shared 2
+ bins >=10x mean in either (2427): fold pearson(log) 0.193, spearman 0.142
+
+chromosome totals JY vs CA60 pearson 0.995
+                  id         s      JY      all     q30  fold_JY  fold_CA60
+1191309  NC_039289.1  15254000  489958  45344.0  1190.0   1837.8     1477.5
+290732   NC_039252.1    918000  424936  45611.0   757.0   1593.9     1486.2
+1191306  NC_039289.1  15251000  306803  30777.0    75.0   1150.8     1002.8
+1080299  NC_039284.1    220000  278061  37203.0    55.0   1043.0     1212.2
+958718   NC_039278.1   3281000  264803  20491.0    30.0    993.3      667.7
+1191312  NC_039289.1  15257000  259507  28434.0     7.0    973.4      926.5
+958720   NC_039278.1   3283000  242113  19187.0   317.0    908.2      625.2
+1191307  NC_039289.1  15252000  212527  21079.0   405.0    797.2      686.8
+958719   NC_039278.1   3282000  206880  21452.0   197.0    776.0      699.0
+1191313  NC_039289.1  15258000  197919  23581.0    33.0    742.4      768.3
+448591   NC_039258.1  11786000  196952  10471.0     5.0    738.8      341.2
+1191310  NC_039289.1  15255000  191566  23476.0   606.0    718.6      764.9
+                  id         s      JY      all     q30  fold_JY  fold_CA60
+290732   NC_039252.1    918000  424936  45611.0   757.0   1593.9     1486.2
+1191309  NC_039289.1  15254000  489958  45344.0  1190.0   1837.8     1477.5
+1080299  NC_039284.1    220000  278061  37203.0    55.0   1043.0     1212.2
+1191306  NC_039289.1  15251000  306803  30777.0    75.0   1150.8     1002.8
+1191312  NC_039289.1  15257000  259507  28434.0     7.0    973.4      926.5
+1191313  NC_039289.1  15258000  197919  23581.0    33.0    742.4      768.3
+1191310  NC_039289.1  15255000  191566  23476.0   606.0    718.6      764.9
+1082641  NC_039284.1   2562000  144947  21599.0   217.0    543.7      703.8
+958719   NC_039278.1   3282000  206880  21452.0   197.0    776.0      699.0
+1191314  NC_039289.1  15259000  170933  21214.0    28.0    641.2      691.2
+1191307  NC_039289.1  15252000  212527  21079.0   405.0    797.2      686.8
+21918    NC_039243.1  21918000  158067  21013.0    14.0    592.9      684.7

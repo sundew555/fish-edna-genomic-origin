@@ -1,0 +1,211 @@
+sample	rank	bin	id	start	end	label	type	reads	sacc	pident	qcovs	sscinames	stitle	class	fold
+CC	1	B13_bin15	NC_056609.1	14000	15000	B13	chromosome	13724						rDNA_like	3780
+CC	2	B13_bin75	NC_056609.1	74000	75000	B13	chromosome	12368						rDNA_like	3406
+CC	3	B13_bin74	NC_056609.1	73000	74000	B13	chromosome	9638						rDNA_like	2655
+CC	4	B13_bin54	NC_056609.1	53000	54000	B13	chromosome	9537	AF133089	92.21	99.9	Cyprinus carpio	Cyprinus carpio intergenic spacer region, partial sequence; 5' external transcribed spacer, 18S ribosomal RNA gene, internal transcribed spacer 1, 5.8S ribosomal RNA gene and internal transcribed spacer 2, complete sequence; and 28S ribosomal RNA gene, partial sequence	rRNA	2627
+CC	5	B13_bin56	NC_056609.1	55000	56000	B13	chromosome	8691	AY260899	98.3	99.8	Cyprinus carpio	Cyprinus carpio 28S ribosomal RNA gene, partial sequence and 3' external transcribed spacer, complete sequence	rRNA	2394
+CC	6	B13_bin12	NC_056609.1	11000	12000	B13	chromosome	8359						rDNA_like	2302
+CC	7	B13_bin77	NC_056609.1	76000	77000	B13	chromosome	8075						rDNA_like	2224
+CC	8	A3_bin36636	NC_056574.1	36635000	36636000	A3	chromosome	6295	KM359670	96.15	99.9	Cyprinus carpio	Cyprinus carpio isolate CC-5s699-1 5S ribosomal RNA gene	rRNA	1734
+CC	9	A17_bin19379	NC_056588.1	19378000	19379000	A17	chromosome	6062	KM359670	95.3	100	Cyprinus carpio	Cyprinus carpio isolate CC-5s699-1 5S ribosomal RNA gene	rRNA	1670
+CC	10	B4_bin28843	NC_056600.1	28842000	28843000	B4	chromosome	5700						none	1570
+CC	11	B13_bin46	NC_056609.1	45000	46000	B13	chromosome	5692	AF133089	99.2	100	Cyprinus carpio	Cyprinus carpio intergenic spacer region, partial sequence; 5' external transcribed spacer, 18S ribosomal RNA gene, internal transcribed spacer 1, 5.8S ribosomal RNA gene and internal transcribed spacer 2, complete sequence; and 28S ribosomal RNA gene, partial sequence	rRNA	1568
+CC	12	B13_bin55	NC_056609.1	54000	55000	B13	chromosome	5600						rDNA_like	1542
+CC	13	B13_bin2	NC_056609.1	1000	2000	B13	chromosome	5530	OR020636	99.1	100	Cyprinus carpio	Cyprinus carpio voucher ROM:T05535-70937 internal transcribed spacer 1, partial sequence; 5.8S ribosomal RNA gene and internal transcribed spacer 2, complete sequence; and large subunit ribosomal RNA gene, partial sequence	rRNA	1523
+CC	14	B13_bin1	NC_056609.1	0	1000	B13	chromosome	5345	JN628435	99.8	100	Cyprinus carpio	Cyprinus carpio intergenic spacer, partial sequence; 18S ribosomal RNA gene, internal transcribed spacer 1, 5.8S ribosomal RNA gene, internal transcribed spacer 2, and 28S ribosomal RNA gene, complete sequence; and intergenic spacer, partial sequence	rRNA	1472
+CC	15	B13_bin53	NC_056609.1	52000	53000	B13	chromosome	5244						rDNA_like	1444
+CC	16	A17_bin19378	NC_056588.1	19377000	19378000	A17	chromosome	5017	KM359670	94.4	100	Cyprinus carpio	Cyprinus carpio isolate CC-5s699-1 5S ribosomal RNA gene	rRNA	1382
+CC	17	B4_bin16535	NC_056600.1	16534000	16535000	B4	chromosome	4731						none	1303
+CC	18	B13_bin48	NC_056609.1	47000	48000	B13	chromosome	4721						rDNA_like	1300
+CC	19	B13_bin62	NC_056609.1	61000	62000	B13	chromosome	4590	XR_006156361	100	100	Cyprinus carpio	PREDICTED: Cyprinus carpio 28S ribosomal RNA (LOC122139519), rRNA	rRNA	1264
+CC	20	B13_bin7	NC_056609.1	6000	7000	B13	chromosome	4549						rDNA_like	1253
+CC	21	A3_bin36637	NC_056574.1	36636000	36637000	A3	chromosome	4268						rDNA_like	1176
+CC	22	B13_bin59	NC_056609.1	58000	59000	B13	chromosome	4040	AY260899	99.7	100	Cyprinus carpio	Cyprinus carpio 28S ribosomal RNA gene, partial sequence and 3' external transcribed spacer, complete sequence	rRNA	1113
+CC	23	B13_bin47	NC_056609.1	46000	47000	B13	chromosome	4033						rDNA_like	1111
+CC	24	A15_bin1386	NC_056586.1	1385000	1386000	A15	chromosome	3974						none	1095
+CC	25	B13_bin6	NC_056609.1	5000	6000	B13	chromosome	3954	AF133089	97.4	100	Cyprinus carpio	Cyprinus carpio intergenic spacer region, partial sequence; 5' external transcribed spacer, 18S ribosomal RNA gene, internal transcribed spacer 1, 5.8S ribosomal RNA gene and internal transcribed spacer 2, complete sequence; and 28S ribosomal RNA gene, partial sequence	rRNA	1089
+CC	26	B15_bin12229	NC_056611.1	12228000	12229000	B15	chromosome	3936						none	1084
+CC	27	B13_bin10	NC_056609.1	9000	10000	B13	chromosome	3880						rDNA_like	1069
+CC	28	B15_bin12230	NC_056611.1	12229000	12230000	B15	chromosome	3748						none	1032
+CC	29	B13_bin60	NC_056609.1	59000	60000	B13	chromosome	3683	XR_006156361	100	100	Cyprinus carpio	PREDICTED: Cyprinus carpio 28S ribosomal RNA (LOC122139519), rRNA	rRNA	1014
+CC	30	B13_bin3	NC_056609.1	2000	3000	B13	chromosome	3664	JN628435	99.7	100	Cyprinus carpio	Cyprinus carpio intergenic spacer, partial sequence; 18S ribosomal RNA gene, internal transcribed spacer 1, 5.8S ribosomal RNA gene, internal transcribed spacer 2, and 28S ribosomal RNA gene, complete sequence; and intergenic spacer, partial sequence	rRNA	1009
+CI	1	MT_bin1	NC_010288.1	0	1000	MT	mito	838						mito	1472
+CI	2	3_bin48979	NC_067222.1	48978000	48979000	3	chromosome	817	XR_014203336	92.83	92.7	Leuciscus leuciscus	Leuciscus leuciscus uncharacterized lncRNA (AC1HJS_018026), lncRNA	other	1435
+CI	3	MT_bin6	NC_010288.1	5000	6000	MT	mito	770						mito	1352
+CI	4	MT_bin11	NC_010288.1	10000	11000	MT	mito	667						mito	1172
+CI	5	MT_bin7	NC_010288.1	6000	7000	MT	mito	666						mito	1170
+CI	6	MT_bin3	NC_010288.1	2000	3000	MT	mito	654						mito	1149
+CI	7	MT_bin8	NC_010288.1	7000	8000	MT	mito	652						mito	1145
+CI	8	MT_bin10	NC_010288.1	9000	10000	MT	mito	620						mito	1089
+CI	9	MT_bin2	NC_010288.1	1000	2000	MT	mito	619						mito	1087
+CI	10	MT_bin12	NC_010288.1	11000	12000	MT	mito	565						mito	992.4
+CI	11	MT_bin13	NC_010288.1	12000	13000	MT	mito	528						mito	927.4
+CI	12	MT_bin9	NC_010288.1	8000	9000	MT	mito	488						mito	857.1
+CI	13	MT_bin5	NC_010288.1	4000	5000	MT	mito	485						mito	851.8
+CI	14	MT_bin4	NC_010288.1	3000	4000	MT	mito	461						mito	809.7
+CI	15	1_bin4412	NC_067220.1	4411000	4412000	1	chromosome	430						none	755.2
+CI	16	1_bin4411	NC_067220.1	4410000	4411000	1	chromosome	427						none	750
+CI	17	MT_bin16	NC_010288.1	15000	16000	MT	mito	422						mito	741.2
+CI	18	3_bin48980	NC_067222.1	48979000	48980000	3	chromosome	365	XR_014203336	93.35	94.3	Leuciscus leuciscus	Leuciscus leuciscus uncharacterized lncRNA (AC1HJS_018026), lncRNA	other	641.1
+CI	19	MT_bin14	NC_010288.1	13000	14000	MT	mito	362						mito	635.8
+CI	20	3_bin48965	NC_067222.1	48964000	48965000	3	chromosome	334						rDNA_like	586.6
+CI	21	3_bin48966	NC_067222.1	48965000	48966000	3	chromosome	332	ON156367	92.47	97.2	Cyprinus carpio x Culter alburnus	Cyprinus carpio x Culter alburnus clone 4nCT-391-2 5S ribosomal RNA gene region	rRNA	583.1
+CI	22	MT_bin15	NC_010288.1	14000	15000	MT	mito	325						mito	570.8
+CI	23	MT_bin17	NC_010288.1	16000	16609	MT	mito	267						mito	469
+CI	24	3_bin48972	NC_067222.1	48971000	48972000	3	chromosome	204						rDNA_like	358.3
+CI	25	3_bin48978	NC_067222.1	48977000	48978000	3	chromosome	174						none	305.6
+CI	26	4_bin18561	NC_067223.1	18560000	18561000	4	chromosome	146	XM_051890200	100	100	Ctenopharyngodon idella	PREDICTED: Ctenopharyngodon idella uncharacterized LOC127510574 (LOC127510574), transcript variant X6, mRNA	other	256.4
+CI	27	8_bin9456	NC_067227.1	9455000	9456000	8	chromosome	132	XR_007931267	97.51	100	Ctenopharyngodon idella	PREDICTED: Ctenopharyngodon idella uncharacterized LOC127517535 (LOC127517535), transcript variant X5, ncRNA	other	231.8
+CI	28	3_bin48284	NC_067222.1	48283000	48284000	3	chromosome	127						none	223.1
+CI	29	4_bin18549	NC_067223.1	18548000	18549000	4	chromosome	114	XM_051890201	100	100	Ctenopharyngodon idella	PREDICTED: Ctenopharyngodon idella uncharacterized LOC127510574 (LOC127510574), transcript variant X7, mRNA	other	200.2
+CI	30	8_bin9470	NC_067227.1	9469000	9470000	8	chromosome	109	XR_007931267	98.4	100	Ctenopharyngodon idella	PREDICTED: Ctenopharyngodon idella uncharacterized LOC127517535 (LOC127517535), transcript variant X5, ncRNA	other	191.4
+MP	1	1_bin51137	CM113367.1	51136000	51137000	1	chromosome	136	XR_014628490	92.34	100	Rutilus rutilus	Rutilus rutilus uncharacterized lncRNA (AC3HAL_020584), lncRNA	other	333.7
+MP	2	1_bin51144	CM113367.1	51143000	51144000	1	chromosome	128	XR_014628490	92.44	100	Rutilus rutilus	Rutilus rutilus uncharacterized lncRNA (AC3HAL_020584), lncRNA	other	314.1
+MP	3	1_bin51143	CM113367.1	51142000	51143000	1	chromosome	120	XR_014628490	92.42	96.2	Rutilus rutilus	Rutilus rutilus uncharacterized lncRNA (AC3HAL_020584), lncRNA	other	294.5
+MP	4	1_bin51114	CM113367.1	51113000	51114000	1	chromosome	117	XR_014628490	91.89	100	Rutilus rutilus	Rutilus rutilus uncharacterized lncRNA (AC3HAL_020584), lncRNA	other	287.1
+MP	5	1_bin51133	CM113367.1	51132000	51133000	1	chromosome	109	XR_014628490	91.78	100	Rutilus rutilus	Rutilus rutilus uncharacterized lncRNA (AC3HAL_020584), lncRNA	other	267.5
+MP	6	1_bin51124	CM113367.1	51123000	51124000	1	chromosome	104	XR_014628490	93.19	93.8	Rutilus rutilus	Rutilus rutilus uncharacterized lncRNA (AC3HAL_020584), lncRNA	other	255.2
+MP	7	1_bin51151	CM113367.1	51150000	51151000	1	chromosome	104	XR_014628490	92.79	99.9	Rutilus rutilus	Rutilus rutilus uncharacterized lncRNA (AC3HAL_020584), lncRNA	other	255.2
+MP	8	1_bin51106	CM113367.1	51105000	51106000	1	chromosome	97	XR_014606077	92.42	93.5	Abramis brama	Abramis brama uncharacterized lncRNA (AC3HAY_016346), lncRNA	other	238
+MP	9	1_bin51131	CM113367.1	51130000	51131000	1	chromosome	97	XR_014203336	92.19	92.3	Leuciscus leuciscus	Leuciscus leuciscus uncharacterized lncRNA (AC1HJS_018026), lncRNA	other	238
+MP	10	1_bin51109	CM113367.1	51108000	51109000	1	chromosome	94	XR_014628490	92.7	100	Rutilus rutilus	Rutilus rutilus uncharacterized lncRNA (AC3HAL_020584), lncRNA	other	230.7
+MP	11	1_bin51128	CM113367.1	51127000	51128000	1	chromosome	92	XR_014628490	92.69	93.3	Rutilus rutilus	Rutilus rutilus uncharacterized lncRNA (AC3HAL_020584), lncRNA	other	225.8
+MP	12	MT_bin8	NC_011141.1	7000	8000	MT	mito	92						mito	225.8
+MP	13	1_bin51146	CM113367.1	51145000	51146000	1	chromosome	90	XR_014203336	92.29	100	Leuciscus leuciscus	Leuciscus leuciscus uncharacterized lncRNA (AC1HJS_018026), lncRNA	other	220.9
+MP	14	MT_bin7	NC_011141.1	6000	7000	MT	mito	86						mito	211
+MP	15	1_bin51147	CM113367.1	51146000	51147000	1	chromosome	85	XR_014628490	92.39	99.9	Rutilus rutilus	Rutilus rutilus uncharacterized lncRNA (AC3HAL_020584), lncRNA	other	208.6
+MP	16	9_bin464	CM113375.1	463000	464000	9	chromosome	85						none	208.6
+MP	17	1_bin51136	CM113367.1	51135000	51136000	1	chromosome	81	XR_014606077	92.42	94	Abramis brama	Abramis brama uncharacterized lncRNA (AC3HAY_016346), lncRNA	other	198.8
+MP	18	1_bin51116	CM113367.1	51115000	51116000	1	chromosome	80	XR_014628490	92.27	93	Rutilus rutilus	Rutilus rutilus uncharacterized lncRNA (AC3HAL_020584), lncRNA	other	196.3
+MP	19	1_bin51123	CM113367.1	51122000	51123000	1	chromosome	80	XR_014628490	91.78	100	Rutilus rutilus	Rutilus rutilus uncharacterized lncRNA (AC3HAL_020584), lncRNA	other	196.3
+MP	20	1_bin51138	CM113367.1	51137000	51138000	1	chromosome	79	XR_014628490	92.5	100	Rutilus rutilus	Rutilus rutilus uncharacterized lncRNA (AC3HAL_020584), lncRNA	other	193.9
+MP	21	MT_bin9	NC_011141.1	8000	9000	MT	mito	78						mito	191.4
+MP	22	1_bin51132	CM113367.1	51131000	51132000	1	chromosome	77	XR_014628490	92.48	99.7	Rutilus rutilus	Rutilus rutilus uncharacterized lncRNA (AC3HAL_020584), lncRNA	other	189
+MP	23	MT_bin1	NC_011141.1	0	1000	MT	mito	76						mito	186.5
+MP	24	1_bin51108	CM113367.1	51107000	51108000	1	chromosome	74	XR_014628490	92.23	93.9	Rutilus rutilus	Rutilus rutilus uncharacterized lncRNA (AC3HAL_020584), lncRNA	other	181.6
+MP	25	1_bin51111	CM113367.1	51110000	51111000	1	chromosome	74	XR_014628490	92.7	100	Rutilus rutilus	Rutilus rutilus uncharacterized lncRNA (AC3HAL_020584), lncRNA	other	181.6
+MP	26	1_bin51107	CM113367.1	51106000	51107000	1	chromosome	72	XR_014628490	93.4	93.9	Rutilus rutilus	Rutilus rutilus uncharacterized lncRNA (AC3HAL_020584), lncRNA	other	176.7
+MP	27	1_bin51105	CM113367.1	51104000	51105000	1	chromosome	70	XR_014628490	92.4	100	Rutilus rutilus	Rutilus rutilus uncharacterized lncRNA (AC3HAL_020584), lncRNA	other	171.8
+MP	28	1_bin51115	CM113367.1	51114000	51115000	1	chromosome	70	XR_014628490	92.6	100	Rutilus rutilus	Rutilus rutilus uncharacterized lncRNA (AC3HAL_020584), lncRNA	other	171.8
+MP	29	MT_bin4	NC_011141.1	3000	4000	MT	mito	70						mito	171.8
+MP	30	1_bin45015	CM113367.1	45014000	45015000	1	chromosome	69						none	169.3
+JY	1	47_bin15255	NC_039289.1	15254000	15255000	47	chromosome	489958	XM_052596909	94.94	98.3	Carassius gibelio	PREDICTED: Carassius gibelio UPF0746 protein DDB_G0281095-like (LOC128013732), transcript variant X1, mRNA	rRNA	1838
+JY	2	10_bin919	NC_039252.1	918000	919000	10	chromosome	424936	XR_008155554	92.91	100	Carassius gibelio	PREDICTED: Carassius gibelio uncharacterized LOC127966160 (LOC127966160), transcript variant X4, ncRNA	rRNA	1594
+JY	3	47_bin15252	NC_039289.1	15251000	15252000	47	chromosome	306803	KJ424358	94.14	100	allotetraploid Carassius auratus red var. x Cyprinus carpio	Allotetraploid red crucian carp x Cyprinus carpio clone BAC AT150B4, complete sequence	rRNA	1151
+JY	4	42_bin221	NC_039284.1	220000	221000	42	chromosome	278061	XM_052596092	91.28	100	Carassius gibelio	PREDICTED: Carassius gibelio uncharacterized LOC128013254 (LOC128013254), transcript variant X2, mRNA	other	1043
+JY	5	36_bin3282	NC_039278.1	3281000	3282000	36	chromosome	264803	XR_008157115	94.4	100	Carassius gibelio	PREDICTED: Carassius gibelio uncharacterized LOC127972592 (LOC127972592), transcript variant X2, ncRNA	other	993.3
+JY	6	47_bin15258	NC_039289.1	15257000	15258000	47	chromosome	259507	KJ424358	92.33	100	allotetraploid Carassius auratus red var. x Cyprinus carpio	Allotetraploid red crucian carp x Cyprinus carpio clone BAC AT150B4, complete sequence	rRNA	973.4
+JY	7	36_bin3284	NC_039278.1	3283000	3284000	36	chromosome	242113	XR_008157114	94.21	100	Carassius gibelio	PREDICTED: Carassius gibelio uncharacterized LOC127972592 (LOC127972592), transcript variant X1, ncRNA	other	908.2
+JY	8	47_bin15253	NC_039289.1	15252000	15253000	47	chromosome	212527	KJ424358	90.97	100	allotetraploid Carassius auratus red var. x Cyprinus carpio	Allotetraploid red crucian carp x Cyprinus carpio clone BAC AT150B4, complete sequence	rRNA	797.2
+JY	9	36_bin3283	NC_039278.1	3282000	3283000	36	chromosome	206880	XR_008157115	93.69	100	Carassius gibelio	PREDICTED: Carassius gibelio uncharacterized LOC127972592 (LOC127972592), transcript variant X2, ncRNA	other	776
+JY	10	47_bin15259	NC_039289.1	15258000	15259000	47	chromosome	197919	KJ424358	93.31	100	allotetraploid Carassius auratus red var. x Cyprinus carpio	Allotetraploid red crucian carp x Cyprinus carpio clone BAC AT150B4, complete sequence	rRNA	742.4
+JY	11	16_bin11787	NC_039258.1	11786000	11787000	16	chromosome	196952	XR_008157114	93.11	99.8	Carassius gibelio	PREDICTED: Carassius gibelio uncharacterized LOC127972592 (LOC127972592), transcript variant X1, ncRNA	other	738.8
+JY	12	47_bin15256	NC_039289.1	15255000	15256000	47	chromosome	191566	KJ424358	93.35	100	allotetraploid Carassius auratus red var. x Cyprinus carpio	Allotetraploid red crucian carp x Cyprinus carpio clone BAC AT150B4, complete sequence	rRNA	718.6
+JY	13	50_bin15933	NC_039292.1	15932000	15933000	50	chromosome	184390	XR_008157114	94.31	100	Carassius gibelio	PREDICTED: Carassius gibelio uncharacterized LOC127972592 (LOC127972592), transcript variant X1, ncRNA	other	691.6
+JY	14	47_bin15699	NC_039289.1	15698000	15699000	47	chromosome	184277	XR_008157115	94.48	100	Carassius gibelio	PREDICTED: Carassius gibelio uncharacterized LOC127972592 (LOC127972592), transcript variant X2, ncRNA	other	691.2
+JY	15	16_bin11788	NC_039258.1	11787000	11788000	16	chromosome	182218	XR_008157114	94.13	100	Carassius gibelio	PREDICTED: Carassius gibelio uncharacterized LOC127972592 (LOC127972592), transcript variant X1, ncRNA	other	683.5
+JY	16	36_bin3280	NC_039278.1	3279000	3280000	36	chromosome	180837	XR_008157115	94.51	100	Carassius gibelio	PREDICTED: Carassius gibelio uncharacterized LOC127972592 (LOC127972592), transcript variant X2, ncRNA	other	678.3
+JY	17	47_bin15260	NC_039289.1	15259000	15260000	47	chromosome	170933	KJ424358	94.45	100	allotetraploid Carassius auratus red var. x Cyprinus carpio	Allotetraploid red crucian carp x Cyprinus carpio clone BAC AT150B4, complete sequence	rRNA	641.2
+JY	18	1_bin21919	NC_039243.1	21918000	21919000	1	chromosome	158067						none	592.9
+JY	19	19_bin2167	NC_039261.1	2166000	2167000	19	chromosome	155456						none	583.1
+JY	20	36_bin3281	NC_039278.1	3280000	3281000	36	chromosome	147596	XR_008157115	93.81	100	Carassius gibelio	PREDICTED: Carassius gibelio uncharacterized LOC127972592 (LOC127972592), transcript variant X2, ncRNA	other	553.6
+JY	21	9_bin684	NC_039251.1	683000	684000	9	chromosome	147011	XR_008157114	94.39	100	Carassius gibelio	PREDICTED: Carassius gibelio uncharacterized LOC127972592 (LOC127972592), transcript variant X1, ncRNA	other	551.4
+JY	22	42_bin2563	NC_039284.1	2562000	2563000	42	chromosome	144947	XM_052596092	93.88	100	Carassius gibelio	PREDICTED: Carassius gibelio uncharacterized LOC128013254 (LOC128013254), transcript variant X2, mRNA	other	543.7
+JY	23	36_bin3278	NC_039278.1	3277000	3278000	36	chromosome	144876	XR_008157114	94.31	100	Carassius gibelio	PREDICTED: Carassius gibelio uncharacterized LOC127972592 (LOC127972592), transcript variant X1, ncRNA	other	543.4
+JY	24	3_bin22456	NC_039245.1	22455000	22456000	3	chromosome	130967	XR_008157115	94.02	98.5	Carassius gibelio	PREDICTED: Carassius gibelio uncharacterized LOC127972592 (LOC127972592), transcript variant X2, ncRNA	other	491.3
+JY	25	42_bin1685	NC_039284.1	1684000	1685000	42	chromosome	129637						none	486.3
+JY	26	47_bin15261	NC_039289.1	15260000	15261000	47	chromosome	121656	KJ424358	91.45	100	allotetraploid Carassius auratus red var. x Cyprinus carpio	Allotetraploid red crucian carp x Cyprinus carpio clone BAC AT150B4, complete sequence	rRNA	456.3
+JY	27	19_bin2168	NC_039261.1	2167000	2168000	19	chromosome	114695						none	430.2
+JY	28	47_bin15257	NC_039289.1	15256000	15257000	47	chromosome	108469	KJ424358	90.96	99.9	allotetraploid Carassius auratus red var. x Cyprinus carpio	Allotetraploid red crucian carp x Cyprinus carpio clone BAC AT150B4, complete sequence	rRNA	406.9
+JY	29	18_bin20854	NC_039260.1	20853000	20854000	18	chromosome	104229	HQ615531	99.89	94.9	Carassius carassius	Carassius carassius 18S ribosomal RNA gene, partial sequence	rRNA	391
+JY	30	50_bin16740	NC_039292.1	16739000	16740000	50	chromosome	93181	XR_008157115	94.46	100	Carassius gibelio	PREDICTED: Carassius gibelio uncharacterized LOC127972592 (LOC127972592), transcript variant X2, ncRNA	other	349.5
+PP	1	10_bin32	chr10	31000	32000	10	chromosome	81167						none	140
+PP	2	10_bin21	chr10	20000	21000	10	chromosome	80449						none	138.8
+PP	3	10_bin11	chr10	10000	11000	10	chromosome	76198						none	131.4
+PP	4	10_bin42	chr10	41000	42000	10	chromosome	76138						none	131.3
+PP	5	10_bin33	chr10	32000	33000	10	chromosome	69040						none	119.1
+PP	6	10_bin13	chr10	12000	13000	10	chromosome	60328						none	104.1
+PP	7	10_bin1	chr10	0	1000	10	chromosome	59313						none	102.3
+PP	8	12_bin12854	chr12	12853000	12854000	12	chromosome	56661						rDNA_like	97.73
+PP	9	10_bin22	chr10	21000	22000	10	chromosome	54690						none	94.33
+PP	10	10_bin12	chr10	11000	12000	10	chromosome	48420						none	83.52
+PP	11	1_bin35036	chr1	35035000	35036000	1	chromosome	48259						rDNA_like	83.24
+PP	12	18_bin5887	chr18	5886000	5887000	18	chromosome	47532						none	81.99
+PP	13	10_bin17	chr10	16000	17000	10	chromosome	46934						rDNA_like	80.95
+PP	14	10_bin38	chr10	37000	38000	10	chromosome	44669						rDNA_like	77.05
+PP	15	10_bin31	chr10	30000	31000	10	chromosome	42418						none	73.16
+PP	16	11_bin72	chr11	71000	72000	11	chromosome	41924						none	72.31
+PP	17	10_bin35	chr10	34000	35000	10	chromosome	39724	XR_015492405	91.32	95	Danio rerio	PREDICTED: Danio rerio 28S ribosomal RNA (LOC147843736), rRNA	rRNA	68.52
+PP	18	13_bin107	chr13	106000	107000	13	chromosome	37049						none	63.9
+PP	19	24_bin239	chr24	238000	239000	24	chromosome	35872						none	61.87
+PP	20	10_bin34	chr10	33000	34000	10	chromosome	35339						rDNA_like	60.95
+PP	21	10_bin41	chr10	40000	41000	10	chromosome	35114						none	60.57
+PP	22	10_bin14	chr10	13000	14000	10	chromosome	33956	OR020646	97.13	96.4	Tinca tinca	Tinca tinca voucher UBC:No Catalogue large subunit ribosomal RNA gene, partial sequence	rRNA	58.57
+PP	23	11_bin71	chr11	70000	71000	11	chromosome	32233						none	55.6
+PP	24	10_bin43	chr10	42000	43000	10	chromosome	30662						none	52.89
+PP	25	11_bin2941	chr11	2940000	2941000	11	chromosome	29915						none	51.6
+PP	26	11_bin2425	chr11	2424000	2425000	11	chromosome	29321						none	50.57
+PP	27	5_bin23953	chr5	23952000	23953000	5	chromosome	29161						none	50.3
+PP	28	10_bin37	chr10	36000	37000	10	chromosome	28843	XR_010901789	91.92	100	Pseudorasbora parva	PREDICTED: Pseudorasbora parva 28S ribosomal RNA (LOC137065767), rRNA	rRNA	49.75
+PP	29	20_bin118	chr20	117000	118000	20	chromosome	28349						none	48.9
+PP	30	20_bin140	chr20	139000	140000	20	chromosome	28087						none	48.45
+GC	1	B25_bin23517	NC_068420.1	23516000	23517000	B25	chromosome	77067						NA	2726
+GC	2	A11_bin26848	NC_068381.1	26847000	26848000	A11	chromosome	71815						NA	2541
+GC	3	B25_bin23484	NC_068420.1	23483000	23484000	B25	chromosome	65926						NA	2332
+GC	4	B25_bin23516	NC_068420.1	23515000	23516000	B25	chromosome	63202						NA	2236
+GC	5	A11_bin26847	NC_068381.1	26846000	26847000	A11	chromosome	51856						NA	1834
+GC	6	B25_bin23485	NC_068420.1	23484000	23485000	B25	chromosome	49617						NA	1755
+GC	7	A11_bin26849	NC_068381.1	26848000	26849000	A11	chromosome	49443						NA	1749
+GC	8	B25_bin23486	NC_068420.1	23485000	23486000	B25	chromosome	49290						NA	1744
+GC	9	B25_bin23487	NC_068420.1	23486000	23487000	B25	chromosome	47228						NA	1671
+GC	10	B25_bin23519	NC_068420.1	23518000	23519000	B25	chromosome	43905						NA	1553
+GC	11	B25_bin23489	NC_068420.1	23488000	23489000	B25	chromosome	43013						NA	1522
+GC	12	B7_bin259	NC_068402.1	258000	259000	B7	chromosome	39609						NA	1401
+GC	13	B25_bin23522	NC_068420.1	23521000	23522000	B25	chromosome	37960						NA	1343
+GC	14	B25_bin23520	NC_068420.1	23519000	23520000	B25	chromosome	37341						NA	1321
+GC	15	B7_bin258	NC_068402.1	257000	258000	B7	chromosome	36119						NA	1278
+GC	16	B25_bin23521	NC_068420.1	23520000	23521000	B25	chromosome	33694						NA	1192
+GC	17	B25_bin23508	NC_068420.1	23507000	23508000	B25	chromosome	30732						NA	1087
+GC	18	B25_bin23480	NC_068420.1	23479000	23480000	B25	chromosome	27606						NA	977
+GC	19	B7_bin92	NC_068402.1	91000	92000	B7	chromosome	25075						NA	887
+GC	20	B25_bin23488	NC_068420.1	23487000	23488000	B25	chromosome	20857						NA	738
+GC	21	A22_bin22880	NC_068392.1	22879000	22880000	A22	chromosome	19709						NA	697
+GC	22	B25_bin23481	NC_068420.1	23480000	23481000	B25	chromosome	18218						NA	644
+GC	23	B7_bin261	NC_068402.1	260000	261000	B7	chromosome	17630						NA	624
+GC	24	A11_bin26790	NC_068381.1	26789000	26790000	A11	chromosome	17504						NA	619
+GC	25	A11_bin26846	NC_068381.1	26845000	26846000	A11	chromosome	16229						NA	574
+GC	26	B7_bin69	NC_068402.1	68000	69000	B7	chromosome	15732						NA	557
+GC	27	A11_bin26793	NC_068381.1	26792000	26793000	A11	chromosome	14309						NA	506
+GC	28	B25_bin23479	NC_068420.1	23478000	23479000	B25	chromosome	13804						NA	488
+GC	29	B2_bin28156	NC_068397.1	28155000	28156000	B2	chromosome	13775						NA	487
+GC	30	B25_bin23499	NC_068420.1	23498000	23499000	B25	chromosome	13744						NA	486
+ZF	1	4_bin67277	NC_133179.1	67276000	67277000	4	chromosome	43997						NA	315
+ZF	2	MT_bin4	NC_002333.2	3000	4000	MT	mito	19519						mito	140
+ZF	3	MT_bin5	NC_002333.2	4000	5000	MT	mito	19343						mito	139
+ZF	4	MT_bin6	NC_002333.2	5000	6000	MT	mito	19117						mito	137
+ZF	5	MT_bin11	NC_002333.2	10000	11000	MT	mito	19106						mito	137
+ZF	6	MT_bin9	NC_002333.2	8000	9000	MT	mito	19094						mito	137
+ZF	7	MT_bin2	NC_002333.2	1000	2000	MT	mito	19020						mito	136
+ZF	8	MT_bin7	NC_002333.2	6000	7000	MT	mito	18874						mito	135
+ZF	9	MT_bin8	NC_002333.2	7000	8000	MT	mito	18751						mito	134
+ZF	10	MT_bin12	NC_002333.2	11000	12000	MT	mito	18134						mito	130
+ZF	11	MT_bin13	NC_002333.2	12000	13000	MT	mito	17807						mito	128
+ZF	12	MT_bin14	NC_002333.2	13000	14000	MT	mito	17502						mito	125
+ZF	13	MT_bin10	NC_002333.2	9000	10000	MT	mito	17442						mito	125
+ZF	14	MT_bin3	NC_002333.2	2000	3000	MT	mito	17279						mito	124
+ZF	15	MT_bin16	NC_002333.2	15000	16000	MT	mito	17138						mito	123
+ZF	16	MT_bin15	NC_002333.2	14000	15000	MT	mito	16934						mito	121
+ZF	17	MT_bin1	NC_002333.2	0	1000	MT	mito	13220						mito	95
+ZF	18	4_bin36224	NC_133179.1	36223000	36224000	4	chromosome	13037						NA	93
+ZF	19	4_bin67276	NC_133179.1	67275000	67276000	4	chromosome	11096						NA	80
+ZF	20	MT_bin17	NC_002333.2	16000	16596	MT	mito	9694						mito	70
+ZF	21	5_bin64430	NC_133180.1	64429000	64430000	5	chromosome	9321						NA	67
+ZF	22	7_bin67784	NC_133182.1	67783000	67784000	7	chromosome	9252						NA	66
+ZF	23	15_bin16833	NC_133190.1	16832000	16833000	15	chromosome	8564						NA	61
+ZF	24	21_bin28896	NC_133196.1	28895000	28896000	21	chromosome	8183						NA	59
+ZF	25	7_bin63662	NC_133182.1	63661000	63662000	7	chromosome	8163						NA	59
+ZF	26	21_bin28895	NC_133196.1	28894000	28895000	21	chromosome	7807						NA	56
+ZF	27	15_bin16831	NC_133190.1	16830000	16831000	15	chromosome	6429						NA	46
+ZF	28	7_bin67838	NC_133182.1	67837000	67838000	7	chromosome	6291						NA	45
+ZF	29	7_bin67907	NC_133182.1	67906000	67907000	7	chromosome	5852						NA	42
+ZF	30	12_bin112	NC_133187.1	111000	112000	12	chromosome	5542						NA	40

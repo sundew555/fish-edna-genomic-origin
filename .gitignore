@@ -1,0 +1,17 @@
+# pipeline outputs and large data
+refs/
+out/
+*.bam
+*.bam.bai
+*.bai
+*.sam
+*.bt2
+*.bt2l
+*.fastq
+*.fastq.gz
+*.fq.gz
+*.fna.gz
+
+# Python
+__pycache__/
+*.pyc

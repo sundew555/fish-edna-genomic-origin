@@ -1,0 +1,131 @@
+species	latin	bioproject	run	sample_type	system	group	reads	ITS_reads	mito_reads	ITS_bp	mito_bp	ratio	lower_bound	evaluable	sp
+Atlantic salmon	Salmo salar	PRJEB81272	ERR13848603	SCOTLAND TW	closed	Hatchery tanks, Scotland	10000000	2550	1109	976	16665	39.261	False	True	SS
+Atlantic salmon	Salmo salar	PRJEB81272	ERR13848605	SCOTLAND TW	closed	Hatchery tanks, Scotland	10000000	4358	783	976	16665	95.034	False	True	SS
+Atlantic salmon	Salmo salar	PRJEB81272	ERR13848607	SCOTLAND TW	closed	Hatchery tanks, Scotland	10000000	5857	2908	976	16665	34.390	False	True	SS
+Atlantic salmon	Salmo salar	PRJEB81272	ERR13848608	SCOTLAND TW	closed	Hatchery tanks, Scotland	10000000	5797	1432	976	16665	69.122	False	True	SS
+Atlantic salmon	Salmo salar	PRJEB81272	ERR13848632	SCOTLAND TW	closed	Hatchery tanks, Scotland	10000000	4459	1242	976	16665	61.302	False	True	SS
+Atlantic salmon	Salmo salar	PRJEB81272	ERR13848634	SCOTLAND TW	closed	Hatchery tanks, Scotland	10000000	4877	1017	976	16665	81.882	False	True	SS
+Atlantic salmon	Salmo salar	PRJEB81272	ERR13848635	SCOTLAND TW	closed	Hatchery tanks, Scotland	10000000	4488	1722	976	16665	44.502	False	True	SS
+Atlantic salmon	Salmo salar	PRJEB81272	ERR13848637	SCOTLAND TW	closed	Hatchery tanks, Scotland	10000000	3305	1086	976	16665	51.963	False	True	SS
+Atlantic salmon	Salmo salar	PRJEB81272	ERR13851679	SCOTLAND TW	closed	Hatchery tanks, Scotland	10000000	126	124	976	16665	17.350	False	True	SS
+Atlantic salmon	Salmo salar	PRJEB81272	ERR13851680	SCOTLAND TW	closed	Hatchery tanks, Scotland	10000000	516	438	976	16665	20.116	False	True	SS
+Atlantic salmon	Salmo salar	PRJEB81272	ERR13851681	SCOTLAND TW	closed	Hatchery tanks, Scotland	10000000	805	550	976	16665	24.991	False	True	SS
+Atlantic salmon	Salmo salar	PRJEB81272	ERR13851683	SCOTLAND TW	closed	Hatchery tanks, Scotland	10000000	608	477	976	16665	21.764	False	True	SS
+Atlantic salmon	Salmo salar	PRJEB81272	ERR13851684	SCOTLAND PRV_DF	closed	Hatchery tanks, Scotland	10000000	0	0	976	16665		False	False	SS
+Atlantic salmon	Salmo salar	PRJEB81272	ERR13851685	SCOTLAND PRV_DF	closed	Hatchery tanks, Scotland	10000000	0	5	976	16665		False	False	SS
+Atlantic salmon	Salmo salar	PRJEB81272	ERR13851686	SCOTLAND PRV_DF	closed	Hatchery tanks, Scotland	10000000	0	2	976	16665		False	False	SS
+Atlantic salmon	Salmo salar	PRJEB81272	ERR13851796	SCOTLAND TW	closed	Hatchery tanks, Scotland	10000000	81	14	976	16665	98.790	False	True	SS
+Atlantic salmon	Salmo salar	PRJEB81272	ERR13851798	SCOTLAND TW	closed	Hatchery tanks, Scotland	10000000	68	10	976	16665	116.109	False	True	SS
+Atlantic salmon	Salmo salar	PRJEB81272	ERR13851799	SCOTLAND TW	closed	Hatchery tanks, Scotland	10000000	128	20	976	16665	109.279	False	True	SS
+Atlantic salmon	Salmo salar	PRJEB81272	ERR13851800	SCOTLAND TW	closed	Hatchery tanks, Scotland	10000000	339	144	976	16665	40.197	False	True	SS
+Atlantic salmon	Salmo salar	PRJEB81272	ERR13851802	SCOTLAND TW	closed	Hatchery tanks, Scotland	10000000	16	2	976	16665	136.598	True	True	SS
+Atlantic salmon	Salmo salar	PRJEB81272	ERR13851803	SCOTLAND TW	closed	Hatchery tanks, Scotland	10000000	4645	4133	976	16665	19.190	False	True	SS
+Atlantic salmon	Salmo salar	PRJEB81272	ERR13851804	SCOTLAND TW	closed	Hatchery tanks, Scotland	10000000	9	6	976	16665	25.612	False	True	SS
+Atlantic salmon	Salmo salar	PRJEB81272	ERR13851806	SCOTLAND TW	closed	Hatchery tanks, Scotland	10000000	4764	4436	976	16665	18.337	False	True	SS
+Atlantic salmon	Salmo salar	PRJEB81272	ERR13851807	SCOTLAND TW	closed	Hatchery tanks, Scotland	10000000	39	47	976	16665	14.168	False	True	SS
+Atlantic salmon	Salmo salar	PRJEB81272	ERR13851808	SCOTLAND TW	closed	Hatchery tanks, Scotland	10000000	4605	3252	976	16665	24.179	False	True	SS
+Atlantic salmon	Salmo salar	PRJEB81272	ERR13851809	SCOTLAND TW	closed	Hatchery tanks, Scotland	10000000	20	16	976	16665	21.343	False	True	SS
+Atlantic salmon	Salmo salar	PRJEB81272	ERR13851810	SCOTLAND TW	closed	Hatchery tanks, Scotland	10000000	4465	3802	976	16665	20.052	False	True	SS
+Atlantic salmon	Salmo salar	PRJEB81272	ERR13854880	SCOTLAND PTW_DF	closed	Hatchery tanks, Scotland	10000000	13	39	976	16665	5.692	False	True	SS
+Atlantic salmon	Salmo salar	PRJEB81272	ERR13854881	SCOTLAND PTW_DF	closed	Hatchery tanks, Scotland	10000000	0	7	976	16665		False	False	SS
+Atlantic salmon	Salmo salar	PRJEB81272	ERR13854883	SCOTLAND PTW_DF	closed	Hatchery tanks, Scotland	10000000	9	17	976	16665	9.040	False	True	SS
+Atlantic salmon	Salmo salar	PRJEB81272	ERR13858332	APC1NO1 IW	other	Other farm samples, Norway	10000000	0	2	976	16665		False	False	SS
+Atlantic salmon	Salmo salar	PRJEB81272	ERR13858333	APC1NO1 IW	other	Other farm samples, Norway	10000000	0	2	976	16665		False	False	SS
+Atlantic salmon	Salmo salar	PRJEB81272	ERR13858371	APC1NO2 UW	other	Other farm samples, Norway	10000000	56	51	976	16665	18.749	False	True	SS
+Atlantic salmon	Salmo salar	PRJEB81272	ERR13858384	APC1NO1 DF	other	Other farm samples, Norway	10000000	25	15	976	16665	28.458	False	True	SS
+Atlantic salmon	Salmo salar	PRJEB81272	ERR13858431	APC1NO2 DF	other	Other farm samples, Norway	10000000	0	0	976	16665		False	False	SS
+Atlantic salmon	Salmo salar	PRJEB81272	ERR13858432	APC1NO2 DF	other	Other farm samples, Norway	10000000	0	0	976	16665		False	False	SS
+Atlantic salmon	Salmo salar	PRJEB81272	ERR13858433	APC1NO3 DF	other	Other farm samples, Norway	10000000	0	0	976	16665		False	False	SS
+Atlantic salmon	Salmo salar	PRJEB81272	ERR13858434	APC1NO1 DF	other	Other farm samples, Norway	10000000	0	0	976	16665		False	False	SS
+Atlantic salmon	Salmo salar	PRJEB81272	ERR13858435	APC1NO1 DF	other	Other farm samples, Norway	10000000	0	2	976	16665		False	False	SS
+Atlantic salmon	Salmo salar	PRJEB81272	ERR13858436	APC2NO1 DF	other	Other farm samples, Norway	10000000	1182	196	976	16665	102.971	False	True	SS
+Atlantic salmon	Salmo salar	PRJEB81272	ERR13858437	APC2NO1 DF	other	Other farm samples, Norway	10000000	1271	216	976	16665	100.473	False	True	SS
+Atlantic salmon	Salmo salar	PRJEB81272	ERR13858438	APC1NO2 DF	other	Other farm samples, Norway	10000000	15	2	976	16665	128.061	True	True	SS
+Atlantic salmon	Salmo salar	PRJEB81272	ERR13858439	APC1NO2 DF	other	Other farm samples, Norway	10000000	24	7	976	16665	58.542	False	True	SS
+Atlantic salmon	Salmo salar	PRJEB81272	ERR13858440	APC1NO1 DF	other	Other farm samples, Norway	10000000	1	0	976	16665		False	False	SS
+Atlantic salmon	Salmo salar	PRJEB81272	ERR13858441	APC1NO1 DF	other	Other farm samples, Norway	10000000	0	2	976	16665		False	False	SS
+Atlantic salmon	Salmo salar	PRJEB81272	ERR13858443	APC1NO1 DF	other	Other farm samples, Norway	10000000	0	0	976	16665		False	False	SS
+Atlantic salmon	Salmo salar	PRJEB81272	ERR13858448	APC1NO3 SW	open	Sea-site seawater, Norway (NO3)	10000000	1	884	976	16665	0.019	False	True	SS
+Atlantic salmon	Salmo salar	PRJEB81272	ERR13858449	APC1NO3 SW	open	Sea-site seawater, Norway (NO3)	10000000	1	908	976	16665	0.019	False	True	SS
+Atlantic salmon	Salmo salar	PRJEB81272	ERR13859924	APC1NO3 SW	open	Sea-site seawater, Norway (NO3)	10000000	6	1436	976	16665	0.071	False	True	SS
+Atlantic salmon	Salmo salar	PRJEB81272	ERR13859938	APC1NO3 DF	other	Other farm samples, Norway	10000000	0	1	976	16665		False	False	SS
+Atlantic salmon	Salmo salar	PRJEB81272	ERR13859949	APC1NO3 DF	other	Other farm samples, Norway	10000000	0	1	976	16665		False	False	SS
+Atlantic salmon	Salmo salar	PRJEB81272	ERR13859960	APC1NO3 DF	other	Other farm samples, Norway	10000000	2	0	976	16665		False	False	SS
+Atlantic salmon	Salmo salar	PRJEB81272	ERR13859971	APC1NO3 SW	open	Sea-site seawater, Norway (NO3)	10000000	8	505	976	16665	0.270	False	True	SS
+Gilthead sea bream	Sparus aurata	PRJEB81273	ERR13828536	SIT01 ?	closed	Farm tanks and seawater, Italy	10000000	0	0	1160	16652		False	False	SA
+Gilthead sea bream	Sparus aurata	PRJEB81273	ERR13828540	SIT01 TankWater	closed	Farm tanks and seawater, Italy	10000000	0	8	1160	16652		False	False	SA
+Gilthead sea bream	Sparus aurata	PRJEB81273	ERR13828550	SIT01 TankWater	closed	Farm tanks and seawater, Italy	10000000	0	2	1160	16652		False	False	SA
+Gilthead sea bream	Sparus aurata	PRJEB81273	ERR13828555	SIT01 TankWater	closed	Farm tanks and seawater, Italy	10000000	0	24	1160	16652	0.000	False	True	SA
+Gilthead sea bream	Sparus aurata	PRJEB81273	ERR13828567	SIT01 TankWater	closed	Farm tanks and seawater, Italy	10000000	0	20	1160	16652	0.000	False	True	SA
+Gilthead sea bream	Sparus aurata	PRJEB81273	ERR13828585	SIT01 TankWater	closed	Farm tanks and seawater, Italy	10000000	20	156	1160	16652	1.840	False	True	SA
+Gilthead sea bream	Sparus aurata	PRJEB81273	ERR13828695	SIT01 TankWater	closed	Farm tanks and seawater, Italy	10000000	29	1291	1160	16652	0.322	False	True	SA
+Gilthead sea bream	Sparus aurata	PRJEB81273	ERR13828706	SIT01 TankWater	closed	Farm tanks and seawater, Italy	10000000	33	1414	1160	16652	0.335	False	True	SA
+Gilthead sea bream	Sparus aurata	PRJEB81273	ERR13828725	SIT01 Tank	closed	Farm tanks and seawater, Italy	10000000	14	106	1160	16652	1.896	False	True	SA
+Gilthead sea bream	Sparus aurata	PRJEB81273	ERR13828790	SIT01 TankWater	closed	Farm tanks and seawater, Italy	10000000	454	583	1160	16652	11.179	False	True	SA
+Gilthead sea bream	Sparus aurata	PRJEB81273	ERR13828828	SIT01 SeaWater	closed	Farm tanks and seawater, Italy	10000000	670	475	1160	16652	20.248	False	True	SA
+Gilthead sea bream	Sparus aurata	PRJEB81273	ERR13828830	SIT01 SeaWater	closed	Farm tanks and seawater, Italy	10000000	1476	1145	1160	16652	18.505	False	True	SA
+Gilthead sea bream	Sparus aurata	PRJEB81273	ERR13828831	SIT01 SeaWater	closed	Farm tanks and seawater, Italy	10000000	68	361	1160	16652	2.704	False	True	SA
+Gilthead sea bream	Sparus aurata	PRJEB81273	ERR13828832	SIT01 SeaWater	closed	Farm tanks and seawater, Italy	10000000	93	396	1160	16652	3.371	False	True	SA
+Gilthead sea bream	Sparus aurata	PRJEB81273	ERR13834992	S-GR01 TankWater	closed	Farm tanks, Greece	10000000	37	25	1160	16652	21.246	False	True	SA
+Gilthead sea bream	Sparus aurata	PRJEB81273	ERR13834995	S-GR01 TankWater	closed	Farm tanks, Greece	10000000	0	0	1160	16652		False	False	SA
+Gilthead sea bream	Sparus aurata	PRJEB81273	ERR13834996	S-GR01 TankWater	closed	Farm tanks, Greece	10000000	0	0	1160	16652		False	False	SA
+Gilthead sea bream	Sparus aurata	PRJEB81273	ERR13834998	S-GR01 TankWater	closed	Farm tanks, Greece	10000000	0	1	1160	16652		False	False	SA
+Gilthead sea bream	Sparus aurata	PRJEB81273	ERR13834999	S-GR01 TankWater	closed	Farm tanks, Greece	10000000	1	2	1160	16652		False	False	SA
+Gilthead sea bream	Sparus aurata	PRJEB81273	ERR13835000	S-GR01 TankWater	closed	Farm tanks, Greece	10000000	7	30	1160	16652	3.350	False	True	SA
+Gilthead sea bream	Sparus aurata	PRJEB81273	ERR13835104	SGR03 ?	closed	Farm tanks, Greece	10000000	0	0	1160	16652		False	False	SA
+Gilthead sea bream	Sparus aurata	PRJEB81273	ERR13847226	SIT04 ?	closed	Farm tanks and seawater, Italy	10000000	0	17	1160	16652		False	False	SA
+Gilthead sea bream	Sparus aurata	PRJEB81273	ERR13847728	SGR02 WATER	closed	Farm tanks, Greece	10000000	45	53	1160	16652	12.188	False	True	SA
+Gilthead sea bream	Sparus aurata	PRJEB81273	ERR13847729	SGR02 WATER	closed	Farm tanks, Greece	10000000	0	0	1160	16652		False	False	SA
+Rainbow trout	Oncorhynchus mykiss	PRJNA1514947	SRR40322284	river water	open	River	10000000	0	0	971	16642		False	False	OM
+Rainbow trout	Oncorhynchus mykiss	PRJNA1514947	SRR40322285	river water	open	River	10000000	0	0	971	16642		False	False	OM
+Rainbow trout	Oncorhynchus mykiss	PRJNA1514947	SRR40322287	outlet water	open	Flow-through farm, outlet	10000000	0	8	971	16642		False	False	OM
+Rainbow trout	Oncorhynchus mykiss	PRJNA1514947	SRR40322288	inlet water	open	Flow-through farm, inlet	10000000	0	0	971	16642		False	False	OM
+Rainbow trout	Oncorhynchus mykiss	PRJNA1514947	SRR40322289	outlet water	open	Flow-through farm, outlet	10000000	0	0	971	16642		False	False	OM
+Rainbow trout	Oncorhynchus mykiss	PRJNA1514947	SRR40322290	inlet water	open	Flow-through farm, inlet	10000000	0	2	971	16642		False	False	OM
+Rainbow trout	Oncorhynchus mykiss	PRJNA1514947	SRR40322291	inlet water	open	Flow-through farm, inlet	10000000	0	0	971	16642		False	False	OM
+Rainbow trout	Oncorhynchus mykiss	PRJNA1514947	SRR40322292	outlet water	open	Flow-through farm, outlet	10000000	0	11	971	16642	0.000	False	True	OM
+Rainbow trout	Oncorhynchus mykiss	PRJNA1514947	SRR40322293	inlet water	open	Flow-through farm, inlet	10000000	0	0	971	16642		False	False	OM
+Rainbow trout	Oncorhynchus mykiss	PRJNA1514947	SRR40322294	outlet water	open	Flow-through farm, outlet	10000000	0	2	971	16642		False	False	OM
+Rainbow trout	Oncorhynchus mykiss	PRJNA1514947	SRR40322295	inlet water	open	Flow-through farm, inlet	10000000	0	0	971	16642		False	False	OM
+Rainbow trout	Oncorhynchus mykiss	PRJNA1514947	SRR40322296	outlet water	open	Flow-through farm, outlet	10000000	0	41	971	16642	0.000	False	True	OM
+Rainbow trout	Oncorhynchus mykiss	PRJNA1514947	SRR40322297	outlet water	open	Flow-through farm, outlet	10000000	0	4	971	16642		False	False	OM
+Rainbow trout	Oncorhynchus mykiss	PRJNA1514947	SRR40322298	inlet water	open	Flow-through farm, inlet	10000000	4	4	971	16642		False	False	OM
+Rainbow trout	Oncorhynchus mykiss	PRJNA1514947	SRR40322299	outlet water	open	Flow-through farm, outlet	10000000	0	13	971	16642	0.000	False	True	OM
+Rainbow trout	Oncorhynchus mykiss	PRJNA1514947	SRR40322300	inlet water	open	Flow-through farm, inlet	10000000	0	0	971	16642		False	False	OM
+Rainbow trout	Oncorhynchus mykiss	PRJNA1514947	SRR40322301	outlet water	open	Flow-through farm, outlet	10000000	2	15	971	16642	2.285	False	True	OM
+Rainbow trout	Oncorhynchus mykiss	PRJNA1514947	SRR40322302	inlet water	open	Flow-through farm, inlet	10000000	2	4	971	16642		False	False	OM
+Rainbow trout	Oncorhynchus mykiss	PRJNA1514947	SRR40322303	outlet water	open	Flow-through farm, outlet	10000000	0	17	971	16642	0.000	False	True	OM
+Rainbow trout	Oncorhynchus mykiss	PRJNA1514947	SRR40322304	inlet water	open	Flow-through farm, inlet	10000000	0	0	971	16642		False	False	OM
+Rainbow trout	Oncorhynchus mykiss	PRJNA1514947	SRR40322305	outlet water	open	Flow-through farm, outlet	10000000	13	136	971	16642	1.638	False	True	OM
+Rainbow trout	Oncorhynchus mykiss	PRJNA1514947	SRR40322306	inlet water	open	Flow-through farm, inlet	10000000	1	21	971	16642	0.816	False	True	OM
+Rainbow trout	Oncorhynchus mykiss	PRJNA1514947	SRR40322307	outlet water	open	Flow-through farm, outlet	10000000	0	17	971	16642	0.000	False	True	OM
+Rainbow trout	Oncorhynchus mykiss	PRJNA1514947	SRR40322308	inlet water	open	Flow-through farm, inlet	10000000	0	0	971	16642		False	False	OM
+Rainbow trout	Oncorhynchus mykiss	PRJNA1514947	SRR40322309	outlet water	open	Flow-through farm, outlet	10000000	0	41	971	16642	0.000	False	True	OM
+Whale shark	Rhincodon typus	PRJNA417313	SRR6372877		closed	Aquarium tank	17777662	119	263	1739	16875	4.391	False	True	RT
+Whale shark	Rhincodon typus	PRJNA417313	SRR6372878		closed	Aquarium tank	25450976	0	26	1739	16875	0.000	False	True	RT
+Channel catfish	Ictalurus punctatus	PRJNA1001320	SRR25572392		closed	Rearing tanks	48762344	22	131	735	16497	3.769	False	True	IP
+Channel catfish	Ictalurus punctatus	PRJNA1001320	SRR25572393		closed	Rearing tanks	40121138	27	114	735	16497	5.316	False	True	IP
+Channel catfish	Ictalurus punctatus	PRJNA1001320	SRR25572394		closed	Rearing tanks	225494804	141	615	735	16497	5.146	False	True	IP
+Channel catfish	Ictalurus punctatus	PRJNA1001320	SRR25572395		closed	Rearing tanks	71870314	86	239	735	16497	8.076	False	True	IP
+Channel catfish	Ictalurus punctatus	PRJNA1001320	SRR25572396		closed	Rearing tanks	43810524	7	51	735	16497	3.081	False	True	IP
+Channel catfish	Ictalurus punctatus	PRJNA1001320	SRR25572397		closed	Rearing tanks	38569264	12	48	735	16497	5.611	False	True	IP
+Channel catfish	Ictalurus punctatus	PRJNA1001320	SRR25572398		closed	Rearing tanks	41382860	11	86	735	16497	2.871	False	True	IP
+Channel catfish	Ictalurus punctatus	PRJNA1001320	SRR25572399		closed	Rearing tanks	67766086	36	130	735	16497	6.216	False	True	IP
+Nile tilapia	Oreochromis niloticus	PRJEB53918	ERR10034880		closed	Ponds	331120670	6	5	941	16627	21.203	False	True	ON
+Nile tilapia	Oreochromis niloticus	PRJEB53918	ERR10034888		closed	Ponds	284904402	53	13	941	16627	72.037	False	True	ON
+Nile tilapia	Oreochromis niloticus	PRJEB53918	ERR10034893		closed	Ponds	178999692	40	14	941	16627	50.484	False	True	ON
+Nile tilapia	Oreochromis niloticus	PRJEB53918	ERR10034896		closed	Ponds	344442392	657	141	941	16627	82.332	False	True	ON
+Striped catfish	Pangasianodon hypophthalmus	PRJEB53918	ERR10034880		closed	Ponds	331120670	121	23	812	16522	107.044	False	True	PH
+Striped catfish	Pangasianodon hypophthalmus	PRJEB53918	ERR10034888		closed	Ponds	284904402	159	12	812	16522	269.602	False	True	PH
+Striped catfish	Pangasianodon hypophthalmus	PRJEB53918	ERR10034893		closed	Ponds	178999692	2	0	812	16522		False	False	PH
+Striped catfish	Pangasianodon hypophthalmus	PRJEB53918	ERR10034896		closed	Ponds	344442392	114	56	812	16522	41.421	False	True	PH
+Sturgeon	Acipenser sp.	PRJNA1076357	SRR27977614		closed	Recirculating system	153457266	163	127	1164	16763	18.483	False	True	AR
+Sturgeon	Acipenser sp.	PRJNA1076357	SRR27977619		closed	Recirculating system	103409802	38	37	1164	16763	14.790	False	True	AR
+Sturgeon	Acipenser sp.	PRJNA1076357	SRR27977630		closed	Recirculating system	144142820	0	0	1164	16763		False	False	AR
+Sturgeon	Acipenser sp.	PRJNA1076357	SRR27977642		closed	Recirculating system	138886744	0	0	1164	16763		False	False	AR
+European eel	Anguilla anguilla	PRJNA1076357	SRR27977614		closed	Recirculating system	153457266	0	0	838	16683		False	False	AA
+European eel	Anguilla anguilla	PRJNA1076357	SRR27977619		closed	Recirculating system	103409802	0	2	838	16683		False	False	AA
+European eel	Anguilla anguilla	PRJNA1076357	SRR27977630		closed	Recirculating system	144142820	5	12	838	16683	8.295	False	True	AA
+European eel	Anguilla anguilla	PRJNA1076357	SRR27977642		closed	Recirculating system	138886744	14	58	838	16683	4.805	False	True	AA
+Largemouth bass	Micropterus salmoides	PRJNA623738	SRR11509765		closed	Pond	79044552	30	139	1254	16484	2.837	False	True	MS
+Crucian carp	Carassius sp.	PRJNA1345524	SRR35816730		closed	Experimental rearing system	96582536	31	50	743	16578	13.834	False	True	CA

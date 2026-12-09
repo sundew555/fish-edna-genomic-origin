@@ -1,0 +1,5 @@
+library	mitogenome_reference	length_bp	mito_reads	mito_mean_depth	rDNA_reads	x_mito_18S	x_mito_ITS	x_mito_28S
+Crucian carp	C. auratus NC_002079.1	16578	27997	253.0	48715	3.88	3.54	3.79
+Crucian carp	consensus of the library's own reads	16580	30839	278.4	48715	3.53	3.22	3.45
+Gibel carp	C. auratus NC_002079.1	16578	5456	49.3	4675	2.05	1.76	1.70
+Gibel carp	consensus of the library's own reads	16644	5900	53.1	4675	1.90	1.64	1.58

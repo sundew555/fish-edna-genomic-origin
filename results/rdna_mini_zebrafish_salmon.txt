@@ -1,0 +1,27 @@
+# 斑马鱼：A = 5 号染色体上的 45S 单元（NC_133180.1:142586-150354），B = NC_133182.1:63661839-63668047 上的另一型单元
+ZF_Water	mito_mean_depth	2332.07	nuclear_mean_depth	17.5860	mito/nuclear	133
+sample	unit	segment	start	end	median_depth	x_mito	x_nuclear
+ZF_Water	rDNA45S_A	18S	501	2385	3475.0	1.490	198
+ZF_Water	rDNA45S_A	ITS1	2386	2663	2266.0	0.972	129
+ZF_Water	rDNA45S_A	ITS2+28S	2817	7269	2683.0	1.150	153
+ZF_Water	rDNA45S_B	18S	501	2438	578.0	0.248	33
+ZF_Water	rDNA45S_B	ITS1	2439	2892	172.0	0.074	10
+ZF_Water	rDNA45S_B	ITS2+28S	3046	5709	200.0	0.086	11
+ZF_Skin	mito_mean_depth	1324.49	nuclear_mean_depth	53.7846	mito/nuclear	25
+sample	unit	segment	start	end	median_depth	x_mito	x_nuclear
+ZF_Skin	rDNA45S_A	18S	501	2385	8173.0	6.171	152
+ZF_Skin	rDNA45S_A	ITS1	2386	2663	6306.0	4.761	117
+ZF_Skin	rDNA45S_A	ITS2+28S	2817	7269	8257.0	6.234	154
+ZF_Skin	rDNA45S_B	18S	501	2438	3708.0	2.800	69
+ZF_Skin	rDNA45S_B	ITS1	2439	2892	667.0	0.504	12
+ZF_Skin	rDNA45S_B	ITS2+28S	3046	5709	823.0	0.621	15
+# 大西洋鲑养殖水（PRJNA1233203，15 个 run 合并）。核 reads 13530301，去掉含 ≥20 bp G/C 均聚物的 237 个窗口（poly-G 假 reads）后 12461926
+Salmon_RAS	mito_mean_depth	36.16	nuclear_mean_depth	0.6287	mito/nuclear	58
+sample	unit	segment	start	end	median_depth	x_mito	x_nuclear
+Salmon_RAS	rDNA45S	18S	501	2334	694.0	19.193	1104
+Salmon_RAS	rDNA45S	ITS1	2335	2910	730.5	20.202	1162
+Salmon_RAS	rDNA45S	ITS2	3064	3600	454.0	12.556	722
+Salmon_RAS	rDNA45S	28S	3601	6229	564.0	15.598	897
+topbin(poly-G) median depth	5
+rDNA unit depth profile (500 bp medians): 839 682 722 788 613 628 452 530 575 630 569 542 60 105 126 117 42 650 2152 473
+mito depth profile (1 kb medians): 54 43 38 36 28 34 29 36 40 31 32 31 33 43 41 27 32

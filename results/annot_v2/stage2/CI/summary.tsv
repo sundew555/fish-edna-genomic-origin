@@ -1,0 +1,2 @@
+sample	kept_peaks	purity_mean_readweighted	reads_in_peaks_purity_ge_0.5	reads_in_unannotated_peaks	bin_class_agreement	peaks_changed_vs_stage1	reads_rDNA45	reads_rDNA5S	reads_satellite	reads_smallRNA	reads_TE	reads_repeat_unclassified	reads_simple	reads_none	same_region_rDNA45	same_region_rDNA5S	same_region_satellite	same_region_smallRNA	same_region_TE	same_region_repeat_unclassified	same_region_simple	same_region_none
+CI	302	0.5939	0.488	0.0912	1.0	16	0.0019	0.1855	0.2092	0.2677	0.2413	0.0032	0.0	0.0912	0.0	1.0	0.0	0.0	0.0	0.0	0.0	0.0

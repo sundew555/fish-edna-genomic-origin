@@ -1,0 +1,18 @@
+name: fish-edna-origin
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - pandas=3.0.6
+  - numpy=2.4.6
+  - scipy=1.17.1
+  - trimmomatic=0.39
+  - bowtie2=2.5.5
+  - samtools=1.24
+  - bedtools=2.31.1
+  - ncbi-datasets-cli=18.39.0
+  - unzip
+  - curl
+  # optional: NCBI E-utilities command-line tools (efetch, esearch)
+  - entrez-direct

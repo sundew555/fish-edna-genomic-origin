@@ -1,0 +1,18 @@
+	CC	CC60	CI	JY	MP	PP
+pairs	250000	250000	250000	250000	250000	250000
+unclassified %	7.001	19.758	4.16	46.408	24.176	69.915
+Bacteria %	83.155	72.471	94.22	12.918	74.069	6.223
+Archaea %	0.0	0.0	0.0	0.0	0.0	0.0
+Viruses %	0.006	0.028	0.003	0.003	0.006	0.003
+Eukaryota %	8.884	3.766	0.764	39.324	0.471	20.814
+Fungi %	0.002	0.004	0.0	0.003	0.0	0.003
+Actinopteri (fish) %	8.601	3.644	0.743	38.002	0.441	17.326
+Cypriniformes %	8.09	3.482	0.68	36.362	0.407	14.009
+Homo sapiens %	0.0	0.001	0.0	0.004	0.0	0.002
+Viridiplantae %	0.001	0.0	0.003	0.003	0.004	0.008
+SAR (algae/protists) %	0.0	0.0	0.0	0.076	0.0	0.002
+Metazoa %	8.801	3.73	0.756	38.888	0.456	20.17
+Carassius gibelio pairs	1149	3313	1	34384	2	71
+Carassius auratus pairs	254	642	2	7280	0	73
+Carassius carassius pairs	168	92	0	1115	0	25
+top genera	Comamonas 47.49%; Pseudomonas 29.16%; Cyprinus 3.45%; Aeromonas 1.97%; Carassius 0.96%; Stenotrophomonas 0.86%	Acinetobacter 52.87%; Flavobacterium 12.07%; Chryseobacterium 3.08%; Carassius 2.41%; Aeromonas 0.38%; Pseudomonas 0.28%	Pseudomonas 55.49%; Comamonas 32.39%; Enterobacter 1.28%; Aeromonas 0.94%; Herbaspirillum 0.91%; Stenotrophomonas 0.70%	Carassius 24.84%; Aquipseudomonas 6.43%; Aeromonas 2.03%; Danio 1.53%; Pseudomonas 1.27%; Cyprinus 0.99%	Pseudomonas 34.47%; Comamonas 23.90%; Chryseobacterium 7.70%; Vogesella 0.73%; Stenotrophomonas 0.61%; Roseateles 0.36%	Aeromonas 3.12%; Danio 1.91%; Aquipseudomonas 1.58%; Rhodeus 1.07%; Macrobrachium 0.63%; Ctenopharyngodon 0.27%

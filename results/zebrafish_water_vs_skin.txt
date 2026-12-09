@@ -1,0 +1,67 @@
+Water: reads 806007654, mapped 176526821 (21.90%)
+Skin: reads 567273428, mapped 538802362 (94.98%)
+
+== [all] nuclear reads water 202070538 skin 618007022; mito reads water 297975 skin 169687
+ mito/nuclear density: water 129, skin 24; water/skin = 5.37
+ bins above mito: water 1, skin 60, shared 1
+ 1 kb windows: spearman 0.722, pearson(log) 0.743
+ 10 kb windows: spearman 0.705, pearson(log) 0.730
+ 100 kb windows: spearman 0.640, pearson(log) 0.766
+ 1000 kb windows: spearman 0.623, pearson(log) 0.920
+ top30 overlap 9
+ top100 overlap 48
+ top1000 overlap 514
+ bins >=10x mean in either (575): fold pearson(log) 0.103; log2(water/skin) median -0.04, IQR -1.28..0.59; within 2-fold 49%
+ bins >=100x mean in either (6): fold pearson(log) -0.287; log2(water/skin) median -2.46, IQR -2.57..-2.25; within 2-fold 0%
+ all bins with >=20 reads in both (1434526): log2(water/skin) sd 0.486, 1%..99% -1.22..1.61
+ share of nuclear reads in top 0.1% bins: water 0.95%, skin 1.04%
+
+== [q1] nuclear reads water 195244403 skin 596321184; mito reads water 297787 skin 169471
+ mito/nuclear density: water 133, skin 25; water/skin = 5.37
+ bins above mito: water 1, skin 48, shared 1
+ 1 kb windows: spearman 0.722, pearson(log) 0.739
+ 10 kb windows: spearman 0.699, pearson(log) 0.725
+ 100 kb windows: spearman 0.639, pearson(log) 0.752
+ 1000 kb windows: spearman 0.630, pearson(log) 0.909
+ top30 overlap 12
+ top100 overlap 47
+ top1000 overlap 482
+ bins >=10x mean in either (473): fold pearson(log) 0.107; log2(water/skin) median -0.16, IQR -1.35..0.60; within 2-fold 44%
+ bins >=100x mean in either (6): fold pearson(log) -0.285; log2(water/skin) median -2.46, IQR -2.57..-2.26; within 2-fold 0%
+ all bins with >=20 reads in both (1430368): log2(water/skin) sd 0.503, 1%..99% -1.25..1.69
+ share of nuclear reads in top 0.1% bins: water 0.87%, skin 0.97%
+
+== [q30] nuclear reads water 130307853 skin 400783358; mito reads water 296112 skin 168234
+ mito/nuclear density: water 198, skin 37; water/skin = 5.41
+ bins above mito: water 0, skin 2, shared 0
+ 1 kb windows: spearman 0.830, pearson(log) 0.893
+ 10 kb windows: spearman 0.809, pearson(log) 0.921
+ 100 kb windows: spearman 0.772, pearson(log) 0.950
+ 1000 kb windows: spearman 0.786, pearson(log) 0.971
+ top30 overlap 17
+ top100 overlap 44
+ top1000 overlap 256
+ bins >=10x mean in either (9): fold pearson(log) 0.246; log2(water/skin) median -0.49, IQR -0.76..-0.01; within 2-fold 78%
+ bins >=100x mean in either: 0
+ all bins with >=20 reads in both (1228061): log2(water/skin) sd 0.591, 1%..99% -1.41..1.99
+ share of nuclear reads in top 0.1% bins: water 0.30%, skin 0.32%
+
+chromosome totals water vs skin pearson 0.9959
+
+top 15 water bins
+                  id         s    all_W    all_S  q30_W  fold_W  fold_S  log2_W_over_S
+261663   NC_133179.1  67276000  43998.0  50364.0    0.0  315.46  118.07           1.42
+230610   NC_133179.1  36223000  13037.0  14978.0    2.0   93.47   35.11           1.41
+261662   NC_133179.1  67275000  11096.0  12811.0    2.0   79.56   30.03           1.41
+335193   NC_133180.1  64429000   9321.0  26094.0    6.0   66.83   61.17           0.13
+480885   NC_133182.1  67783000   9252.0  27715.0  120.0   66.33   64.97           0.03
+900053   NC_133190.1  16832000   8563.0  17638.0  132.0   61.39   41.35           0.57
+1248936  NC_133196.1  28895000   8182.0   6123.0  535.0   58.66   14.35           2.03
+476763   NC_133182.1  63661000   8163.0   1484.0    0.0   58.53    3.48           4.07
+1248935  NC_133196.1  28894000   7807.0   7086.0  322.0   55.97   16.61           1.75
+900051   NC_133190.1  16830000   6429.0  12953.0  123.0   46.09   30.37           0.60
+480939   NC_133182.1  67837000   6291.0  18241.0   22.0   45.11   42.76           0.08
+481008   NC_133182.1  67906000   5852.0  20313.0  209.0   41.96   47.62          -0.18
+716014   NC_133187.1    111000   5542.0  97576.0  729.0   39.73  228.75          -2.52
+230611   NC_133179.1  36224000   5536.0   6387.0    4.0   39.69   14.97           1.41
+469042   NC_133182.1  55940000   4924.0  11042.0   10.0   35.30   25.89           0.45
